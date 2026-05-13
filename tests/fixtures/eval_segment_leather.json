@@ -1,0 +1,6 @@
+[
+  {"id": 8, "title": "Leather Messenger Bag", "description": "Handcrafted buffalo leather messenger bag, vintage brown, fits 15-inch laptop", "material": "Buffalo leather", "weight": 1200, "price": 3500, "country": "AU", "expected_hs4": "4202", "difficulty": "easy", "notes": "Leather bag"},
+  {"id": 28, "title": "Kolhapuri Leather Chappal", "description": "Handcrafted genuine leather Kolhapuri chappal with hand-stitched sole, women's size", "material": "Genuine buffalo leather", "weight": 350, "price": 1200, "country": "AU", "expected_hs4": "6403", "difficulty": "medium", "notes": "Leather footwear = 6403"},
+  {"id": 34, "title": "Rogan Art Painted Clutch Bag", "description": "Women's fabric clutch purse with Rogan art hand-painting from Kutch, Gujarat", "material": "Cotton fabric with natural paint", "weight": 150, "price": 2500, "country": "AE", "expected_hs4": "4202", "difficulty": "medium", "notes": "Handbag/clutch = 4202"},
+  {"id": 43, "title": "Ikat Cotton Tote Bag", "description": "Handloom ikat print cotton tote bag with leather handles, from Pochampally, Telangana", "material": "Cotton fabric with leather handles", "weight": 250, "price": 1100, "country": "US", "expected_hs4": "4202", "difficulty": "easy", "notes": "Bag = 4202"}
+]

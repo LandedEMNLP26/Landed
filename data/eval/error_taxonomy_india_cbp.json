@@ -1,0 +1,247 @@
+{
+  "source_results": "/Users/kartheek/projects/landed/data/eval/results_atlas_india_landed.json",
+  "failure_count": 29,
+  "label_by_chapter": false,
+  "summary_counts": {
+    "retrieval_failure": 24,
+    "reasoning_failure": 5
+  },
+  "summary_pct": {
+    "retrieval_failure": 82.8,
+    "reasoning_failure": 17.2
+  },
+  "items": [
+    {
+      "id": "atlas_train_01028",
+      "title": "What is the HTS US Code for two women's garments from India, specifically a woman's sweater and a woman's sleeveless vest?",
+      "expected_hs4": "6110",
+      "got_hs4": "6208",
+      "label": "retrieval_failure",
+      "rationale": "Heading exists in embedded tariff library but was not in the pipeline's retrieved set for this query"
+    },
+    {
+      "id": "atlas_train_01246",
+      "title": "What is the HTS US Code for a pivot pin and bushing from India?",
+      "expected_hs4": "8431",
+      "got_hs4": "7318",
+      "label": "retrieval_failure",
+      "rationale": "Heading exists in embedded tariff library but was not in the pipeline's retrieved set for this query"
+    },
+    {
+      "id": "atlas_train_01577",
+      "title": "What is the HTS US Code for an infants T-shirt, creeper, pants set, short set, and dress made of 100% cotton from India?",
+      "expected_hs4": "6112",
+      "got_hs4": "6209",
+      "label": "retrieval_failure",
+      "rationale": "Heading exists in embedded tariff library but was not in the pipeline's retrieved set for this query"
+    },
+    {
+      "id": "atlas_train_01594",
+      "title": "What is the HTS US Code for a man's woven jacket and removable knit vest liner of man-made fibers from India?",
+      "expected_hs4": "6210",
+      "got_hs4": "6114",
+      "label": "retrieval_failure",
+      "rationale": "Heading exists in embedded tariff library but was not in the pipeline's retrieved set for this query"
+    },
+    {
+      "id": "atlas_train_02286",
+      "title": "What is the HTS US Code for linear low density polyethylene pellets from India?",
+      "expected_hs4": "3901",
+      "got_hs4": "3906",
+      "label": "reasoning_failure",
+      "rationale": "Expected 4-digit heading present in retrieved tariff or precedent text"
+    },
+    {
+      "id": "atlas_train_04184",
+      "title": "What is the HTS US Code for garments from India?",
+      "expected_hs4": "6112",
+      "got_hs4": "6214",
+      "label": "retrieval_failure",
+      "rationale": "Heading exists in embedded tariff library but was not in the pipeline's retrieved set for this query"
+    },
+    {
+      "id": "atlas_train_04350",
+      "title": "What is the HTS US Code for an electric vehicle charging station from India?",
+      "expected_hs4": "8511",
+      "got_hs4": "8507",
+      "label": "retrieval_failure",
+      "rationale": "Heading exists in embedded tariff library but was not in the pipeline's retrieved set for this query"
+    },
+    {
+      "id": "atlas_train_05342",
+      "title": "What is the HTS US Code for Valproic acid, CAS No. 99-66-1, imported in bulk form from India?",
+      "expected_hs4": "2915",
+      "got_hs4": "3004",
+      "label": "retrieval_failure",
+      "rationale": "Heading exists in embedded tariff library but was not in the pipeline's retrieved set for this query"
+    },
+    {
+      "id": "atlas_train_06431",
+      "title": "What is the HTS US Code for hydroxypropyl methyl cellulose phthalate in bulk from India?",
+      "expected_hs4": "3912",
+      "got_hs4": "3304",
+      "label": "reasoning_failure",
+      "rationale": "Expected 4-digit heading present in retrieved tariff or precedent text"
+    },
+    {
+      "id": "atlas_train_06457",
+      "title": "What is the HTS US Code for Solvent Yellow 1601 from India?",
+      "expected_hs4": "3908",
+      "got_hs4": "3204",
+      "label": "retrieval_failure",
+      "rationale": "Heading exists in embedded tariff library but was not in the pipeline's retrieved set for this query"
+    },
+    {
+      "id": "atlas_train_06534",
+      "title": "What is the HTS US Code for a women's sweater from India featuring a hood, long hemmed sleeves, a full front opening with button closures, front patch pockets, belt loops, a self-fabric belt, and a he",
+      "expected_hs4": "6110",
+      "got_hs4": "6204",
+      "label": "retrieval_failure",
+      "rationale": "Heading exists in embedded tariff library but was not in the pipeline's retrieved set for this query"
+    },
+    {
+      "id": "atlas_train_06871",
+      "title": "What is the HTS US Code for Isometheptene Mucate and Dichloraphenazone imported in bulk form from India?",
+      "expected_hs4": "2933",
+      "got_hs4": "3303",
+      "label": "retrieval_failure",
+      "rationale": "Heading exists in embedded tariff library but was not in the pipeline's retrieved set for this query"
+    },
+    {
+      "id": "atlas_train_08632",
+      "title": "What is the HTS US Code for garments from India?",
+      "expected_hs4": "6116",
+      "got_hs4": "6214",
+      "label": "retrieval_failure",
+      "rationale": "Heading exists in embedded tariff library but was not in the pipeline's retrieved set for this query"
+    },
+    {
+      "id": "atlas_train_08824",
+      "title": "What is the HTS US Code for fishing fly tying tools from India?",
+      "expected_hs4": "8205",
+      "got_hs4": "9507",
+      "label": "retrieval_failure",
+      "rationale": "Heading exists in embedded tariff library but was not in the pipeline's retrieved set for this query"
+    },
+    {
+      "id": "atlas_train_08901",
+      "title": "What is the HTS US Code for fishing fly tying tools from India, including a disgorger, artery forceps, artery clamps, vices, and tweezers?",
+      "expected_hs4": "8211",
+      "got_hs4": "8203",
+      "label": "retrieval_failure",
+      "rationale": "Heading exists in embedded tariff library but was not in the pipeline's retrieved set for this query"
+    },
+    {
+      "id": "atlas_train_09560",
+      "title": "What is the HTS US Code for 2-Phenylpiperazine (CAS 5271-26-1), a pharmaceutical intermediate imported in bulk form from India?",
+      "expected_hs4": "2933",
+      "got_hs4": "2926",
+      "label": "retrieval_failure",
+      "rationale": "Heading exists in embedded tariff library but was not in the pipeline's retrieved set for this query"
+    },
+    {
+      "id": "atlas_train_09693",
+      "title": "What is the HTS US Code for optical elements and laser collimators from India?",
+      "expected_hs4": "9015",
+      "got_hs4": "9013",
+      "label": "retrieval_failure",
+      "rationale": "Heading exists in embedded tariff library but was not in the pipeline's retrieved set for this query"
+    },
+    {
+      "id": "atlas_train_10160",
+      "title": "What is the HTS US Code for Acetaminophen USP (CAS-103-90-2), Brompheniramine Maleate USP (CAS-980-71-2), Guaifenesin USP (CAS-93-14-1), Methocarbamol USP (CAS-532-03-6), and Metformin Hydrochloride U",
+      "expected_hs4": "2912",
+      "got_hs4": "3004",
+      "label": "retrieval_failure",
+      "rationale": "Heading exists in embedded tariff library but was not in the pipeline's retrieved set for this query"
+    },
+    {
+      "id": "atlas_train_11440",
+      "title": "What is the HTS US Code for polyethylene glycol CAS# 25322-68-3 from India?",
+      "expected_hs4": "3912",
+      "got_hs4": "3404",
+      "label": "retrieval_failure",
+      "rationale": "Heading exists in embedded tariff library but was not in the pipeline's retrieved set for this query"
+    },
+    {
+      "id": "atlas_train_11956",
+      "title": "What is the HTS US Code for polyethylene plastics laminated, tarpaulin type material from India?",
+      "expected_hs4": "3921",
+      "got_hs4": "3920",
+      "label": "retrieval_failure",
+      "rationale": "Heading exists in embedded tariff library but was not in the pipeline's retrieved set for this query"
+    },
+    {
+      "id": "atlas_train_11960",
+      "title": "What is the HTS US Code for Sibutramine, an anorexic drug used in the treatment of obesity, imported in bulk form from India?",
+      "expected_hs4": "2921",
+      "got_hs4": "3004",
+      "label": "reasoning_failure",
+      "rationale": "Expected 4-digit heading present in retrieved tariff or precedent text"
+    },
+    {
+      "id": "atlas_train_11990",
+      "title": "What is the HTS US Code for polyethylene glycol CAS# 25322-68-3 from India?",
+      "expected_hs4": "3907",
+      "got_hs4": "3404",
+      "label": "reasoning_failure",
+      "rationale": "Expected 4-digit heading present in retrieved tariff or precedent text"
+    },
+    {
+      "id": "atlas_train_13815",
+      "title": "What is the HTS US Code for p-Toluenesulfonic acid, CAS No. 104-15-4, imported in bulk form, from India?",
+      "expected_hs4": "2904",
+      "got_hs4": "2806",
+      "label": "retrieval_failure",
+      "rationale": "Heading exists in embedded tariff library but was not in the pipeline's retrieved set for this query"
+    },
+    {
+      "id": "atlas_train_13896",
+      "title": "What is the HTS US Code for Dry Mycoprotein from India?",
+      "expected_hs4": "3504",
+      "got_hs4": "2106",
+      "label": "retrieval_failure",
+      "rationale": "Heading exists in embedded tariff library but was not in the pipeline's retrieved set for this query"
+    },
+    {
+      "id": "atlas_train_13999",
+      "title": "What is the HTS US Code for a colorant preparation from India?",
+      "expected_hs4": "3206",
+      "got_hs4": "3207",
+      "label": "reasoning_failure",
+      "rationale": "Expected 4-digit heading present in retrieved tariff or precedent text"
+    },
+    {
+      "id": "atlas_train_15206",
+      "title": "What is the HTS US Code for a steel loop nut and J-bolt from India?",
+      "expected_hs4": "7319",
+      "got_hs4": "7318",
+      "label": "retrieval_failure",
+      "rationale": "Heading exists in embedded tariff library but was not in the pipeline's retrieved set for this query"
+    },
+    {
+      "id": "atlas_train_15690",
+      "title": "What is the HTS US Code for Albuterol, a bronchodilator drug imported in bulk form from India?",
+      "expected_hs4": "2922",
+      "got_hs4": "3004",
+      "label": "retrieval_failure",
+      "rationale": "Heading exists in embedded tariff library but was not in the pipeline's retrieved set for this query"
+    },
+    {
+      "id": "atlas_train_16990",
+      "title": "What is the HTS US Code for fishing fly tying tools from India including a disgorger, artery forceps, artery clamps, vices, and tweezers?",
+      "expected_hs4": "8207",
+      "got_hs4": "8203",
+      "label": "retrieval_failure",
+      "rationale": "Heading exists in embedded tariff library but was not in the pipeline's retrieved set for this query"
+    },
+    {
+      "id": "atlas_train_17696",
+      "title": "What is the HTS US Code for an infants T-shirt, creeper, pants set, short set, and dress from India?",
+      "expected_hs4": "6113",
+      "got_hs4": "6209",
+      "label": "retrieval_failure",
+      "rationale": "Heading exists in embedded tariff library but was not in the pipeline's retrieved set for this query"
+    }
+  ]
+}

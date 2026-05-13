@@ -1,0 +1,37 @@
+{
+  "chapter": "44",
+  "chapter_title": "Wood and articles of wood",
+  "headings": [
+    {
+      "hs_code": "4407",
+      "description": "Wood sawn lengthwise",
+      "subheadings": [
+        {
+          "hs_code": "4407.21",
+          "description": "Mahogany",
+          "explanatory_notes": "Sawn timber",
+          "common_indian_products": [
+            "Imported mahogany panels for furniture"
+          ],
+          "classification_notes": "Raw wood forms vs finished furniture 9403."
+        }
+      ]
+    },
+    {
+      "hs_code": "4420",
+      "description": "Statuettes and other ornaments, of wood",
+      "subheadings": [
+        {
+          "hs_code": "4420.10",
+          "description": "Statuettes of wood",
+          "explanatory_notes": "Decorative wood carvings",
+          "common_indian_products": [
+            "Rosewood Ganesha carving",
+            "Sandalwood panel art"
+          ],
+          "classification_notes": "Ornamental wood vs utilitarian articles."
+        }
+      ]
+    }
+  ]
+}

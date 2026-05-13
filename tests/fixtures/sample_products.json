@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "title": "Pure Silk Banarasi Saree",
+    "description": "Handwoven pure silk saree with gold zari work, traditional Banarasi design from Varanasi",
+    "material": "Pure silk with gold zari thread",
+    "weight_grams": 800,
+    "price_inr": 12000,
+    "expected_hs_4digit": "5007",
+    "notes": "Fabric, NOT clothing — unstitched"
+  },
+  {
+    "id": 2,
+    "title": "Sterling Silver Kundan Earrings",
+    "description": "Handcrafted earrings with kundan stone setting on sterling silver base",
+    "material": "Sterling silver 925",
+    "weight_grams": 22,
+    "price_inr": 4500,
+    "expected_hs_4digit": "7113",
+    "notes": "Silver jewelry — kundan is technique, silver is material"
+  },
+  {
+    "id": 3,
+    "title": "Organic Turmeric Powder",
+    "description": "100% organic turmeric powder from Erode, Tamil Nadu. 500g pack",
+    "material": "Turmeric (Curcuma longa)",
+    "weight_grams": 500,
+    "price_inr": 450,
+    "expected_hs_4digit": "0910",
+    "notes": "Straightforward spice"
+  },
+  {
+    "id": 4,
+    "title": "Handmade Brass Ganesha Statue",
+    "description": "12-inch brass Ganesha idol, handcrafted by artisans in Moradabad",
+    "material": "Brass",
+    "weight_grams": 2500,
+    "price_inr": 6500,
+    "expected_hs_4digit": "8306",
+    "notes": "Ornamental base metal article"
+  },
+  {
+    "id": 5,
+    "title": "Block-Printed Cotton Kurta for Men",
+    "description": "Men's cotton kurta with traditional Jaipur block print, full sleeves",
+    "material": "100% cotton",
+    "weight_grams": 300,
+    "price_inr": 1800,
+    "expected_hs_4digit": "6205",
+    "notes": "Men's woven cotton shirt — Ch.62"
+  },
+  {
+    "id": 6,
+    "title": "Pashmina Shawl from Kashmir",
+    "description": "100% pure cashmere Pashmina shawl with hand embroidery from Srinagar",
+    "material": "Cashmere wool (Pashmina)",
+    "weight_grams": 250,
+    "price_inr": 15000,
+    "expected_hs_4digit": "6214",
+    "notes": "Shawl of wool/fine animal hair"
+  },
+  {
+    "id": 7,
+    "title": "Kumkumadi Ayurvedic Face Cream",
+    "description": "Ayurvedic face cream with saffron, sandalwood, and turmeric extracts, 50ml",
+    "material": "Ayurvedic herbal formulation",
+    "weight_grams": 75,
+    "price_inr": 1200,
+    "expected_hs_4digit": "3304",
+    "notes": "Cosmetic, NOT medicament — edge case test"
+  },
+  {
+    "id": 8,
+    "title": "Leather Messenger Bag",
+    "description": "Handcrafted buffalo leather messenger bag, vintage brown, fits 15-inch laptop",
+    "material": "Buffalo leather",
+    "weight_grams": 1200,
+    "price_inr": 3500,
+    "expected_hs_4digit": "4202",
+    "notes": "Leather bag — outer surface is leather"
+  },
+  {
+    "id": 9,
+    "title": "Pure Mysore Sandalwood Essential Oil",
+    "description": "Steam-distilled sandalwood essential oil from Mysore, Karnataka. 10ml",
+    "material": "Sandalwood (Santalum album) oil",
+    "weight_grams": 30,
+    "price_inr": 2500,
+    "expected_hs_4digit": "3301",
+    "notes": "Essential oil, NOT perfume — edge case test"
+  },
+  {
+    "id": 10,
+    "title": "Marble Chess Set with Inlay",
+    "description": "Hand-carved marble chess set with semi-precious stone inlay, Agra craftsmanship, 12x12 inches",
+    "material": "Marble with semi-precious stone inlay",
+    "weight_grams": 5000,
+    "price_inr": 8000,
+    "expected_hs_4digit": "9504",
+    "notes": "AMBIGUOUS — 9504 (game) or 6802 (marble article). Highlight this ambiguity in demo."
+  }
+]

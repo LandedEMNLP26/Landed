@@ -1,0 +1,351 @@
+{
+  "benchmark_label": "India D2C",
+  "path": "/Users/kartheek/projects/landed/docs/benchmark/benchmark_landed.json",
+  "total_rows": 61,
+  "rows_with_expected_hs4": 61,
+  "evaluated_rows": 0,
+  "rows_without_retrieval_hits": 61,
+  "without_retrieval_ids_sample": [
+    "ctrl_001",
+    "ctrl_002",
+    "ctrl_003",
+    "ctrl_004",
+    "ctrl_005",
+    "ctrl_006",
+    "ctrl_007",
+    "ctrl_008",
+    "ctrl_009",
+    "ctrl_010",
+    "india_001",
+    "india_002",
+    "india_003",
+    "india_004",
+    "india_005",
+    "india_006"
+  ],
+  "recall_frac": {
+    "1": null,
+    "3": null,
+    "6": null,
+    "10": null
+  },
+  "recall_pct": {
+    "1": null,
+    "3": null,
+    "6": null,
+    "10": null
+  },
+  "recall_hit_counts": {
+    "@1": 0,
+    "@3": 0,
+    "@6": 0,
+    "@10": 0
+  },
+  "per_row": [
+    {
+      "id": "ctrl_001",
+      "expected_hs4": "5007",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "ctrl_002",
+      "expected_hs4": "0910",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "ctrl_003",
+      "expected_hs4": "0902",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "ctrl_004",
+      "expected_hs4": "4202",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "ctrl_005",
+      "expected_hs4": "9615",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "ctrl_006",
+      "expected_hs4": "8306",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "ctrl_007",
+      "expected_hs4": "1513",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "ctrl_008",
+      "expected_hs4": "0902",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "ctrl_009",
+      "expected_hs4": "6403",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "ctrl_010",
+      "expected_hs4": "6205",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "india_001",
+      "expected_hs4": "6214",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "india_002",
+      "expected_hs4": "8306",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "india_003",
+      "expected_hs4": "6913",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "india_004",
+      "expected_hs4": "8306",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "india_005",
+      "expected_hs4": "7117",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "india_006",
+      "expected_hs4": "7113",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "india_007",
+      "expected_hs4": "5007",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "india_008",
+      "expected_hs4": "6211",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "india_009",
+      "expected_hs4": "3304",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "india_010",
+      "expected_hs4": "3301",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "india_011",
+      "expected_hs4": "4420",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "india_012",
+      "expected_hs4": "5810",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "india_013",
+      "expected_hs4": "2001",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "india_014",
+      "expected_hs4": "6214",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "india_015",
+      "expected_hs4": "7117",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "regional_001",
+      "expected_hs4": "1905",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "regional_002",
+      "expected_hs4": "1905",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "regional_003",
+      "expected_hs4": "1905",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "regional_004",
+      "expected_hs4": "1704",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "regional_005",
+      "expected_hs4": "1905",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "regional_006",
+      "expected_hs4": "1905",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "regional_007",
+      "expected_hs4": "1905",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "regional_008",
+      "expected_hs4": "1704",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "regional_009",
+      "expected_hs4": "1513",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "regional_010",
+      "expected_hs4": "3304",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "regional_011",
+      "expected_hs4": "3304",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "regional_012",
+      "expected_hs4": "9503",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "regional_013",
+      "expected_hs4": "9503",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "regional_014",
+      "expected_hs4": "2106",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "regional_015",
+      "expected_hs4": "9404",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "regional_016",
+      "expected_hs4": "6302",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "regional_017",
+      "expected_hs4": "6304",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "regional_018",
+      "expected_hs4": "5208",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "regional_019",
+      "expected_hs4": "6214",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "regional_020",
+      "expected_hs4": "1211",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "regional_021",
+      "expected_hs4": "4420",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "hard_001",
+      "expected_hs4": "9504",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "hard_002",
+      "expected_hs4": "4911",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "hard_003",
+      "expected_hs4": "9701",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "hard_004",
+      "expected_hs4": "8306",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "hard_005",
+      "expected_hs4": "9005",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "hard_006",
+      "expected_hs4": "7117",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "hard_007",
+      "expected_hs4": "9701",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "hard_008",
+      "expected_hs4": "4601",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "hard_009",
+      "expected_hs4": "3307",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "hard_010",
+      "expected_hs4": "3304",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "hard_011",
+      "expected_hs4": "4202",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "hard_012",
+      "expected_hs4": "4202",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "hard_013",
+      "expected_hs4": "6302",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "hard_014",
+      "expected_hs4": "8306",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "hard_015",
+      "expected_hs4": "6913",
+      "status": "no_retrieval_hits"
+    }
+  ]
+}

@@ -1,0 +1,1981 @@
+{
+  "benchmark_label": "China CBP",
+  "path": "/Users/kartheek/projects/landed/data/eval/results_atlas_china_landed.json",
+  "total_rows": 387,
+  "rows_with_expected_hs4": 387,
+  "evaluated_rows": 0,
+  "rows_without_retrieval_hits": 387,
+  "without_retrieval_ids_sample": [
+    "atlas_train_00002",
+    "atlas_train_00114",
+    "atlas_train_00133",
+    "atlas_train_00165",
+    "atlas_train_00177",
+    "atlas_train_00268",
+    "atlas_train_00310",
+    "atlas_train_00359",
+    "atlas_train_00366",
+    "atlas_train_00437",
+    "atlas_train_00443",
+    "atlas_train_00542",
+    "atlas_train_00645",
+    "atlas_train_00766",
+    "atlas_train_00773",
+    "atlas_train_00794"
+  ],
+  "recall_frac": {
+    "1": null,
+    "3": null,
+    "6": null,
+    "10": null
+  },
+  "recall_pct": {
+    "1": null,
+    "3": null,
+    "6": null,
+    "10": null
+  },
+  "recall_hit_counts": {
+    "@1": 0,
+    "@3": 0,
+    "@6": 0,
+    "@10": 0
+  },
+  "per_row": [
+    {
+      "id": "atlas_train_00002",
+      "expected_hs4": "2922",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_00114",
+      "expected_hs4": "3921",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_00133",
+      "expected_hs4": "6114",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_00165",
+      "expected_hs4": "2904",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_00177",
+      "expected_hs4": "8415",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_00268",
+      "expected_hs4": "4009",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_00310",
+      "expected_hs4": "8433",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_00359",
+      "expected_hs4": "2917",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_00366",
+      "expected_hs4": "3918",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_00437",
+      "expected_hs4": "2820",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_00443",
+      "expected_hs4": "8516",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_00542",
+      "expected_hs4": "3926",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_00645",
+      "expected_hs4": "7004",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_00766",
+      "expected_hs4": "8205",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_00773",
+      "expected_hs4": "4202",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_00794",
+      "expected_hs4": "8205",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_00800",
+      "expected_hs4": "9022",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_00885",
+      "expected_hs4": "3922",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_00898",
+      "expected_hs4": "2912",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_00948",
+      "expected_hs4": "8202",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_01043",
+      "expected_hs4": "2905",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_01164",
+      "expected_hs4": "4011",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_01185",
+      "expected_hs4": "8484",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_01201",
+      "expected_hs4": "8482",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_01249",
+      "expected_hs4": "3926",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_01266",
+      "expected_hs4": "8508",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_01301",
+      "expected_hs4": "7306",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_01365",
+      "expected_hs4": "8443",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_01394",
+      "expected_hs4": "7308",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_01413",
+      "expected_hs4": "7321",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_01461",
+      "expected_hs4": "8482",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_01493",
+      "expected_hs4": "8481",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_01509",
+      "expected_hs4": "7323",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_01552",
+      "expected_hs4": "8482",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_01631",
+      "expected_hs4": "9403",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_01671",
+      "expected_hs4": "9004",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_01672",
+      "expected_hs4": "3505",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_01737",
+      "expected_hs4": "8215",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_01777",
+      "expected_hs4": "3204",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_01887",
+      "expected_hs4": "8433",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_01908",
+      "expected_hs4": "3920",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_01941",
+      "expected_hs4": "8515",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_01958",
+      "expected_hs4": "7507",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_01966",
+      "expected_hs4": "7321",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_02033",
+      "expected_hs4": "9025",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_02176",
+      "expected_hs4": "8539",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_02250",
+      "expected_hs4": "8471",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_02375",
+      "expected_hs4": "4202",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_02422",
+      "expected_hs4": "8525",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_02456",
+      "expected_hs4": "4011",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_02461",
+      "expected_hs4": "8517",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_02641",
+      "expected_hs4": "7307",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_02734",
+      "expected_hs4": "2833",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_02760",
+      "expected_hs4": "7326",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_02917",
+      "expected_hs4": "8431",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_02952",
+      "expected_hs4": "8207",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_03006",
+      "expected_hs4": "9401",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_03054",
+      "expected_hs4": "9018",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_03091",
+      "expected_hs4": "5603",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_03096",
+      "expected_hs4": "8525",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_03116",
+      "expected_hs4": "3918",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_03200",
+      "expected_hs4": "7323",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_03206",
+      "expected_hs4": "8414",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_03290",
+      "expected_hs4": "8516",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_03393",
+      "expected_hs4": "8211",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_03447",
+      "expected_hs4": "8528",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_03466",
+      "expected_hs4": "8477",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_03494",
+      "expected_hs4": "8205",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_03503",
+      "expected_hs4": "7306",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_03567",
+      "expected_hs4": "3926",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_03616",
+      "expected_hs4": "8201",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_03697",
+      "expected_hs4": "2933",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_03825",
+      "expected_hs4": "2924",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_03902",
+      "expected_hs4": "2929",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_03916",
+      "expected_hs4": "6109",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_03932",
+      "expected_hs4": "3921",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_03993",
+      "expected_hs4": "9031",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_04078",
+      "expected_hs4": "8510",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_04104",
+      "expected_hs4": "3921",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_04170",
+      "expected_hs4": "4821",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_04173",
+      "expected_hs4": "8467",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_04204",
+      "expected_hs4": "8211",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_04311",
+      "expected_hs4": "2921",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_04414",
+      "expected_hs4": "8481",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_04459",
+      "expected_hs4": "8481",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_04482",
+      "expected_hs4": "8207",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_04557",
+      "expected_hs4": "7304",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_04560",
+      "expected_hs4": "8206",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_04770",
+      "expected_hs4": "8203",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_04903",
+      "expected_hs4": "6102",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_04971",
+      "expected_hs4": "8215",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_04972",
+      "expected_hs4": "8477",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_04994",
+      "expected_hs4": "6110",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_05003",
+      "expected_hs4": "2916",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_05214",
+      "expected_hs4": "9401",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_05234",
+      "expected_hs4": "8204",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_05249",
+      "expected_hs4": "7304",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_05278",
+      "expected_hs4": "8207",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_05415",
+      "expected_hs4": "8203",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_05419",
+      "expected_hs4": "7009",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_05526",
+      "expected_hs4": "2926",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_05616",
+      "expected_hs4": "8515",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_05637",
+      "expected_hs4": "7004",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_05692",
+      "expected_hs4": "2830",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_05734",
+      "expected_hs4": "2909",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_05817",
+      "expected_hs4": "9025",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_05839",
+      "expected_hs4": "2908",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_05844",
+      "expected_hs4": "2915",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_05868",
+      "expected_hs4": "8516",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_05884",
+      "expected_hs4": "4011",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_05896",
+      "expected_hs4": "7323",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_05907",
+      "expected_hs4": "6110",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_05953",
+      "expected_hs4": "2933",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_05957",
+      "expected_hs4": "8481",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_05993",
+      "expected_hs4": "8205",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_06044",
+      "expected_hs4": "8456",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_06124",
+      "expected_hs4": "7318",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_06127",
+      "expected_hs4": "2912",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_06142",
+      "expected_hs4": "7315",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_06160",
+      "expected_hs4": "6110",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_06169",
+      "expected_hs4": "8536",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_06244",
+      "expected_hs4": "8205",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_06247",
+      "expected_hs4": "8482",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_06259",
+      "expected_hs4": "7304",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_06538",
+      "expected_hs4": "6110",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_06704",
+      "expected_hs4": "3920",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_06723",
+      "expected_hs4": "2825",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_06790",
+      "expected_hs4": "8423",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_06823",
+      "expected_hs4": "9004",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_06824",
+      "expected_hs4": "7306",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_06925",
+      "expected_hs4": "8415",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_06938",
+      "expected_hs4": "8543",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_06946",
+      "expected_hs4": "5903",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_06948",
+      "expected_hs4": "8477",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_06960",
+      "expected_hs4": "2932",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_07125",
+      "expected_hs4": "8203",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_07128",
+      "expected_hs4": "3907",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_07141",
+      "expected_hs4": "7317",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_07142",
+      "expected_hs4": "5407",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_07170",
+      "expected_hs4": "7323",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_07214",
+      "expected_hs4": "7314",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_07227",
+      "expected_hs4": "3923",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_07303",
+      "expected_hs4": "8529",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_07323",
+      "expected_hs4": "8479",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_07332",
+      "expected_hs4": "9018",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_07344",
+      "expected_hs4": "2933",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_07408",
+      "expected_hs4": "2933",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_07415",
+      "expected_hs4": "7318",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_07439",
+      "expected_hs4": "8203",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_07497",
+      "expected_hs4": "3917",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_07551",
+      "expected_hs4": "3913",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_07562",
+      "expected_hs4": "2925",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_07604",
+      "expected_hs4": "7317",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_07659",
+      "expected_hs4": "8461",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_07670",
+      "expected_hs4": "7009",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_07711",
+      "expected_hs4": "7306",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_07741",
+      "expected_hs4": "8424",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_07751",
+      "expected_hs4": "3924",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_07754",
+      "expected_hs4": "6109",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_07764",
+      "expected_hs4": "6211",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_07859",
+      "expected_hs4": "3923",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_07860",
+      "expected_hs4": "2906",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_07862",
+      "expected_hs4": "8426",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_07894",
+      "expected_hs4": "2818",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_07930",
+      "expected_hs4": "3926",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_07998",
+      "expected_hs4": "8501",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_08027",
+      "expected_hs4": "8527",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_08101",
+      "expected_hs4": "3926",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_08156",
+      "expected_hs4": "3921",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_08184",
+      "expected_hs4": "6111",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_08235",
+      "expected_hs4": "8211",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_08295",
+      "expected_hs4": "8528",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_08340",
+      "expected_hs4": "8483",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_08367",
+      "expected_hs4": "8504",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_08392",
+      "expected_hs4": "3923",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_08425",
+      "expected_hs4": "3918",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_08504",
+      "expected_hs4": "2825",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_08554",
+      "expected_hs4": "8527",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_08589",
+      "expected_hs4": "4202",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_08759",
+      "expected_hs4": "2918",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_08780",
+      "expected_hs4": "8207",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_08822",
+      "expected_hs4": "7321",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_08899",
+      "expected_hs4": "2907",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_08948",
+      "expected_hs4": "3924",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_08954",
+      "expected_hs4": "6114",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_09040",
+      "expected_hs4": "2911",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_09073",
+      "expected_hs4": "9005",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_09100",
+      "expected_hs4": "8482",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_09192",
+      "expected_hs4": "3917",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_09210",
+      "expected_hs4": "8426",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_09211",
+      "expected_hs4": "7321",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_09302",
+      "expected_hs4": "4202",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_09347",
+      "expected_hs4": "8527",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_09356",
+      "expected_hs4": "8481",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_09375",
+      "expected_hs4": "7009",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_09398",
+      "expected_hs4": "9032",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_09501",
+      "expected_hs4": "8207",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_09566",
+      "expected_hs4": "8407",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_09579",
+      "expected_hs4": "3920",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_09603",
+      "expected_hs4": "2921",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_09611",
+      "expected_hs4": "7009",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_09789",
+      "expected_hs4": "8424",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_09870",
+      "expected_hs4": "7317",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_09960",
+      "expected_hs4": "5603",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_09962",
+      "expected_hs4": "7306",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_09981",
+      "expected_hs4": "8471",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_10024",
+      "expected_hs4": "7317",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_10088",
+      "expected_hs4": "8481",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_10153",
+      "expected_hs4": "3920",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_10158",
+      "expected_hs4": "8407",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_10162",
+      "expected_hs4": "8215",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_10211",
+      "expected_hs4": "2932",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_10229",
+      "expected_hs4": "7229",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_10248",
+      "expected_hs4": "3926",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_10261",
+      "expected_hs4": "2915",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_10285",
+      "expected_hs4": "2929",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_10305",
+      "expected_hs4": "6111",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_10356",
+      "expected_hs4": "3913",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_10447",
+      "expected_hs4": "7317",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_10461",
+      "expected_hs4": "8418",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_10475",
+      "expected_hs4": "8201",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_10482",
+      "expected_hs4": "6112",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_10527",
+      "expected_hs4": "8211",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_10612",
+      "expected_hs4": "3504",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_10648",
+      "expected_hs4": "9015",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_10667",
+      "expected_hs4": "8418",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_10720",
+      "expected_hs4": "3923",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_10776",
+      "expected_hs4": "2933",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_10785",
+      "expected_hs4": "2915",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_10798",
+      "expected_hs4": "7009",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_10808",
+      "expected_hs4": "8716",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_10811",
+      "expected_hs4": "8205",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_10869",
+      "expected_hs4": "7607",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_10922",
+      "expected_hs4": "7311",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_11026",
+      "expected_hs4": "8538",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_11105",
+      "expected_hs4": "8477",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_11120",
+      "expected_hs4": "4011",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_11267",
+      "expected_hs4": "9005",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_11297",
+      "expected_hs4": "4016",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_11342",
+      "expected_hs4": "3923",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_11398",
+      "expected_hs4": "6110",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_11403",
+      "expected_hs4": "4202",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_11424",
+      "expected_hs4": "9401",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_11497",
+      "expected_hs4": "2820",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_11532",
+      "expected_hs4": "3924",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_11570",
+      "expected_hs4": "3926",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_11595",
+      "expected_hs4": "8508",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_11653",
+      "expected_hs4": "8527",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_11702",
+      "expected_hs4": "6102",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_11703",
+      "expected_hs4": "9603",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_11723",
+      "expected_hs4": "7304",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_11906",
+      "expected_hs4": "8452",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_11979",
+      "expected_hs4": "2906",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_12093",
+      "expected_hs4": "8461",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_12152",
+      "expected_hs4": "7304",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_12171",
+      "expected_hs4": "8716",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_12321",
+      "expected_hs4": "2918",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_12330",
+      "expected_hs4": "9403",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_12468",
+      "expected_hs4": "3920",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_12521",
+      "expected_hs4": "8208",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_12589",
+      "expected_hs4": "8205",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_12623",
+      "expected_hs4": "8505",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_12644",
+      "expected_hs4": "7308",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_12704",
+      "expected_hs4": "8509",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_12722",
+      "expected_hs4": "3926",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_12798",
+      "expected_hs4": "9031",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_12840",
+      "expected_hs4": "7307",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_12947",
+      "expected_hs4": "5407",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_12983",
+      "expected_hs4": "8471",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_13012",
+      "expected_hs4": "2914",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_13022",
+      "expected_hs4": "8423",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_13025",
+      "expected_hs4": "9028",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_13055",
+      "expected_hs4": "3926",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_13069",
+      "expected_hs4": "8472",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_13104",
+      "expected_hs4": "8536",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_13269",
+      "expected_hs4": "8205",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_13282",
+      "expected_hs4": "2825",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_13349",
+      "expected_hs4": "9401",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_13406",
+      "expected_hs4": "2925",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_13410",
+      "expected_hs4": "7318",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_13450",
+      "expected_hs4": "2905",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_13481",
+      "expected_hs4": "3921",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_13576",
+      "expected_hs4": "4012",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_13588",
+      "expected_hs4": "2918",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_13674",
+      "expected_hs4": "9502",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_13729",
+      "expected_hs4": "3923",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_13823",
+      "expected_hs4": "8205",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_13830",
+      "expected_hs4": "8481",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_13849",
+      "expected_hs4": "8407",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_13854",
+      "expected_hs4": "6110",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_13958",
+      "expected_hs4": "3926",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_14018",
+      "expected_hs4": "6109",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_14043",
+      "expected_hs4": "8205",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_14086",
+      "expected_hs4": "2911",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_14126",
+      "expected_hs4": "8482",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_14142",
+      "expected_hs4": "9029",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_14156",
+      "expected_hs4": "9011",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_14193",
+      "expected_hs4": "9019",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_14197",
+      "expected_hs4": "3925",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_14302",
+      "expected_hs4": "2941",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_14304",
+      "expected_hs4": "9003",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_14330",
+      "expected_hs4": "9401",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_14347",
+      "expected_hs4": "7318",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_14401",
+      "expected_hs4": "8481",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_14438",
+      "expected_hs4": "7326",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_14556",
+      "expected_hs4": "2924",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_14591",
+      "expected_hs4": "3921",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_14610",
+      "expected_hs4": "6110",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_14713",
+      "expected_hs4": "7318",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_14815",
+      "expected_hs4": "4011",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_14837",
+      "expected_hs4": "7009",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_14848",
+      "expected_hs4": "2817",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_15100",
+      "expected_hs4": "6110",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_15211",
+      "expected_hs4": "8215",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_15314",
+      "expected_hs4": "8517",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_15340",
+      "expected_hs4": "8466",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_15402",
+      "expected_hs4": "8211",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_15490",
+      "expected_hs4": "8481",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_15549",
+      "expected_hs4": "5407",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_15563",
+      "expected_hs4": "6307",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_15587",
+      "expected_hs4": "7321",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_15623",
+      "expected_hs4": "8407",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_15713",
+      "expected_hs4": "2930",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_15778",
+      "expected_hs4": "8205",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_15783",
+      "expected_hs4": "8516",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_15784",
+      "expected_hs4": "3926",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_15798",
+      "expected_hs4": "3911",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_15830",
+      "expected_hs4": "8205",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_15857",
+      "expected_hs4": "8512",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_15872",
+      "expected_hs4": "8481",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_15883",
+      "expected_hs4": "8511",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_15904",
+      "expected_hs4": "4010",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_15922",
+      "expected_hs4": "9401",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_15924",
+      "expected_hs4": "8415",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_15929",
+      "expected_hs4": "8201",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_15938",
+      "expected_hs4": "9404",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_16062",
+      "expected_hs4": "7307",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_16078",
+      "expected_hs4": "7306",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_16162",
+      "expected_hs4": "4011",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_16210",
+      "expected_hs4": "3207",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_16236",
+      "expected_hs4": "8523",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_16239",
+      "expected_hs4": "7013",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_16242",
+      "expected_hs4": "4011",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_16295",
+      "expected_hs4": "8477",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_16376",
+      "expected_hs4": "2912",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_16424",
+      "expected_hs4": "2914",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_16509",
+      "expected_hs4": "7306",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_16602",
+      "expected_hs4": "8426",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_16700",
+      "expected_hs4": "9018",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_16727",
+      "expected_hs4": "2912",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_16743",
+      "expected_hs4": "8513",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_16803",
+      "expected_hs4": "4011",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_17014",
+      "expected_hs4": "3926",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_17072",
+      "expected_hs4": "8516",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_17088",
+      "expected_hs4": "6110",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_17219",
+      "expected_hs4": "8443",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_17257",
+      "expected_hs4": "3916",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_17301",
+      "expected_hs4": "2905",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_17352",
+      "expected_hs4": "7326",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_17398",
+      "expected_hs4": "9014",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_17484",
+      "expected_hs4": "8206",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_17501",
+      "expected_hs4": "8482",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_17504",
+      "expected_hs4": "2926",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_17506",
+      "expected_hs4": "9025",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_17516",
+      "expected_hs4": "7307",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_17586",
+      "expected_hs4": "9403",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_17637",
+      "expected_hs4": "9031",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_17703",
+      "expected_hs4": "7318",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_17760",
+      "expected_hs4": "3923",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_17855",
+      "expected_hs4": "2830",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_17949",
+      "expected_hs4": "9025",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_17963",
+      "expected_hs4": "9011",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_17973",
+      "expected_hs4": "9025",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_17988",
+      "expected_hs4": "2905",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_18042",
+      "expected_hs4": "7312",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_18049",
+      "expected_hs4": "8481",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_18059",
+      "expected_hs4": "8426",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_18127",
+      "expected_hs4": "3926",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_train_18234",
+      "expected_hs4": "8424",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_validation_00164",
+      "expected_hs4": "3920",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_validation_00168",
+      "expected_hs4": "8215",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_validation_00172",
+      "expected_hs4": "8205",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_test_00114",
+      "expected_hs4": "8530",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_test_00131",
+      "expected_hs4": "2933",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_test_00134",
+      "expected_hs4": "2921",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_test_00149",
+      "expected_hs4": "2926",
+      "status": "no_retrieval_hits"
+    },
+    {
+      "id": "atlas_test_00151",
+      "expected_hs4": "2918",
+      "status": "no_retrieval_hits"
+    }
+  ]
+}

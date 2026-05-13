@@ -1,0 +1,2174 @@
+{
+  "source_results": "/Users/kartheek/projects/landed/data/eval/results_atlas_china_landed_retrieval.json",
+  "failure_count": 256,
+  "summary_counts": {
+    "retrieval_failure": 111,
+    "reasoning_failure": 145
+  },
+  "summary_pct": {
+    "retrieval_failure": 43.4,
+    "reasoning_failure": 56.6
+  },
+  "items": [
+    {
+      "id": "atlas_train_00002",
+      "title": "What is the HTS US Code for L-Lysine HCL (CAS# 657-27-2) from China?",
+      "expected_hs4": "2922",
+      "got_hs4": "2915",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_00114",
+      "title": "What is the HTS US Code for woven, coated care label fabrics from China?",
+      "expected_hs4": "3921",
+      "got_hs4": "5903",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_00133",
+      "title": "What is the HTS US Code for girls and ladies dancewear from China?",
+      "expected_hs4": "6114",
+      "got_hs4": "6204",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_00165",
+      "title": "What is the HTS US Code for nitromethane (98.5 percent minimum purity) from China?",
+      "expected_hs4": "2904",
+      "got_hs4": "2901",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_00177",
+      "title": "What is the HTS US Code for Heat Pump and Air Handler units from China?",
+      "expected_hs4": "8415",
+      "got_hs4": "8418",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_00268",
+      "title": "What is the HTS US Code for oil hose reels from China?",
+      "expected_hs4": "4009",
+      "got_hs4": "3917",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_00310",
+      "title": "What is the HTS US Code for mini excavators from China?",
+      "expected_hs4": "8433",
+      "got_hs4": "8429",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_00366",
+      "title": "What is the HTS US Code for rigid polyvinyl chloride (PVC) click flooring planks from China?",
+      "expected_hs4": "3918",
+      "got_hs4": "3904",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_00443",
+      "title": "What is the HTS US Code for a water heating system from China?",
+      "expected_hs4": "8516",
+      "got_hs4": "8419",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_00542",
+      "title": "What is the HTS US Code for shower screens, shower systems, shower panels, and whirlpool tubs from China?",
+      "expected_hs4": "3926",
+      "got_hs4": "8481",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_00645",
+      "title": "What is the HTS US Code for drawn glass and float glass from China?",
+      "expected_hs4": "7004",
+      "got_hs4": "7005",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_00766",
+      "title": "What is the HTS US Code for sledge hammers manufactured in Vietnam from steel bars imported from China?",
+      "expected_hs4": "8205",
+      "got_hs4": "7228",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_00794",
+      "title": "What is the HTS US Code for sledge hammers manufactured in Taiwan from steel bars imported from China?",
+      "expected_hs4": "8205",
+      "got_hs4": "7228",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_00800",
+      "title": "What is the HTS US Code for a used CT Scanner made in China and exported from Italy?",
+      "expected_hs4": "9022",
+      "got_hs4": "9018",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_00898",
+      "title": "What is the HTS US Code for 1-Naphthaldehyde, CAS # 66-77-3, imported in bulk form from China?",
+      "expected_hs4": "2912",
+      "got_hs4": "2907",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_00948",
+      "title": "What is the HTS US Code for a FIXA tool set from China?",
+      "expected_hs4": "8202",
+      "got_hs4": "8207",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_01043",
+      "title": "What is the HTS US Code for Aluminum isopropoxide, CAS No. 555-31-7, imported in bulk form, from China?",
+      "expected_hs4": "2905",
+      "got_hs4": "2818",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_01185",
+      "title": "What is the HTS US Code for a pillow block and radial ball bearings from China?",
+      "expected_hs4": "8484",
+      "got_hs4": "8482",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_01249",
+      "title": "What is the HTS US Code for a child's Indian costume, plastic headband, toy bow and arrows with quiver, imitation jewelry, moccasins, textile headband, purse, an inflatable tepee, and plastic canteen ",
+      "expected_hs4": "3926",
+      "got_hs4": "9503",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_01301",
+      "title": "What is the HTS US Code for self-drilling hollow bars and coupler from Austria and a clay bit from China?",
+      "expected_hs4": "7306",
+      "got_hs4": "7228",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_01365",
+      "title": "What is the HTS US Code for hot foil stamping machines from China?",
+      "expected_hs4": "8443",
+      "got_hs4": "7607",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_01394",
+      "title": "What is the HTS US Code for stainless steel tubes from China?",
+      "expected_hs4": "7308",
+      "got_hs4": "7306",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_01493",
+      "title": "What is the HTS US Code for ProAct Actuator product line from China?",
+      "expected_hs4": "8481",
+      "got_hs4": "8467",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_01631",
+      "title": "What is the HTS US Code for bathroom vanities and mirrors from China?",
+      "expected_hs4": "9403",
+      "got_hs4": "6911",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_01671",
+      "title": "What is the HTS US Code for Garden Glasses made in China?",
+      "expected_hs4": "9004",
+      "got_hs4": "7013",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_01672",
+      "title": "What is the HTS US Code for a particulate matter sensor from China?",
+      "expected_hs4": "3505",
+      "got_hs4": "9031",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_01908",
+      "title": "What is the HTS US Code for triacetate film from China?",
+      "expected_hs4": "3920",
+      "got_hs4": "3921",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_01941",
+      "title": "What is the HTS US Code for a bar magnet from China?",
+      "expected_hs4": "8515",
+      "got_hs4": "8505",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_01958",
+      "title": "What is the HTS US Code for cold-drawn nickel alloy pipes from China?",
+      "expected_hs4": "7507",
+      "got_hs4": "7505",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_02033",
+      "title": "What is the HTS US Code for baoding balls from China?",
+      "expected_hs4": "9025",
+      "got_hs4": "8482",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_02176",
+      "title": "What is the HTS US Code for replacement light bulbs and fuses from China?",
+      "expected_hs4": "8539",
+      "got_hs4": "9405",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_02375",
+      "title": "What is the HTS US Code for handbags made from flax and cotton, with various designs and closures, imported from China?",
+      "expected_hs4": "4202",
+      "got_hs4": "6305",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_02422",
+      "title": "What is the HTS US Code for parts of aviation headsets and helmets from China?",
+      "expected_hs4": "8525",
+      "got_hs4": "8529",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_02461",
+      "title": "What is the HTS US Code for a steel TV mount with enclosure and an infrared heater from China?",
+      "expected_hs4": "8517",
+      "got_hs4": "8302",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_02760",
+      "title": "What is the HTS US Code for a hot chocolate mix, marshmallows, mugs, whisk, and measuring spoon from China?",
+      "expected_hs4": "7326",
+      "got_hs4": "1905",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_02917",
+      "title": "What is the HTS US Code for mini excavators from China?",
+      "expected_hs4": "8431",
+      "got_hs4": "8429",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_02952",
+      "title": "What is the HTS US Code for a bottle opener from China?",
+      "expected_hs4": "8207",
+      "got_hs4": "8309",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_03006",
+      "title": "What is the HTS US Code for metal recliner mechanisms from China?",
+      "expected_hs4": "9401",
+      "got_hs4": "9403",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_03054",
+      "title": "What is the HTS US Code for eyeglass frames and eyeglass frame parts from China?",
+      "expected_hs4": "9018",
+      "got_hs4": "9003",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_03091",
+      "title": "What is the HTS US Code for dry nonwoven wipes packaged in plastic containers from China?",
+      "expected_hs4": "5603",
+      "got_hs4": "3924",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_03096",
+      "title": "What is the HTS US Code for parts of aviation headsets from China?",
+      "expected_hs4": "8525",
+      "got_hs4": "8529",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_03200",
+      "title": "What is the HTS US Code for a cast iron skillet from China?",
+      "expected_hs4": "7323",
+      "got_hs4": "7325",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_03206",
+      "title": "What is the HTS US Code for pump assemblies from China?",
+      "expected_hs4": "8414",
+      "got_hs4": "8413",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_03290",
+      "title": "What is the HTS US Code for a cold plate from China?",
+      "expected_hs4": "8516",
+      "got_hs4": "8306",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_03447",
+      "title": "What is the HTS US Code for a video magnifier camera from China?",
+      "expected_hs4": "8528",
+      "got_hs4": "9006",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_03466",
+      "title": "What is the HTS US Code for finished aluminum heatsinks for plasma arc cutting machines from China?",
+      "expected_hs4": "8477",
+      "got_hs4": "8515",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_03494",
+      "title": "What is the HTS US Code for post hole diggers and their parts from China?",
+      "expected_hs4": "8205",
+      "got_hs4": "8207",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_03503",
+      "title": "What is the HTS US Code for self-drilling hollow bars and coupler from Austria and a clay bit from China?",
+      "expected_hs4": "7306",
+      "got_hs4": "7228",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_03567",
+      "title": "What is the HTS US Code for a chef's jacket, hat, and aprons made of cotton and polyester from China?",
+      "expected_hs4": "3926",
+      "got_hs4": "6302",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_03697",
+      "title": "What is the HTS US Code for Antipyrine (CAS-60-80-0), an analgesic drug imported in bulk form from China?",
+      "expected_hs4": "2933",
+      "got_hs4": "2935",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_03825",
+      "title": "What is the HTS US Code for Metolachlor Technical (CAS-51218-45-2), a selective herbicide imported in bulk form from China?",
+      "expected_hs4": "2924",
+      "got_hs4": "3808",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_03902",
+      "title": "What is the HTS US Code for Diphenylphosphoryl azide, CAS # 26386-88-9, imported in bulk form from China?",
+      "expected_hs4": "2929",
+      "got_hs4": "2902",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_03916",
+      "title": "What is the HTS US Code for women's knit tank tops made of cotton, silk, and rayon from China and Hong Kong?",
+      "expected_hs4": "6109",
+      "got_hs4": "6206",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_03932",
+      "title": "What is the HTS US Code for a plastics coated tarpaulin type material, for use as a protective covering from China?",
+      "expected_hs4": "3921",
+      "got_hs4": "5903",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_03993",
+      "title": "What is the HTS US Code for a laser level, paint sprayers, and a suction tool from China?",
+      "expected_hs4": "9031",
+      "got_hs4": "9013",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_04104",
+      "title": "What is the HTS US Code for flocked velvet ribbons, styles MSI VP-601 and YPYJ150, from China?",
+      "expected_hs4": "3921",
+      "got_hs4": "5801",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_04170",
+      "title": "What is the HTS US Code for paper or paperboard gift tags from China?",
+      "expected_hs4": "4821",
+      "got_hs4": "8305",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_04173",
+      "title": "What is the HTS US Code for a 55 Piece Homeowner's Tool Kit from China?",
+      "expected_hs4": "8467",
+      "got_hs4": "8463",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_04204",
+      "title": "What is the HTS US Code for masonry drill bits, high speed drill bits, and wood cutting bits from China?",
+      "expected_hs4": "8211",
+      "got_hs4": "8207",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_04414",
+      "title": "What is the HTS US Code for components for trash compactor bins from China?",
+      "expected_hs4": "8481",
+      "got_hs4": "8306",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_04482",
+      "title": "What is the HTS US Code for scoops from China?",
+      "expected_hs4": "8207",
+      "got_hs4": "3924",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_04560",
+      "title": "What is the HTS US Code for a tool kit in a fitted case with a built-in radio, flashers, and lantern from China?",
+      "expected_hs4": "8206",
+      "got_hs4": "9405",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_04903",
+      "title": "What is the HTS US Code for women's coats and a pullover made from various fibers, including wool and acrylic, imported from China and Hong Kong?",
+      "expected_hs4": "6102",
+      "got_hs4": "6110",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_04972",
+      "title": "What is the HTS US Code for high tech goods including automatic data processing machines, digital processing units, input/output units, and storage units of Chinese origin being imported into the Unit",
+      "expected_hs4": "8477",
+      "got_hs4": "8471",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_05003",
+      "title": "What is the HTS US Code for Sorbic acid, Potassium sorbate, and Fumaric acid imported in bulk form from China?",
+      "expected_hs4": "2916",
+      "got_hs4": "2915",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_05214",
+      "title": "What is the HTS US Code for metal recliner mechanisms from China?",
+      "expected_hs4": "9401",
+      "got_hs4": "9403",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_05234",
+      "title": "What is the HTS US Code for sets of pliers from China?",
+      "expected_hs4": "8204",
+      "got_hs4": "8203",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_05249",
+      "title": "What is the HTS US Code for pipes used in oil and gas projects, specifically designed for repair and improvement of pipelines, made of steel, and imported from China?",
+      "expected_hs4": "7304",
+      "got_hs4": "7305",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_05278",
+      "title": "What is the HTS US Code for a cabinet hardware jig from China?",
+      "expected_hs4": "8207",
+      "got_hs4": "8302",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_05419",
+      "title": "What is the HTS US Code for mirrors with metal frames and decorative elements, including gold-tone rods and peacock feathers, imported from China and India?",
+      "expected_hs4": "7009",
+      "got_hs4": "8306",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_05616",
+      "title": "What is the HTS US Code for AC transformer welders from China?",
+      "expected_hs4": "8515",
+      "got_hs4": "8504",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_05637",
+      "title": "What is the HTS US Code for drawn glass and float glass from China?",
+      "expected_hs4": "7004",
+      "got_hs4": "7005",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_05692",
+      "title": "What is the HTS US Code for Titanium Oxide, Tantalum Oxide, Hafnium Oxide, and Zirconium Oxide from China?",
+      "expected_hs4": "2830",
+      "got_hs4": "2823",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_05734",
+      "title": "What is the HTS US Code for Guaiacol, CAS # 90-05-1, imported in bulk form, from China?",
+      "expected_hs4": "2909",
+      "got_hs4": "3301",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_05817",
+      "title": "What is the HTS US Code for shower screens, shower systems, shower panels, and whirlpool tubs from China?",
+      "expected_hs4": "9025",
+      "got_hs4": "3922",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_05896",
+      "title": "What is the HTS US Code for porcelain-on-steel household ware, specifically enamelware tureens and pots from China?",
+      "expected_hs4": "7323",
+      "got_hs4": "6911",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_05953",
+      "title": "What is the HTS US Code for Haloperidol, an antipsychotic drug imported in bulk form from China?",
+      "expected_hs4": "2933",
+      "got_hs4": "2921",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_05957",
+      "title": "What is the HTS US Code for tire valves from China?",
+      "expected_hs4": "8481",
+      "got_hs4": "4011",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_05993",
+      "title": "What is the HTS US Code for a bottle opener from China?",
+      "expected_hs4": "8205",
+      "got_hs4": "8309",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_06142",
+      "title": "What is the HTS US Code for stainless steel tubes from China?",
+      "expected_hs4": "7315",
+      "got_hs4": "7306",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_06160",
+      "title": "What is the HTS US Code for a man's and woman's silk knit longsleeve undershirt from China?",
+      "expected_hs4": "6110",
+      "got_hs4": "6207",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_06169",
+      "title": "What is the HTS US Code for lamp-holder assemblies from China?",
+      "expected_hs4": "8536",
+      "got_hs4": "9405",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_06244",
+      "title": "What is the HTS US Code for sledge hammers, hammers, picks, mattocks, and axes from China?",
+      "expected_hs4": "8205",
+      "got_hs4": "8201",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_06538",
+      "title": "What is the HTS US Code for two women's knit garments from China, specifically a shirt-type cardigan and a sweater with shirt styling, both constructed from knit and woven fabric?",
+      "expected_hs4": "6110",
+      "got_hs4": "6106",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_06723",
+      "title": "What is the HTS US Code for 99.5% niobium oxide (CAS# 1313-96-8) from China?",
+      "expected_hs4": "2825",
+      "got_hs4": "2819",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_06790",
+      "title": "What is the HTS US Code for a bathroom scale from China?",
+      "expected_hs4": "8423",
+      "got_hs4": "3924",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_06824",
+      "title": "What is the HTS US Code for self-drilling hollow bars and couplers from Austria, and a clay bit from China?",
+      "expected_hs4": "7306",
+      "got_hs4": "7228",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_06938",
+      "title": "What is the HTS US Code for various parts of a pneumatic transducer from China?",
+      "expected_hs4": "8543",
+      "got_hs4": "8311",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_06946",
+      "title": "What is the HTS US Code for three plastics coated textile upholstery fabrics from China?",
+      "expected_hs4": "5903",
+      "got_hs4": "6303",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_06948",
+      "title": "What is the HTS US Code for high tech goods including automatic data processing machines, digital processing units, input/output units, and storage units of Chinese origin?",
+      "expected_hs4": "8477",
+      "got_hs4": "8471",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_07142",
+      "title": "What is the HTS US Code for various components for the manufacture of agricultural curtains for livestock shelters including cable, fasteners, and olefin woven fabric from China?",
+      "expected_hs4": "5407",
+      "got_hs4": "6303",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_07170",
+      "title": "What is the HTS US Code for a white colander made of enameled steel, measuring 10 inches in diameter and 6 inches in height, with a raised base and two steel handles, originating from China or Indones",
+      "expected_hs4": "7323",
+      "got_hs4": "8215",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_07214",
+      "title": "What is the HTS US Code for stainless steel mesh with aluminum edge bindings from China?",
+      "expected_hs4": "7314",
+      "got_hs4": "8305",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_07227",
+      "title": "What is the HTS US Code for compostable plastic bags and film from China?",
+      "expected_hs4": "3923",
+      "got_hs4": "3921",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_07303",
+      "title": "What is the HTS US Code for a tactical laser light from China?",
+      "expected_hs4": "8529",
+      "got_hs4": "9013",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_07323",
+      "title": "What is the HTS US Code for a claw type vending machine from China?",
+      "expected_hs4": "8479",
+      "got_hs4": "8306",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_07332",
+      "title": "What is the HTS US Code for eyeglass frames and eyeglass frame parts from China?",
+      "expected_hs4": "9018",
+      "got_hs4": "9003",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_07344",
+      "title": "What is the HTS US Code for 2-Methylfuran (2-MeF) (CAS No. 534-22-5), imported in bulk form, from China?",
+      "expected_hs4": "2933",
+      "got_hs4": "2902",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_07408",
+      "title": "What is the HTS US Code for Dimethyl Octadecylamine (CAS No. 124-28-7) from China?",
+      "expected_hs4": "2933",
+      "got_hs4": "2921",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_07497",
+      "title": "What is the HTS US Code for polyethylene terephthalate glycol (PETG) resin, CAS # 25038-91-9 from China?",
+      "expected_hs4": "3917",
+      "got_hs4": "3907",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_07551",
+      "title": "What is the HTS US Code for polydextrose (CAS-68424-04-4) in powder form from China?",
+      "expected_hs4": "3913",
+      "got_hs4": "2106",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_07562",
+      "title": "What is the HTS US Code for Saccharin Sodium USP (CAS 128-44-9), imported in bulk form, from China?",
+      "expected_hs4": "2925",
+      "got_hs4": "2106",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_07604",
+      "title": "What is the HTS US Code for lunch boxes from China?",
+      "expected_hs4": "7317",
+      "got_hs4": "3923",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_07659",
+      "title": "What is the HTS US Code for a Computer Numerical Control (CNC) Band Sawing Machine and a CNC Angle Punching, Marking, and Shearing Line from China?",
+      "expected_hs4": "8461",
+      "got_hs4": "8462",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_07711",
+      "title": "What is the HTS US Code for self-drilling hollow bars and coupler from Austria, and a clay bit from China?",
+      "expected_hs4": "7306",
+      "got_hs4": "7228",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_07751",
+      "title": "What is the HTS US Code for plastic bottles and caps made of polyethylene from China?",
+      "expected_hs4": "3924",
+      "got_hs4": "3923",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_07754",
+      "title": "What is the HTS US Code for a boys' T-shirt made of 100% cotton, with short hemmed sleeves, a rib knit crew neckline, a patch pocket on the left chest, and a hemmed bottom, imported from the People's ",
+      "expected_hs4": "6109",
+      "got_hs4": "6105",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_07930",
+      "title": "What is the HTS US Code for a zippered tote bag, child's apron, spatula, and bowl from China?",
+      "expected_hs4": "3926",
+      "got_hs4": "4202",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_08027",
+      "title": "What is the HTS US Code for AM/FM radio/earmuffs from China?",
+      "expected_hs4": "8527",
+      "got_hs4": "8518",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_08156",
+      "title": "What is the HTS US Code for high pressure decorative laminates imported from China?",
+      "expected_hs4": "3921",
+      "got_hs4": "4412",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_08184",
+      "title": "What is the HTS US Code for infants bodysuits and a boys sweatshirt from China?",
+      "expected_hs4": "6111",
+      "got_hs4": "6203",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_08235",
+      "title": "What is the HTS US Code for three knife sets from China?",
+      "expected_hs4": "8211",
+      "got_hs4": "8208",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_08295",
+      "title": "What is the HTS US Code for multimedia projectors from China, specifically the models CP-DX250 and CP-DX300?",
+      "expected_hs4": "8528",
+      "got_hs4": "9008",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_08340",
+      "title": "What is the HTS US Code for items used in the production of oil and gas from China?",
+      "expected_hs4": "8483",
+      "got_hs4": "2710",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_08392",
+      "title": "What is the HTS US Code for a 15 PC School Tools Set from China?",
+      "expected_hs4": "3923",
+      "got_hs4": "8206",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_08504",
+      "title": "What is the HTS US Code for Copper Oxide from China?",
+      "expected_hs4": "2825",
+      "got_hs4": "8306",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_08589",
+      "title": "What is the HTS US Code for tote bags and handbags made of flax and rayon from China?",
+      "expected_hs4": "4202",
+      "got_hs4": "6305",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_08759",
+      "title": "What is the HTS US Code for Sodium citrate dihydrate, CAS # 6132-04-3, imported in bulk form, from China?",
+      "expected_hs4": "2918",
+      "got_hs4": "2833",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_08822",
+      "title": "What is the HTS US Code for a steel, round-head, fin-neck bolt from China?",
+      "expected_hs4": "7321",
+      "got_hs4": "7229",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_08899",
+      "title": "What is the HTS US Code for Hydroquinone (Photo Grade), CAS#123-31-9, from China?",
+      "expected_hs4": "2907",
+      "got_hs4": "3307",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_08954",
+      "title": "What is the HTS US Code for a boy’s garment from China?",
+      "expected_hs4": "6114",
+      "got_hs4": "6205",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_09040",
+      "title": "What is the HTS US Code for Acrolein, diethyl acetal, CAS # 3054-95-3, imported in bulk form, from China?",
+      "expected_hs4": "2911",
+      "got_hs4": "2926",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_09192",
+      "title": "What is the HTS US Code for a garden hose on a reel made of polyvinyl chloride and other materials, imported from China?",
+      "expected_hs4": "3917",
+      "got_hs4": "3914",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_09347",
+      "title": "What is the HTS US Code for an AM/FM alarm clock radio model WCR12 from China?",
+      "expected_hs4": "8527",
+      "got_hs4": "9105",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_09375",
+      "title": "What is the HTS US Code for two floor mirrors from China?",
+      "expected_hs4": "7009",
+      "got_hs4": "6911",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_09501",
+      "title": "What is the HTS US Code for a FIXA tool set from China?",
+      "expected_hs4": "8207",
+      "got_hs4": "8206",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_09566",
+      "title": "What is the HTS US Code for lawn mower engines from China?",
+      "expected_hs4": "8407",
+      "got_hs4": "8433",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_09579",
+      "title": "What is the HTS US Code for polyethylene tablecloths from China?",
+      "expected_hs4": "3920",
+      "got_hs4": "6302",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_09603",
+      "title": "What is the HTS US Code for Naftitine Hydrochloride, a synthetic broad-spectrum antifungal drug imported in bulk form from China?",
+      "expected_hs4": "2921",
+      "got_hs4": "2933",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_09870",
+      "title": "What is the HTS US Code for steel fasteners and wire from China?",
+      "expected_hs4": "7317",
+      "got_hs4": "7217",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_09960",
+      "title": "What is the HTS US Code for a plastic/nonwoven textile protective material from China?",
+      "expected_hs4": "5603",
+      "got_hs4": "5903",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_09962",
+      "title": "What is the HTS US Code for galvanized electrical conduit and conduit shell from China?",
+      "expected_hs4": "7306",
+      "got_hs4": "7217",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_10024",
+      "title": "What is the HTS US Code for steel fasteners and wire from China?",
+      "expected_hs4": "7317",
+      "got_hs4": "7217",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_10153",
+      "title": "What is the HTS US Code for various static cling office items from China?",
+      "expected_hs4": "3920",
+      "got_hs4": "8305",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_10158",
+      "title": "What is the HTS US Code for lawn mower engines from China with a cylinder capacity ranging from 79 cc to 679 cc?",
+      "expected_hs4": "8407",
+      "got_hs4": "8711",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_10162",
+      "title": "What is the HTS US Code for a 56-piece dinnerware set (Homemakers Set) from China, consisting of stoneware, flatware with plastic handles, and glassware?",
+      "expected_hs4": "8215",
+      "got_hs4": "6911",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_10211",
+      "title": "What is the HTS US Code for Gibberellic Acid (GA3), Technical 90%, CAS No. 77-06-5, from China?",
+      "expected_hs4": "2932",
+      "got_hs4": "2925",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_10229",
+      "title": "What is the HTS US Code for Flux Coated Gas Metal Arc Welding (GMAW) and Gas Tungsten Arc Welding (GTAW) wires from China?",
+      "expected_hs4": "7229",
+      "got_hs4": "8311",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_10248",
+      "title": "What is the HTS US Code for a polyresin wall plaque, key chain, and magnet from China?",
+      "expected_hs4": "3926",
+      "got_hs4": "8306",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_10261",
+      "title": "What is the HTS US Code for Eicosanoic acid (CAS # 506-30-9) from China?",
+      "expected_hs4": "2915",
+      "got_hs4": "3823",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_10285",
+      "title": "What is the HTS US Code for Diphenyl phosphoryl azide, CAS # 26386-88-9, imported in bulk form from China?",
+      "expected_hs4": "2929",
+      "got_hs4": "2902",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_10305",
+      "title": "What is the HTS US Code for a boy's pullover, vest, and pants set from China or Thailand?",
+      "expected_hs4": "6111",
+      "got_hs4": "6203",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_10356",
+      "title": "What is the HTS US Code for Deacetylated Chitosan (CAS-9012-76-4) from China?",
+      "expected_hs4": "3913",
+      "got_hs4": "3307",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_10461",
+      "title": "What is the HTS US Code for a hydronic air-to-water heat pump from China?",
+      "expected_hs4": "8418",
+      "got_hs4": "8415",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_10475",
+      "title": "What is the HTS US Code for a scoop used for serving food, made of plastic, imported from China?",
+      "expected_hs4": "8201",
+      "got_hs4": "3924",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_10482",
+      "title": "What is the HTS US Code for infants wearing apparel including trousers, a vest, a skirt, and hats made of fleece fabric from China?",
+      "expected_hs4": "6112",
+      "got_hs4": "6209",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_10527",
+      "title": "What is the HTS US Code for masonry drill bits, high-speed drill bits, and wood cutting bits from China?",
+      "expected_hs4": "8211",
+      "got_hs4": "8207",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_10648",
+      "title": "What is the HTS US Code for weather stations and a weather station display from China?",
+      "expected_hs4": "9015",
+      "got_hs4": "9104",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_10667",
+      "title": "What is the HTS US Code for a control unit from China?",
+      "expected_hs4": "8418",
+      "got_hs4": "9032",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_10720",
+      "title": "What is the HTS US Code for stationery and styling assortments from China?",
+      "expected_hs4": "3923",
+      "got_hs4": "8305",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_10776",
+      "title": "What is the HTS US Code for Tinidazole and Bupropion Hydrochloride in bulk form from China?",
+      "expected_hs4": "2933",
+      "got_hs4": "3003",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_10798",
+      "title": "What is the HTS US Code for a lighted vanity mirror from China?",
+      "expected_hs4": "7009",
+      "got_hs4": "9405",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_10808",
+      "title": "What is the HTS US Code for a Flat Folding, Heavy-Duty Stepladder/Full-Utility Hand Truck (Model TSM-31LHT) from China?",
+      "expected_hs4": "8716",
+      "got_hs4": "8427",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_10811",
+      "title": "What is the HTS US Code for sledge hammers, hammers, picks, mattocks, and axes from China?",
+      "expected_hs4": "8205",
+      "got_hs4": "8201",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_10922",
+      "title": "What is the HTS US Code for empty steel tanks and helium filled steel tanks from China?",
+      "expected_hs4": "7311",
+      "got_hs4": "7309",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_11026",
+      "title": "What is the HTS US Code for Digital Control Panels and parts from China?",
+      "expected_hs4": "8538",
+      "got_hs4": "8537",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_11105",
+      "title": "What is the HTS US Code for high tech goods including automatic data processing machines, digital processing units, input/output units, and storage units of Chinese origin?",
+      "expected_hs4": "8477",
+      "got_hs4": "8471",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_11297",
+      "title": "What is the HTS US Code for a vulcanized rubber conveyor belt reinforced with steel cord from China?",
+      "expected_hs4": "4016",
+      "got_hs4": "4010",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_11342",
+      "title": "What is the HTS US Code for polyethylene retail carrier bags from China?",
+      "expected_hs4": "3923",
+      "got_hs4": "4202",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_11398",
+      "title": "What is the HTS US Code for a boys knit polo-type sweater made of 100% cotton from China?",
+      "expected_hs4": "6110",
+      "got_hs4": "6105",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_11403",
+      "title": "What is the HTS US Code for a carrying case containing a screwdriver bit set and a drill bit set from China?",
+      "expected_hs4": "4202",
+      "got_hs4": "8473",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_11424",
+      "title": "What is the HTS US Code for metal recliner mechanisms from China?",
+      "expected_hs4": "9401",
+      "got_hs4": "9403",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_11532",
+      "title": "What is the HTS US Code for cellular foam material and similar material laminated with a knit textile fabric, for use in the manufacture of glove linings, from China?",
+      "expected_hs4": "3924",
+      "got_hs4": "3921",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_11570",
+      "title": "What is the HTS US Code for pepper mills, salt mills, salt shakers, and salt shaker/pepper mills from China and Taiwan containing salt and peppercorns?",
+      "expected_hs4": "3926",
+      "got_hs4": "0910",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_11703",
+      "title": "What is the HTS US Code for a 'Sterility and Aseptic Technique' training kit from China?",
+      "expected_hs4": "9603",
+      "got_hs4": "8419",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_11906",
+      "title": "What is the HTS US Code for sprayers from China?",
+      "expected_hs4": "8452",
+      "got_hs4": "8424",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_11979",
+      "title": "What is the HTS US Code for Inositol (CAS # 87-89-8) from China?",
+      "expected_hs4": "2906",
+      "got_hs4": "2935",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_12093",
+      "title": "What is the HTS US Code for a Computer Numerical Control (CNC) Band Sawing Machine and a CNC Angle Punching, Marking, and Shearing Line from China?",
+      "expected_hs4": "8461",
+      "got_hs4": "8462",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_12321",
+      "title": "What is the HTS US Code for trisodium citrate from China?",
+      "expected_hs4": "2918",
+      "got_hs4": "2834",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_12330",
+      "title": "What is the HTS US Code for bathroom vanities and mirrors from China?",
+      "expected_hs4": "9403",
+      "got_hs4": "6911",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_12468",
+      "title": "What is the HTS US Code for polyhydroxyalkanoate (PHA) sheets from China?",
+      "expected_hs4": "3920",
+      "got_hs4": "3921",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_12521",
+      "title": "What is the HTS US Code for a laser level, paint sprayers, and a suction tool from China?",
+      "expected_hs4": "8208",
+      "got_hs4": "9013",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_12589",
+      "title": "What is the HTS US Code for sledge hammers, hammers, picks, mattocks, and axes imported from China?",
+      "expected_hs4": "8205",
+      "got_hs4": "8201",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_12623",
+      "title": "What is the HTS US Code for magnetic fishbowl cleaners from China?",
+      "expected_hs4": "8505",
+      "got_hs4": "3924",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_12644",
+      "title": "What is the HTS US Code for a wood and steel Gazebo from China?",
+      "expected_hs4": "7308",
+      "got_hs4": "9403",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_12704",
+      "title": "What is the HTS US Code for a blender base assembly imported with or without the blade assembly and jar from China?",
+      "expected_hs4": "8509",
+      "got_hs4": "8538",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_12722",
+      "title": "What is the HTS US Code for an Automatic Vodka Filling Line from China?",
+      "expected_hs4": "3926",
+      "got_hs4": "8476",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_12798",
+      "title": "What is the HTS US Code for Palm Laser Level made in China?",
+      "expected_hs4": "9031",
+      "got_hs4": "9013",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_12840",
+      "title": "What is the HTS US Code for items used in the production of oil and gas from China?",
+      "expected_hs4": "7307",
+      "got_hs4": "7321",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_12947",
+      "title": "What is the HTS US Code for various components for the manufacture of agricultural curtains for livestock shelters, including cable, fasteners, and olefin woven fabric from China?",
+      "expected_hs4": "5407",
+      "got_hs4": "6303",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_12983",
+      "title": "What is the HTS US Code for an incomplete All-In-One Personal Computer (PC) Model DH9BW01 from China?",
+      "expected_hs4": "8471",
+      "got_hs4": "8528",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_13022",
+      "title": "What is the HTS US Code for digital scales from China?",
+      "expected_hs4": "8423",
+      "got_hs4": "9013",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_13025",
+      "title": "What is the HTS US Code for a Level-Eye capacitance device from China?",
+      "expected_hs4": "9028",
+      "got_hs4": "8532",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_13055",
+      "title": "What is the HTS US Code for a pouch, plastic bottles, and hair ties from China?",
+      "expected_hs4": "3926",
+      "got_hs4": "4202",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_13104",
+      "title": "What is the HTS US Code for an ultrasonic dog barking control device from China?",
+      "expected_hs4": "8536",
+      "got_hs4": "8531",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_13269",
+      "title": "What is the HTS US Code for sledge hammers, hammers, picks, mattocks, and axes from China?",
+      "expected_hs4": "8205",
+      "got_hs4": "8201",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_13282",
+      "title": "What is the HTS US Code for Hydroxylamine HCL from China?",
+      "expected_hs4": "2825",
+      "got_hs4": "2928",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_13349",
+      "title": "What is the HTS US Code for metal recliner mechanisms from China?",
+      "expected_hs4": "9401",
+      "got_hs4": "9403",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_13410",
+      "title": "What is the HTS US Code for boat anchors from China?",
+      "expected_hs4": "7318",
+      "got_hs4": "7316",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_13450",
+      "title": "What is the HTS US Code for Aluminum tri-sec-butoxide, CAS # 2269-22-9, imported in bulk form from China?",
+      "expected_hs4": "2905",
+      "got_hs4": "2901",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_13481",
+      "title": "What is the HTS US Code for oil hose reels from China?",
+      "expected_hs4": "3921",
+      "got_hs4": "3917",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_13576",
+      "title": "What is the HTS US Code for oil hose reels from China?",
+      "expected_hs4": "4012",
+      "got_hs4": "3917",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_13588",
+      "title": "What is the HTS US Code for Sorbic acid, Potassium sorbate, and Fumaric acid imported in bulk form from China?",
+      "expected_hs4": "2918",
+      "got_hs4": "2915",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_13674",
+      "title": "What is the HTS US Code for containers bearing the form of human figures, a floating toy soap dish, and a plastic container from China?",
+      "expected_hs4": "9502",
+      "got_hs4": "3924",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_13729",
+      "title": "What is the HTS US Code for polyethylene drawstring bags from China?",
+      "expected_hs4": "3923",
+      "got_hs4": "6305",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_13823",
+      "title": "What is the HTS US Code for sledge hammers, hammers, picks, mattocks, and axes from China?",
+      "expected_hs4": "8205",
+      "got_hs4": "8201",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_13830",
+      "title": "What is the HTS US Code for injection type molds from China?",
+      "expected_hs4": "8481",
+      "got_hs4": "8480",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_13849",
+      "title": "What is the HTS US Code for lawn mower engines from China with a cylinder capacity ranging from 79 cc to 679 cc?",
+      "expected_hs4": "8407",
+      "got_hs4": "8711",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_13854",
+      "title": "What is the HTS US Code for a cardigan and a pullover for girlswear from China?",
+      "expected_hs4": "6110",
+      "got_hs4": "6204",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_13958",
+      "title": "What is the HTS US Code for camlock fittings and rubber sheets from China?",
+      "expected_hs4": "3926",
+      "got_hs4": "8305",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_14018",
+      "title": "What is the HTS US Code for a boys' T-shirt made from 100% cotton, finely knit fabric, with short hemmed sleeves, a rib knit crew neckline, a patch pocket on the left chest, and a hemmed bottom, impor",
+      "expected_hs4": "6109",
+      "got_hs4": "6105",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_14043",
+      "title": "What is the HTS US Code for a cabinet hardware jig from China?",
+      "expected_hs4": "8205",
+      "got_hs4": "7323",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_14142",
+      "title": "What is the HTS US Code for a Rotatable Pedometer Clock #DP-543 from China?",
+      "expected_hs4": "9029",
+      "got_hs4": "9103",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_14193",
+      "title": "What is the HTS US Code for a skin revitalizing tool from China?",
+      "expected_hs4": "9019",
+      "got_hs4": "3304",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_14197",
+      "title": "What is the HTS US Code for PVC roll-up blinds from China?",
+      "expected_hs4": "3925",
+      "got_hs4": "6303",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_14302",
+      "title": "What is the HTS US Code for Azithromycin, Captopril, Cimetidine, Enalapril, and Felodipine imported in bulk form from China?",
+      "expected_hs4": "2941",
+      "got_hs4": "3004",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_14347",
+      "title": "What is the HTS US Code for components for trash compactor bins from China?",
+      "expected_hs4": "7318",
+      "got_hs4": "8306",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_14401",
+      "title": "What is the HTS US Code for components for trash compactor bins from China?",
+      "expected_hs4": "8481",
+      "got_hs4": "8306",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_14438",
+      "title": "What is the HTS US Code for tote bags, a messenger bag, a handbag, a backpack, key chains, and metal chains from China?",
+      "expected_hs4": "7326",
+      "got_hs4": "6305",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_14556",
+      "title": "What is the HTS US Code for Aspartame, a pharmaceutical intermediate imported in bulk form from China?",
+      "expected_hs4": "2924",
+      "got_hs4": "3006",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_14591",
+      "title": "What is the HTS US Code for flocked velvet ribbons, styles MSI VP-601 and YPYJ150, from China?",
+      "expected_hs4": "3921",
+      "got_hs4": "5601",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_14610",
+      "title": "What is the HTS US Code for mens pullovers and mens swim trunks from China?",
+      "expected_hs4": "6110",
+      "got_hs4": "6112",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_14837",
+      "title": "What is the HTS US Code for a framed canvass/mirror from China?",
+      "expected_hs4": "7009",
+      "got_hs4": "4414",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_15100",
+      "title": "What is the HTS US Code for a women's cardigan and pants made of knit fabric from China, constructed from 95% cotton and 5% spandex?",
+      "expected_hs4": "6110",
+      "got_hs4": "6106",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_15340",
+      "title": "What is the HTS US Code for a two-cabinet lathe stand imported from China?",
+      "expected_hs4": "8466",
+      "got_hs4": "8458",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_15402",
+      "title": "What is the HTS US Code for Drill Bit and Socket Sets from China?",
+      "expected_hs4": "8211",
+      "got_hs4": "8207",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_15549",
+      "title": "What is the HTS US Code for various components for the manufacture of agricultural curtains for livestock shelters including cable, fasteners, and olefin woven fabric from China?",
+      "expected_hs4": "5407",
+      "got_hs4": "6303",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_15563",
+      "title": "What is the HTS US Code for silt fencing and plastic sheets from China?",
+      "expected_hs4": "6307",
+      "got_hs4": "3921",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_15623",
+      "title": "What is the HTS US Code for lawn mower engines from China?",
+      "expected_hs4": "8407",
+      "got_hs4": "8408",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_15713",
+      "title": "What is the HTS US Code for Thiopivalic acid (CAS 55561-02-9), imported in bulk form, from China?",
+      "expected_hs4": "2930",
+      "got_hs4": "2917",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_15783",
+      "title": "What is the HTS US Code for a set consisting of an ironing board and a steam iron from China?",
+      "expected_hs4": "8516",
+      "got_hs4": "7324",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_15784",
+      "title": "What is the HTS US Code for a plastic baby bottle, 3-in-1 starter pack, and accessory pack from China?",
+      "expected_hs4": "3926",
+      "got_hs4": "3924",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_15798",
+      "title": "What is the HTS US Code for meta-aramid polymer (CAS-5765-47-3) in pulp form from China?",
+      "expected_hs4": "3911",
+      "got_hs4": "5503",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_15857",
+      "title": "What is the HTS US Code for a magnet ring from China?",
+      "expected_hs4": "8512",
+      "got_hs4": "7117",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_15883",
+      "title": "What is the HTS US Code for electric motors from China?",
+      "expected_hs4": "8511",
+      "got_hs4": "8501",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_15922",
+      "title": "What is the HTS US Code for metal recliner mechanisms from China?",
+      "expected_hs4": "9401",
+      "got_hs4": "9403",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_15924",
+      "title": "What is the HTS US Code for heater/cooler units (room air conditioners) from China?",
+      "expected_hs4": "8415",
+      "got_hs4": "8418",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_15929",
+      "title": "What is the HTS US Code for axes manufactured in Vietnam from steel bars imported from China?",
+      "expected_hs4": "8201",
+      "got_hs4": "7228",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_16078",
+      "title": "What is the HTS US Code for galvanized electrical conduit and conduit shell from China?",
+      "expected_hs4": "7306",
+      "got_hs4": "7217",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_16210",
+      "title": "What is the HTS US Code for Fluorescent Pigments from China?",
+      "expected_hs4": "3207",
+      "got_hs4": "3204",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_16236",
+      "title": "What is the HTS US Code for several CD/DVD laser lens cleaners and an optical disc cleaner with related accessories from China?",
+      "expected_hs4": "8523",
+      "got_hs4": "9013",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_16295",
+      "title": "What is the HTS US Code for high tech goods including automatic data processing machines, digital processing units, input/output units, and storage units of Chinese origin?",
+      "expected_hs4": "8477",
+      "got_hs4": "8471",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_16376",
+      "title": "What is the HTS US Code for Vanillin (CAS # 121-33-5) from China?",
+      "expected_hs4": "2912",
+      "got_hs4": "2106",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_16509",
+      "title": "What is the HTS US Code for self-drilling hollow bars and couplers from Austria, and a clay bit from China?",
+      "expected_hs4": "7306",
+      "got_hs4": "7228",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_16700",
+      "title": "What is the HTS US Code for a tactical laser light from China?",
+      "expected_hs4": "9018",
+      "got_hs4": "9013",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_16727",
+      "title": "What is the HTS US Code for Ethylvanillin, a nutraceutical intermediate imported in bulk from China?",
+      "expected_hs4": "2912",
+      "got_hs4": "2936",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_16743",
+      "title": "What is the HTS US Code for high tech goods including automatic data processing machines, digital processing units, input/output units, and storage units of Chinese origin?",
+      "expected_hs4": "8513",
+      "got_hs4": "8471",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_17014",
+      "title": "What is the HTS US Code for polyvinyl alcohol (PVA) bowls and basins, PVA film, and PVA spunbonded nonwoven textile sheet from China?",
+      "expected_hs4": "3926",
+      "got_hs4": "3921",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_17219",
+      "title": "What is the HTS US Code for hot foil stamping machines from China?",
+      "expected_hs4": "8443",
+      "got_hs4": "7607",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_17257",
+      "title": "What is the HTS US Code for spooled polytetrafluoroethylene (PTFE) in dispenser from China?",
+      "expected_hs4": "3916",
+      "got_hs4": "3904",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_17301",
+      "title": "What is the HTS US Code for Aluminum tri-sec-butoxide, also known as 2-Butanol, aluminum salt, imported in bulk form from China?",
+      "expected_hs4": "2905",
+      "got_hs4": "2903",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_17352",
+      "title": "What is the HTS US Code for handbags, key rings, metal chains, and a travel bag from China?",
+      "expected_hs4": "7326",
+      "got_hs4": "4202",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_17398",
+      "title": "What is the HTS US Code for an ATIS Wheel, Airplane Pilot Aid from China?",
+      "expected_hs4": "9014",
+      "got_hs4": "8526",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_17484",
+      "title": "What is the HTS US Code for a 170-piece mechanics tool set from China?",
+      "expected_hs4": "8206",
+      "got_hs4": "8207",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_17504",
+      "title": "What is the HTS US Code for Alpha bromo-o-tolunitrile, CAS #22115-41-9, imported in bulk form from China?",
+      "expected_hs4": "2926",
+      "got_hs4": "2829",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_17637",
+      "title": "What is the HTS US Code for a laser level made in China that projects a beam up to 50 feet and features a magnetic aluminum base?",
+      "expected_hs4": "9031",
+      "got_hs4": "8515",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_17855",
+      "title": "What is the HTS US Code for antimony trioxide and potassium permanganate from China?",
+      "expected_hs4": "2830",
+      "got_hs4": "2819",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_17949",
+      "title": "What is the HTS US Code for foot massagers from China?",
+      "expected_hs4": "9025",
+      "got_hs4": "9019",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_train_17973",
+      "title": "What is the HTS US Code for an inflatable polyvinyl chloride (PVC) tub from China?",
+      "expected_hs4": "9025",
+      "got_hs4": "3926",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_17988",
+      "title": "What is the HTS US Code for Aluminum isopropoxide, CAS No. 555-31-7, imported in bulk form from China?",
+      "expected_hs4": "2905",
+      "got_hs4": "2818",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_18042",
+      "title": "What is the HTS US Code for items used in the production of oil and gas from China?",
+      "expected_hs4": "7312",
+      "got_hs4": "8306",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_train_18127",
+      "title": "What is the HTS US Code for tarpaulin material and finished tarpaulins from China?",
+      "expected_hs4": "3926",
+      "got_hs4": "6306",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "atlas_validation_00164",
+      "title": "What is the HTS US Code for a polyethylene vinyl acetate (PEVA) tablecloth from China?",
+      "expected_hs4": "3920",
+      "got_hs4": "6302",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_validation_00168",
+      "title": "What is the HTS US Code for corn holders, spreaders, magnet, and bottle opener from China?",
+      "expected_hs4": "8215",
+      "got_hs4": "8306",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_validation_00172",
+      "title": "What is the HTS US Code for sledge hammers, hammers, picks, mattocks, and axes from China?",
+      "expected_hs4": "8205",
+      "got_hs4": "8201",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "atlas_test_00151",
+      "title": "What is the HTS US Code for Calcium Lactate Pentahydrate USP (CAS No. 5743-47-5) from China?",
+      "expected_hs4": "2918",
+      "got_hs4": "2106",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    }
+  ],
+  "taxonomy_mode": "chapter2_signal"
+}

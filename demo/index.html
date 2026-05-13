@@ -1,0 +1,1740 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Landed — Landed cost intelligence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Syne:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --ink: #0f0e17;
+      --ink-soft: #3c3a48;
+      --navy: #0f0e17;
+      --navy-mid: #1a1825;
+      --amber: #f4a725;
+      --amber-dim: rgba(244, 167, 37, 0.18);
+      --coral: #ff5c4d;
+      --emerald: #0d9f6e;
+      --emerald-dim: rgba(13, 159, 110, 0.14);
+      --red: #e11d48;
+      --red-dim: rgba(225, 29, 72, 0.1);
+      --surface: #ecedf4;
+      --card: #ffffff;
+      --text: var(--ink);
+      --muted: #65627a;
+      --border: rgba(15, 14, 23, 0.09);
+      --shadow-sm: 0 2px 8px rgba(15, 14, 23, 0.04);
+      --shadow: 0 12px 40px rgba(15, 14, 23, 0.08);
+      --shadow-lg: 0 28px 80px rgba(15, 14, 23, 0.14);
+      --radius: 16px;
+      --radius-lg: 24px;
+      --mono: "JetBrains Mono", ui-monospace, monospace;
+      --sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+      --display: "Syne", var(--sans);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; }
+    body {
+      margin: 0;
+      font-family: var(--sans);
+      color: var(--text);
+      background: var(--surface);
+      background-image:
+        radial-gradient(ellipse 120% 80% at 50% -20%, rgba(255, 92, 77, 0.08), transparent 50%),
+        radial-gradient(ellipse 80% 50% at 100% 50%, rgba(13, 159, 110, 0.06), transparent 45%);
+      line-height: 1.65;
+      font-size: 17px;
+    }
+
+    .hero {
+      position: relative;
+      background:
+        radial-gradient(ellipse 100% 100% at 0% 0%, rgba(255, 92, 77, 0.22), transparent 45%),
+        radial-gradient(ellipse 70% 80% at 100% 20%, rgba(13, 159, 110, 0.18), transparent 42%),
+        linear-gradient(155deg, #0a0814 0%, #12101c 42%, #1c1a28 100%);
+      color: #f8f7fc;
+      padding: 52px 24px 88px;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      opacity: 0.4;
+      background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.04'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4v4h2V6h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+      pointer-events: none;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse 60% 40% at 50% 120%, rgba(244, 167, 37, 0.12), transparent 55%);
+      pointer-events: none;
+    }
+    .hero-inner {
+      position: relative;
+      z-index: 1;
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.85);
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      padding: 8px 14px;
+      border-radius: 999px;
+      backdrop-filter: blur(8px);
+    }
+    .hero-badge span.dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--coral), var(--amber));
+      box-shadow: 0 0 12px rgba(255, 92, 77, 0.7);
+    }
+    .logo {
+      font-family: var(--display);
+      font-weight: 800;
+      font-size: 1.35rem;
+      letter-spacing: -0.03em;
+      color: #fff;
+    }
+    .hero h1 {
+      font-family: var(--display);
+      margin: 28px 0 16px;
+      font-size: clamp(2.35rem, 6vw, 3.45rem);
+      font-weight: 800;
+      letter-spacing: -0.04em;
+      line-height: 1.05;
+      max-width: 760px;
+      background: linear-gradient(135deg, #fff 30%, rgba(255, 255, 255, 0.82));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    @supports not (-webkit-background-clip: text) {
+      .hero h1 { color: #fff; -webkit-text-fill-color: unset; background: none; }
+    }
+    .hero .lead {
+      font-size: 1.28rem;
+      font-weight: 600;
+      color: rgba(255, 255, 255, 0.9);
+      margin: 0 0 14px;
+      max-width: 600px;
+      line-height: 1.45;
+    }
+    .hero .sub {
+      font-size: 1.02rem;
+      color: rgba(255, 255, 255, 0.58);
+      max-width: 620px;
+      margin: 0;
+      line-height: 1.55;
+    }
+
+    .stats-strip {
+      position: relative;
+      z-index: 2;
+      max-width: 1120px;
+      margin: -52px auto 0;
+      padding: 0 24px 56px;
+    }
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+    @media (max-width: 900px) {
+      .stats-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 480px) {
+      .stats-grid { grid-template-columns: 1fr; }
+    }
+    .stat-card {
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 22px 22px 20px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .stat-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-lg);
+    }
+    .stat-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--coral), var(--amber));
+      border-radius: var(--radius) var(--radius) 0 0;
+    }
+    .stat-card:nth-child(2)::before { background: linear-gradient(90deg, var(--emerald), #2dd4bf); }
+    .stat-card:nth-child(3)::before { background: linear-gradient(90deg, var(--amber), #fcd34d); }
+    .stat-card:nth-child(4)::before { background: linear-gradient(90deg, #8b5cf6, var(--coral)); }
+    .stat-card strong {
+      display: block;
+      font-family: var(--display);
+      font-size: 2rem;
+      font-weight: 800;
+      color: var(--ink);
+      letter-spacing: -0.03em;
+      line-height: 1.1;
+    }
+    .stat-card p {
+      margin: 10px 0 0;
+      font-size: 0.92rem;
+      color: var(--ink-soft);
+      line-height: 1.5;
+    }
+    .stat-card cite {
+      display: block;
+      margin-top: 12px;
+      font-size: 0.75rem;
+      font-style: normal;
+      color: var(--muted);
+    }
+
+    .section {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 40px 24px 56px;
+    }
+    .section-title {
+      font-family: var(--display);
+      font-size: 0.7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--muted);
+      margin: 0 0 10px;
+    }
+    .section h2 {
+      font-family: var(--display);
+      font-size: clamp(1.65rem, 3vw, 2.1rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      margin: 0 0 28px;
+      color: var(--text);
+      line-height: 1.2;
+    }
+    #try-it {
+      background: linear-gradient(180deg, transparent 0%, rgba(255, 255, 255, 0.5) 100%);
+      margin: 0 -24px;
+      padding-left: 24px;
+      padding-right: 24px;
+      padding-bottom: 64px;
+      border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+    }
+
+    /* Pipeline */
+    .pipeline-wrap {
+      overflow-x: auto;
+      padding-bottom: 8px;
+      margin-bottom: 8px;
+      -webkit-overflow-scrolling: touch;
+    }
+    .pipeline {
+      display: flex;
+      align-items: stretch;
+      gap: 0;
+      min-width: min-content;
+      padding: 8px 0;
+    }
+    .pipe-node {
+      flex: 0 0 auto;
+      width: 140px;
+      text-align: center;
+      position: relative;
+      animation: fadeUp 0.6s ease backwards;
+    }
+    .pipe-node:nth-child(1) { animation-delay: 0.05s; }
+    .pipe-node:nth-child(3) { animation-delay: 0.1s; }
+    .pipe-node:nth-child(5) { animation-delay: 0.15s; }
+    .pipe-node:nth-child(7) { animation-delay: 0.2s; }
+    .pipe-node:nth-child(9) { animation-delay: 0.25s; }
+    .pipe-node:nth-child(11) { animation-delay: 0.3s; }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(12px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .pipe-card {
+      background: var(--card);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--border);
+      padding: 18px 14px;
+      height: 100%;
+      transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s;
+    }
+    .pipe-card:hover {
+      border-color: rgba(255, 92, 77, 0.25);
+      box-shadow: var(--shadow);
+      transform: translateY(-2px);
+    }
+    .pipe-icon {
+      font-size: 1.65rem;
+      line-height: 1;
+      margin-bottom: 10px;
+      filter: drop-shadow(0 2px 6px rgba(15, 14, 23, 0.12));
+    }
+    .pipe-name {
+      font-size: 0.68rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--ink);
+      line-height: 1.25;
+    }
+    .pipe-hint {
+      font-size: 0.72rem;
+      color: var(--muted);
+      margin-top: 8px;
+      line-height: 1.4;
+    }
+    .pipe-connector {
+      flex: 0 0 28px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--amber);
+      font-size: 1rem;
+      opacity: 0.85;
+      font-weight: 700;
+    }
+
+    /* Form grid */
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+      align-items: start;
+    }
+    @media (max-width: 960px) {
+      .two-col { grid-template-columns: 1fr; }
+    }
+    .panel {
+      background: var(--card);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border);
+      padding: 32px 34px;
+    }
+    .panel-glow {
+      position: relative;
+    }
+    .panel-glow::before {
+      content: "";
+      position: absolute;
+      inset: -1px;
+      border-radius: inherit;
+      padding: 1px;
+      background: linear-gradient(135deg, rgba(255, 92, 77, 0.35), rgba(244, 167, 37, 0.2), rgba(13, 159, 110, 0.25));
+      -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+      mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+      -webkit-mask-composite: xor;
+      mask-composite: exclude;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.3s;
+    }
+    .panel-glow:hover::before { opacity: 1; }
+    label {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      text-transform: none;
+      color: var(--ink-soft);
+      margin-bottom: 8px;
+    }
+    input, textarea, select {
+      width: 100%;
+      font-family: var(--sans);
+      font-size: 1rem;
+      padding: 14px 16px;
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      margin-bottom: 18px;
+      background: #fafbfe;
+      color: var(--text);
+      transition: border-color 0.15s, box-shadow 0.15s, background 0.15s;
+    }
+    input:hover, textarea:hover, select:hover { background: #fff; }
+    input:focus, textarea:focus, select:focus {
+      outline: none;
+      border-color: rgba(255, 92, 77, 0.45);
+      background: #fff;
+      box-shadow: 0 0 0 4px rgba(255, 92, 77, 0.12);
+    }
+    textarea { min-height: 112px; resize: vertical; line-height: 1.55; }
+    .btn-calc {
+      width: 100%;
+      margin-top: 6px;
+      padding: 17px 24px;
+      font-family: var(--sans);
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: #fff;
+      background: linear-gradient(135deg, var(--coral) 0%, #e86852 45%, var(--amber) 100%);
+      background-size: 200% auto;
+      border: none;
+      border-radius: 14px;
+      cursor: pointer;
+      transition: transform 0.15s, box-shadow 0.15s, filter 0.15s;
+      box-shadow: 0 8px 28px rgba(255, 92, 77, 0.42);
+      letter-spacing: -0.01em;
+    }
+    .btn-calc:hover:not(:disabled) {
+      transform: translateY(-2px);
+      filter: brightness(1.05);
+      box-shadow: 0 14px 40px rgba(255, 92, 77, 0.48);
+    }
+    .btn-calc:active:not(:disabled) { transform: translateY(0); }
+    .btn-calc:disabled {
+      opacity: 0.55;
+      cursor: not-allowed;
+      transform: none;
+      filter: grayscale(0.2);
+    }
+
+    .form-hint {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin: -6px 0 16px;
+      line-height: 1.5;
+    }
+    .advanced-block {
+      margin: 8px 0 16px;
+      border: 1px dashed var(--border);
+      border-radius: 10px;
+      padding: 0;
+      background: var(--surface);
+    }
+    .advanced-block > summary {
+      list-style: none;
+      cursor: pointer;
+      padding: 12px 14px;
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--muted);
+      user-select: none;
+    }
+    .advanced-block > summary::-webkit-details-marker { display: none; }
+    .advanced-block > summary::after {
+      content: " +";
+      font-family: var(--mono);
+      opacity: 0.6;
+    }
+    .advanced-block[open] > summary::after { content: " −"; }
+    .advanced-inner { padding: 0 14px 14px; }
+    .llm-tip {
+      margin-top: 18px;
+      padding: 16px 18px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, rgba(13, 159, 110, 0.09), rgba(244, 167, 37, 0.1));
+      border: 1px solid rgba(13, 159, 110, 0.22);
+      font-size: 0.88rem;
+      color: var(--ink-soft);
+      line-height: 1.55;
+    }
+    .llm-tip strong { color: var(--ink); }
+    .llm-tip code { font-family: var(--mono); font-size: 0.78rem; }
+
+    /* Example cards */
+    .examples-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin-top: 8px;
+    }
+    @media (max-width: 600px) {
+      .examples-grid { grid-template-columns: 1fr; }
+    }
+    .ex-card {
+      position: relative;
+      text-align: left;
+      padding: 20px 18px;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      background: linear-gradient(165deg, #fff 0%, #fafbfe 100%);
+      cursor: pointer;
+      transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s;
+    }
+    .ex-card:hover {
+      border-color: rgba(255, 92, 77, 0.35);
+      box-shadow: var(--shadow);
+      transform: translateY(-2px);
+    }
+    .ex-card h4 {
+      margin: 0 0 10px;
+      font-size: 1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.35;
+    }
+    .ex-card p {
+      margin: 0;
+      font-size: 0.88rem;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+    .ex-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 12px;
+    }
+    .tag {
+      font-family: var(--mono);
+      font-size: 0.68rem;
+      padding: 5px 10px;
+      border-radius: 8px;
+      background: rgba(15, 14, 23, 0.05);
+      color: var(--ink-soft);
+      border: 1px solid var(--border);
+    }
+    .tag.price { color: #c2410c; font-weight: 700; background: rgba(244, 167, 37, 0.15); border-color: rgba(244, 167, 37, 0.3); }
+    .badge-amb {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      font-size: 0.65rem;
+      font-weight: 600;
+      color: var(--amber);
+      background: var(--amber-dim);
+      padding: 4px 8px;
+      border-radius: 6px;
+    }
+
+    .loading-panel {
+      display: none;
+      margin-top: 24px;
+      padding: 24px 26px;
+      background: linear-gradient(145deg, #12101c 0%, #1e1c2a 100%);
+      color: rgba(255, 255, 255, 0.92);
+      border-radius: var(--radius-lg);
+      font-size: 0.92rem;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      box-shadow: var(--shadow-lg);
+    }
+    .loading-panel.active { display: block; animation: fadeUp 0.35s ease; }
+    .loading-panel > div:first-child {
+      font-family: var(--display);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 16px !important;
+      font-size: 1.05rem;
+    }
+    .load-step {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 12px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+      opacity: 0.38;
+      transition: opacity 0.28s;
+    }
+    .load-step:last-child { border-bottom: none; }
+    .load-step.done { opacity: 1; }
+    .load-step .dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.2);
+      flex-shrink: 0;
+    }
+    .load-step.active .dot {
+      background: linear-gradient(135deg, var(--coral), var(--amber));
+      box-shadow: 0 0 16px rgba(255, 92, 77, 0.65);
+    }
+    .load-step.done .dot {
+      background: var(--emerald);
+      box-shadow: 0 0 12px rgba(13, 159, 110, 0.5);
+    }
+
+    /* Results */
+    #results-panel {
+      display: none;
+      margin-top: 48px;
+      animation: fadeUp 0.5s ease;
+    }
+    #results-panel.visible { display: block; }
+    #results-panel > .section-title {
+      font-family: var(--display);
+    }
+    #results-panel > h2 {
+      font-family: var(--display);
+      font-size: clamp(1.85rem, 3.5vw, 2.35rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      margin-bottom: 20px;
+    }
+
+    .result-hero {
+      position: relative;
+      padding: 28px 30px 26px;
+      border-radius: var(--radius-lg);
+      background:
+        radial-gradient(120% 80% at 100% 0%, rgba(255, 92, 77, 0.08), transparent 50%),
+        linear-gradient(180deg, #fff 0%, #fafbfe 100%);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+      margin-bottom: 4px;
+    }
+    .result-hero .cls-plain {
+      font-family: var(--sans);
+      font-size: 1.2rem;
+      font-weight: 500;
+      line-height: 1.45;
+      margin-bottom: 10px;
+      color: var(--ink-soft);
+    }
+    .result-hero .cls-plain strong {
+      font-weight: 800;
+      color: var(--ink);
+      display: block;
+      margin-top: 6px;
+      font-size: 1.35rem;
+      line-height: 1.35;
+      letter-spacing: -0.02em;
+    }
+    .result-hero .hs-row {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-top: 12px;
+      padding: 8px 14px;
+      background: rgba(15, 14, 23, 0.04);
+      border-radius: 10px;
+      font-family: var(--mono);
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--muted);
+    }
+    .result-hero .hs-row .hs-code-val { color: var(--ink); font-size: 0.95rem; }
+    .result-hero .factors { margin-top: 18px; margin-bottom: 4px; }
+    .result-hero .cls-header { margin-top: 16px; margin-bottom: 0; }
+
+    .cls-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 12px 20px;
+      margin-bottom: 12px;
+    }
+    .hs-big {
+      font-family: var(--mono);
+      font-size: 2rem;
+      font-weight: 600;
+      letter-spacing: -0.03em;
+      color: var(--text);
+    }
+    .pill-conf {
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 8px 16px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+    }
+    .pill-conf.high {
+      background: linear-gradient(135deg, rgba(13, 159, 110, 0.18), rgba(45, 212, 191, 0.12));
+      color: #047857;
+      border-color: rgba(13, 159, 110, 0.28);
+    }
+    .pill-conf.med {
+      background: linear-gradient(135deg, rgba(244, 167, 37, 0.2), rgba(251, 191, 36, 0.12));
+      color: #b45309;
+      border-color: rgba(244, 167, 37, 0.35);
+    }
+    .pill-conf.low {
+      background: linear-gradient(135deg, rgba(225, 29, 72, 0.12), rgba(251, 113, 133, 0.1));
+      color: #be123c;
+      border-color: rgba(225, 29, 72, 0.25);
+    }
+
+    .factors {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 16px 0;
+    }
+    .factor-pill {
+      font-size: 0.84rem;
+      padding: 8px 14px;
+      border-radius: 10px;
+      background: rgba(15, 14, 23, 0.04);
+      border: 1px solid var(--border);
+      color: var(--ink-soft);
+      font-weight: 500;
+    }
+
+    .callout-warn {
+      background: linear-gradient(135deg, #fffbeb, #fef9c3);
+      border: 1px solid rgba(234, 179, 8, 0.4);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      margin: 18px 0;
+      font-size: 0.98rem;
+      color: #854d0e;
+      line-height: 1.55;
+      box-shadow: 0 8px 32px rgba(234, 179, 8, 0.12);
+    }
+    .plain-summary {
+      margin-top: 22px;
+      padding: 22px 24px;
+      border-radius: var(--radius);
+      background: linear-gradient(145deg, rgba(13, 159, 110, 0.1), rgba(244, 167, 37, 0.08));
+      border: 1px solid rgba(13, 159, 110, 0.22);
+      font-size: 1.05rem;
+      line-height: 1.6;
+      color: var(--ink);
+    }
+    .plain-summary .lbl {
+      display: block;
+      font-family: var(--display);
+      font-size: 0.72rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: #047857;
+      margin-bottom: 10px;
+    }
+    .technical-reason {
+      margin-top: 14px;
+      font-size: 0.85rem;
+      line-height: 1.55;
+      color: var(--muted);
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+    }
+    .technical-reason .lbl {
+      font-size: 0.68rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+
+    .reasoning-block {
+      margin-top: 28px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      background: var(--card);
+      box-shadow: var(--shadow-sm);
+    }
+    details.reasoning-details > summary {
+      list-style: none;
+      cursor: pointer;
+      padding: 22px 26px;
+      font-family: var(--display);
+      font-weight: 800;
+      font-size: 1.05rem;
+      letter-spacing: -0.02em;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      background: linear-gradient(180deg, #f8f9fc 0%, #fff 100%);
+      border-bottom: 1px solid var(--border);
+    }
+    details.reasoning-details > summary::-webkit-details-marker { display: none; }
+    details.reasoning-details[open] > summary { border-bottom: 1px solid var(--border); }
+
+    .timeline {
+      padding: 28px 26px 32px;
+      background: linear-gradient(180deg, #fff 0%, #fafbfe 100%);
+    }
+    .tl-item {
+      display: grid;
+      grid-template-columns: 36px 1fr;
+      gap: 14px;
+      position: relative;
+      padding-bottom: 20px;
+    }
+    .tl-item:last-child { padding-bottom: 0; }
+    .tl-item::before {
+      content: "";
+      position: absolute;
+      left: 17px;
+      top: 36px;
+      bottom: -4px;
+      width: 2px;
+      background: linear-gradient(180deg, var(--border), transparent);
+    }
+    .tl-item:last-child::before { display: none; }
+    .tl-item.loop-back::before {
+      background: repeating-linear-gradient(
+        180deg,
+        var(--amber),
+        var(--amber) 4px,
+        transparent 4px,
+        transparent 8px
+      );
+      opacity: 0.5;
+    }
+    .tl-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: var(--emerald-dim);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.95rem;
+      z-index: 1;
+      border: 1px solid rgba(16, 185, 129, 0.25);
+    }
+    .tl-item.retry .tl-icon {
+      background: var(--amber-dim);
+      border-color: rgba(245, 158, 11, 0.35);
+    }
+    .tl-body .tl-name {
+      font-size: 0.76rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+    .tl-body .tl-summary {
+      font-size: 0.95rem;
+      color: var(--ink-soft);
+      line-height: 1.55;
+    }
+
+    .breakdown-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+      margin-top: 8px;
+    }
+    .breakdown-table th {
+      text-align: left;
+      font-size: 0.68rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      padding: 10px 12px 10px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .breakdown-table td {
+      padding: 12px 12px 12px 0;
+      border-bottom: 1px solid var(--border);
+      font-family: var(--mono);
+      font-size: 0.82rem;
+    }
+    .breakdown-table tr.total td {
+      font-family: var(--sans);
+      font-weight: 700;
+      font-size: 1.1rem;
+      padding-top: 18px;
+      border-bottom: none;
+      color: var(--text);
+    }
+
+    .receipt-card {
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 26px 28px;
+      background: linear-gradient(165deg, #fff 0%, #f6f7fb 100%);
+      font-size: 1rem;
+      line-height: 1.5;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.8);
+    }
+    .receipt-line {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 16px;
+      padding: 11px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .receipt-line:last-of-type { border-bottom: none; }
+    .receipt-total {
+      margin-top: 12px;
+      padding-top: 20px;
+      border-top: 2px solid var(--ink);
+      font-family: var(--display);
+      font-weight: 800;
+      font-size: 1.15rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 16px;
+    }
+    .receipt-foot {
+      margin-top: 14px;
+      font-size: 0.72rem;
+      color: var(--muted);
+      line-height: 1.4;
+    }
+    .hs-small {
+      font-family: var(--mono);
+      font-size: 0.9375rem;
+      font-weight: 600;
+      color: var(--muted);
+    }
+    .technical-details {
+      margin-top: 14px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: var(--surface);
+    }
+    .technical-details > summary {
+      cursor: pointer;
+      padding: 12px 14px;
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--muted);
+      list-style: none;
+      user-select: none;
+    }
+    .technical-details > summary::-webkit-details-marker { display: none; }
+    .technical-details .inner {
+      padding: 0 14px 14px;
+      font-size: 0.85rem;
+      color: var(--muted);
+      line-height: 1.55;
+    }
+
+    .fta-callout {
+      margin-top: 24px;
+      padding: 28px 30px;
+      border-radius: var(--radius-lg);
+      background: linear-gradient(145deg, rgba(13, 159, 110, 0.12), rgba(244, 167, 37, 0.1));
+      border: 1px solid rgba(13, 159, 110, 0.28);
+      box-shadow: var(--shadow);
+    }
+    .fta-callout h4 {
+      margin: 0 0 12px;
+      font-size: 1rem;
+      font-weight: 700;
+    }
+    .fta-callout p {
+      margin: 6px 0;
+      font-size: 0.9rem;
+      color: var(--text);
+    }
+    .fta-callout .money {
+      font-family: var(--mono);
+      font-weight: 600;
+      color: #047857;
+    }
+
+    .alt-block {
+      margin-top: 20px;
+      font-size: 0.85rem;
+    }
+    .alt-block h5 {
+      margin: 0 0 10px;
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+    }
+    .alt-row {
+      padding: 12px;
+      border-radius: 8px;
+      background: var(--surface);
+      margin-bottom: 8px;
+      border: 1px solid var(--border);
+    }
+
+    .err-box {
+      background: linear-gradient(135deg, #fff7ed, #ffedd5);
+      border: 1px solid rgba(234, 88, 12, 0.35);
+      color: #9a3412;
+      padding: 20px 22px;
+      border-radius: var(--radius);
+      margin-top: 16px;
+      font-size: 0.98rem;
+      line-height: 1.55;
+      box-shadow: 0 8px 32px rgba(234, 88, 12, 0.1);
+    }
+
+    footer {
+      text-align: center;
+      padding: 48px 24px 56px;
+      font-size: 0.88rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      background: linear-gradient(180deg, #fff 0%, #f4f5f9 100%);
+    }
+    footer a {
+      color: var(--ink);
+      text-decoration: none;
+      font-weight: 600;
+      border-bottom: 1px solid rgba(255, 92, 77, 0.35);
+      margin: 0 4px;
+      transition: color 0.15s, border-color 0.15s;
+    }
+    footer a:hover { color: var(--coral); border-bottom-color: var(--coral); }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:4px;">
+        <div class="logo">Landed</div>
+        <div class="hero-badge"><span class="dot" aria-hidden="true"></span> Cross-border cost clarity</div>
+      </div>
+      <h1>Know the true price before checkout.</h1>
+      <p class="lead">AI-powered landed cost intelligence for Indian D2C cross-border commerce</p>
+      <p class="sub">See what your international buyer really pays—import charges, local tax, and any trade-deal savings—explained in everyday language.</p>
+    </div>
+  </header>
+
+  <div class="stats-strip">
+    <div class="stats-grid">
+      <div class="stat-card">
+        <strong>48%</strong>
+        <p>Cross-border shoppers abandon carts due to unexpected costs.</p>
+        <cite>Baymard Institute, 2025</cite>
+      </div>
+      <div class="stat-card">
+        <strong>58%</strong>
+        <p>Buyers report surprise customs charges on delivery.</p>
+        <cite>Avalara Global Survey, Jul 2024</cite>
+      </div>
+      <div class="stat-card">
+        <strong>49%</strong>
+        <p>Who face surprise fees refuse delivery entirely.</p>
+        <cite>Avalara, 2024</cite>
+      </div>
+      <div class="stat-card">
+        <strong>$260B</strong>
+        <p>Recoverable revenue tied to surprise-cost abandonment.</p>
+        <cite>Neontri analysis, 2025</cite>
+      </div>
+    </div>
+  </div>
+
+  <section class="section">
+    <p class="section-title">Architecture</p>
+    <h2>How it works</h2>
+    <div class="pipeline-wrap">
+      <div class="pipeline" id="pipeline">
+        <div class="pipe-node"><div class="pipe-card"><div class="pipe-icon">🧪</div><div class="pipe-name">Material</div><div class="pipe-hint">Extract composition & craft</div></div></div>
+        <div class="pipe-connector">→</div>
+        <div class="pipe-node"><div class="pipe-card"><div class="pipe-icon">📋</div><div class="pipe-name">Function</div><div class="pipe-hint">Category & construction</div></div></div>
+        <div class="pipe-connector">→</div>
+        <div class="pipe-node"><div class="pipe-card"><div class="pipe-icon">🔍</div><div class="pipe-name">Match</div><div class="pipe-hint">Find similar products in our library</div></div></div>
+        <div class="pipe-connector">→</div>
+        <div class="pipe-node"><div class="pipe-card"><div class="pipe-icon">🎯</div><div class="pipe-name">Category</div><div class="pipe-hint">Pick the best import category</div></div></div>
+        <div class="pipe-connector">→</div>
+        <div class="pipe-node"><div class="pipe-card"><div class="pipe-icon">✅</div><div class="pipe-name">Double-check</div><div class="pipe-hint">Catch common mix-ups</div></div></div>
+        <div class="pipe-connector">→</div>
+        <div class="pipe-node"><div class="pipe-card"><div class="pipe-icon">💰</div><div class="pipe-name">Total cost</div><div class="pipe-hint">Duty, tax, and currency</div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="try-it">
+    <p class="section-title">Interactive</p>
+    <h2>Try it</h2>
+    <div class="two-col">
+      <div class="panel panel-glow">
+        <form id="form">
+          <label for="product-name">What are you shipping?</label>
+          <p class="form-hint">One product name or short line is enough. Add more detail in the next box if you want a tighter estimate.</p>
+          <input id="product-name" name="product_name" required autocomplete="off" placeholder="e.g. Marble chess set with stone inlay" />
+
+          <label for="product-notes">Extra detail <span style="text-transform:none;letter-spacing:0;font-weight:500;color:var(--muted);">(optional)</span></label>
+          <textarea id="product-notes" name="product_notes" placeholder="Materials, craft, size, brand — anything that helps. Leave blank if you’re unsure."></textarea>
+
+          <label for="price">Price in INR</label>
+          <input id="price" name="price" type="number" min="1" step="0.01" required value="4500" />
+
+          <label for="country">Ship to</label>
+          <select id="country" name="country">
+            <option value="AE">United Arab Emirates</option>
+            <option value="US">United States</option>
+            <option value="GB">United Kingdom</option>
+            <option value="AU">Australia</option>
+            <option value="SA">Saudi Arabia</option>
+          </select>
+
+          <details class="advanced-block" id="advanced-fields">
+            <summary>Advanced — material &amp; weight (optional)</summary>
+            <div class="advanced-inner">
+              <label for="material-adv">Material</label>
+              <input id="material-adv" name="material" autocomplete="off" placeholder="e.g. Sterling silver 925" />
+              <label for="weight-adv">Weight (grams)</label>
+              <input id="weight-adv" name="weight" type="number" min="0" step="1" placeholder="Optional" />
+            </div>
+          </details>
+
+          <button type="submit" class="btn-calc" id="submit">Calculate landed cost</button>
+
+          <div class="llm-tip">
+            <strong>How Landed thinks:</strong> We use secure cloud AI to read your product description the way a careful buyer would—then we translate that into import categories and costs. You do not need any special software installed.
+          </div>
+        </form>
+
+        <div class="loading-panel" id="loading">
+          <div style="font-weight:600;margin-bottom:12px;">Agent pipeline</div>
+          <div class="load-step" data-step="0"><div class="dot"></div><span>Extracting materials…</span></div>
+          <div class="load-step" data-step="1"><div class="dot"></div><span>Analyzing function…</span></div>
+          <div class="load-step" data-step="2"><div class="dot"></div><span>Finding similar products…</span></div>
+          <div class="load-step" data-step="3"><div class="dot"></div><span>Picking the best import category…</span></div>
+          <div class="load-step" data-step="4"><div class="dot"></div><span>Double-checking for mix-ups…</span></div>
+          <div class="load-step" data-step="5"><div class="dot"></div><span>Adding up duty and tax…</span></div>
+        </div>
+
+        <p id="api-endpoint-hint" style="margin:16px 0 0;font-size:0.78rem;color:var(--muted);line-height:1.5;"></p>
+      </div>
+
+      <div class="panel">
+        <h3 style="margin:0 0 10px;font-family:var(--display);font-size:1.15rem;font-weight:800;letter-spacing:-0.02em;">Example products</h3>
+        <p style="margin:0 0 16px;font-size:0.92rem;color:var(--muted);line-height:1.5;">Tap a card to fill the form — then run the calculator.</p>
+        <div class="examples-grid" id="examples"></div>
+      </div>
+    </div>
+
+    <div id="results-panel">
+      <p class="section-title" style="margin-top:8px;">Results</p>
+      <h2>Your estimate</h2>
+      <div id="err-container"></div>
+      <div class="panel" id="classification-card" style="padding:0;border:none;background:transparent;box-shadow:none;"></div>
+
+      <div class="reasoning-block">
+        <details class="reasoning-details" id="reasoning-details">
+          <summary>
+            How we got this answer
+            <span style="font-size:0.75rem;font-weight:500;color:var(--muted);">Step-by-step</span>
+          </summary>
+          <p style="margin:0 0 16px;padding:0 20px;font-size:0.875rem;color:var(--muted);line-height:1.5;">Each step is what our system figured out from your description—in words you can skim in a few seconds.</p>
+          <div class="timeline" id="timeline"></div>
+        </details>
+      </div>
+
+      <div class="panel" style="margin-top:24px;">
+        <h3 style="margin:0 0 20px;font-family:var(--display);font-size:1.2rem;font-weight:800;letter-spacing:-0.02em;">Cost breakdown</h3>
+        <div id="breakdown"></div>
+      </div>
+
+      <div id="fta-slot"></div>
+      <div id="alternatives-slot"></div>
+      <p id="disclaimer" class="muted" style="margin-top:20px;font-size:0.82rem;color:var(--muted);"></p>
+    </div>
+  </section>
+
+  <footer>
+    Built by Kartheek · Powered by LangGraph ·
+    <a href="/eval">See our accuracy scorecard →</a>
+    ·
+    <a href="#" id="docs-link" target="_blank" rel="noopener">API docs</a>
+  </footer>
+
+  <script>
+    (function () {
+      var origin =
+        typeof window !== "undefined" &&
+        window.location.origin &&
+        window.location.protocol !== "file:"
+          ? window.location.origin
+          : "http://127.0.0.1:8000";
+      var API = origin + "/api/v1/landed-cost";
+
+      var hint = document.getElementById("api-endpoint-hint");
+      if (hint) {
+        hint.innerHTML =
+          'Requests go to <span style="font-family:var(--mono);font-size:0.74rem;">' +
+          origin +
+          '/api/v1/landed-cost</span> (same host as this page—works for shared / tunnel URLs). ' +
+          "Sample data is shown if the server is unreachable.";
+      }
+
+      const EXAMPLES = [
+        { title: "Sterling Silver Kundan Earrings", description: "Handcrafted earrings with kundan stone setting on sterling silver base", material: "Sterling silver 925", weight: 22, price: 4500, country: "AE", ambiguous: false },
+        { title: "Pure Silk Banarasi Saree", description: "Handwoven pure silk saree with gold zari work, traditional Banarasi design from Varanasi", material: "Pure silk with gold zari thread", weight: 800, price: 12000, country: "GB", ambiguous: false },
+        { title: "Organic Turmeric Powder", description: "100% organic turmeric powder from Erode, Tamil Nadu. 500g pack", material: "Turmeric (Curcuma longa)", weight: 500, price: 450, country: "US", ambiguous: false },
+        { title: "Marble Chess Set with Inlay", description: "Hand-carved marble chess set with semi-precious stone inlay, Agra craftsmanship, 12x12 inches", material: "Marble with semi-precious stone inlay", weight: 5000, price: 8000, country: "AU", ambiguous: true },
+      ];
+
+      const MOCK = {
+        hs_code: "7113.11",
+        hs_description: "Articles of jewelry and parts thereof, of silver",
+        classification_confidence: 0.91,
+        confidence_label: "✅ High confidence — safe to use for pricing",
+        classification_reasoning: "Sterling silver base with kundan setting: primary material is silver (925). Kundan is a technique, not a separate heading — precious metal jewelry stands.",
+        simple_explanation: "Think of it as real silver jewelry—customs groups it with other precious-metal jewelry for import duty, not with cheap costume jewelry.",
+        key_factors: ["material: sterling silver 925", "wearable decorative (jewelry)", "technique: kundan"],
+        alternatives: [
+          { hs_code: "7117.19", description: "Imitation jewelry", confidence: 0.06, why_not: "Real silver, not base metal imitation." },
+        ],
+        ambiguous_classification: false,
+        reasoning_chain: [
+          { step: "material_extraction", summary: "We read your product as mainly sterling silver 925. Also mentioned: kundan stones. Craft / tradition noted: kundan." },
+          { step: "function_analysis", summary: "Something you wear or use as a personal accessory. Best described as: jewelry. How it's made: hand assembled." },
+          { step: "hs_retrieval", summary: "We matched your item to similar lines in a tariff library and pulled 5 possibilities: 7113.11, 7113.19, 7117.19, 7116.20, 8306.29." },
+          { step: "classification", summary: "The code that fits best right now is 7113.11 — silver jewelry. We're about 91% sure; lower % means customs might see it differently." },
+          { step: "verification", summary: "Looks consistent — we're about 91% comfortable using this code for pricing." },
+          { step: "duty_computation", summary: "In AED, your buyer pays about 208.85 AED all-in (product + import duty + tax) at our estimate, using code 7113.11. Duty came to 0 AED and tax 9.95 AED. Trade deal in play: India-UAE CEPA. That deal can save roughly 9.95 AED on duty versus standard rates." },
+        ],
+        breakdown: {
+          product_value_inr: 4500,
+          product_value_dest: 198.9,
+          currency: "AED",
+          exchange_rate: 0.0442,
+          mfn_duty_rate_pct: 5,
+          effective_duty_rate_pct: 0,
+          duty_type: "FTA",
+          duty_amount: 0,
+          vat_name: "VAT",
+          vat_rate_pct: 5,
+          vat_amount: 9.95,
+          total_landed_cost: 208.85,
+          de_minimis_applied: false,
+        },
+        fta_savings: {
+          fta_name: "India-UAE CEPA",
+          preferential_rate: 0,
+          duty_with_fta: 0,
+          duty_without_fta: 9.95,
+          savings_per_order: 9.95,
+          requires_coo: true,
+          rules_of_origin: "Eligibility: At least 30% of product value must be added in India",
+        },
+        disclaimer: "Estimates are indicative. Actual duties may vary based on customs assessment.",
+        error: null,
+      };
+
+      const MOCK_CHESS = JSON.parse(JSON.stringify(MOCK));
+      MOCK_CHESS.hs_code = "9504.90";
+      MOCK_CHESS.hs_description = "Chess and similar games — ambiguous vs worked marble 6802";
+      MOCK_CHESS.classification_confidence = 0.62;
+      MOCK_CHESS.confidence_label = "⚡ Moderate confidence — worth a quick review";
+      MOCK_CHESS.ambiguous_classification = true;
+      MOCK_CHESS.simple_explanation =
+        "It's a playable chess set, so most of the time customs treats it like a board game. Because it's fancy marble, some officers might argue it's decorative stone instead—that's why we're not 100% sure.";
+      MOCK_CHESS.classification_reasoning =
+        "Essential character: game apparatus vs ornamental stone article; medium confidence under 9504.90.";
+      MOCK_CHESS.reasoning_chain = [
+        { step: "material_extraction", summary: "We read your product as mainly marble. Also mentioned: semi-precious inlay." },
+        { step: "function_analysis", summary: "Game, toy, or play item. Best described as: game." },
+        { step: "hs_retrieval", summary: "We matched your item to similar lines in a tariff library and pulled 2 possibilities: 9504.90, 6802." },
+        { step: "classification", summary: "The code that fits best right now is 9504.90 — chess as a game. We're about 62% sure; lower % means customs might see it differently." },
+        { step: "verification", summary: "We scanned for common customs mix-ups and noticed: marble chess could also be worked stone art. Overall confidence is about 62%." },
+        { step: "hs_retrieval", summary: "We matched your item to similar lines in a tariff library and pulled 4 possibilities: 9504.90, 6802, 6913, 9405. We widened the search once because the first answer looked uncertain." },
+        { step: "classification", summary: "The code that fits best right now is 9504.90 — still the playable-set angle. We're about 62% sure; lower % means customs might see it differently." },
+        { step: "verification", summary: "We're only about 62% sure; worth a second look before you rely on it for legal filings." },
+        { step: "duty_computation", summary: "In AUD, your buyer pays about 170.94 AUD all-in (product + import duty + tax) at our estimate, using code 9504.90. Duty came to 7.4 AUD and tax 15.54 AUD. Trade deal in play: India-Australia ECTA. That deal can save roughly 7.4 AUD on duty versus standard rates." },
+      ];
+      MOCK_CHESS.breakdown = {
+        product_value_inr: 8000,
+        product_value_dest: 148.0,
+        currency: "AUD",
+        exchange_rate: 0.0185,
+        mfn_duty_rate_pct: 5,
+        effective_duty_rate_pct: 5,
+        duty_type: "MFN",
+        duty_amount: 7.4,
+        vat_name: "GST",
+        vat_rate_pct: 10,
+        vat_amount: 15.54,
+        total_landed_cost: 170.94,
+        de_minimis_applied: false,
+      };
+      MOCK_CHESS.fta_savings = {
+        fta_name: "India-Australia ECTA",
+        preferential_rate: 0,
+        duty_with_fta: 0,
+        duty_without_fta: 7.4,
+        savings_per_order: 7.4,
+        requires_coo: true,
+        rules_of_origin: "Eligibility: At least 35% regional value content (see agreement text for details)",
+      };
+
+      const stepIcons = {
+        material_extraction: "🧪",
+        function_analysis: "📋",
+        hs_retrieval: "🔍",
+        classification: "🎯",
+        verification: "✅",
+        duty_computation: "💰",
+        pipeline: "⚠",
+      };
+
+      function stepLabel(step) {
+        const m = {
+          material_extraction: "📦 Materials identified",
+          function_analysis: "🎯 Product purpose",
+          hs_retrieval: "🔍 Finding matching categories",
+          classification: "🏷️ Best category match",
+          verification: "✅ Verification check",
+          duty_computation: "💰 Final cost calculation",
+          pipeline: "Note",
+        };
+        return m[step] || step.replace(/_/g, " ");
+      }
+
+      function sanitizeStepSummary(s) {
+        if (s == null) return "";
+        var t = String(s);
+        if (/ollama|groq|\.env|api key|pull mistral|uvicorn|GROQ_API_KEY|OLLAMA_MODEL/i.test(t)) {
+          return "This step encountered an issue — results may be less accurate.";
+        }
+        return t;
+      }
+
+      function confidenceLabelFromScore(c) {
+        var x = Number(c) || 0;
+        if (x >= 0.8) return "✅ High confidence — safe to use for pricing";
+        if (x >= 0.6) return "⚡ Moderate confidence — worth a quick review";
+        return "⚠️ Low confidence — we recommend expert verification";
+      }
+
+      function plainEnglishGuard(text) {
+        if (text == null) return "";
+        var t = String(text);
+        t = t.replace(/\bCTH\b/gi, "");
+        t = t.replace(/\bMFN\b/gi, "standard import");
+        t = t.replace(/\bHS heading\b/gi, "import category");
+        t = t.replace(/\bsubheading\b/gi, "category");
+        t = t.replace(/\btariff schedule\b/gi, "import rulebook");
+        t = t.replace(/\bHS code\b/gi, "import category code");
+        t = t.replace(/\bHarmonized System\b/gi, "international product coding system");
+        t = t.replace(/\s{2,}/g, " ").replace(/^\s+|\s+$/g, "");
+        return t;
+      }
+
+      function recalcDemoBreakdown(b, priceInr) {
+        if (!b) return;
+        b.product_value_inr = priceInr;
+        var rate = Number(b.exchange_rate);
+        if (!isFinite(rate) || rate <= 0) rate = 0.0442;
+        b.exchange_rate = rate;
+        b.product_value_dest = +(priceInr * rate).toFixed(2);
+        var dPct = Number(b.effective_duty_rate_pct);
+        if (!isFinite(dPct)) dPct = 0;
+        b.duty_amount = +(b.product_value_dest * (dPct / 100)).toFixed(2);
+        var vPct = Number(b.vat_rate_pct);
+        if (!isFinite(vPct)) vPct = 0;
+        var base = b.product_value_dest + b.duty_amount;
+        b.vat_amount = +(base * (vPct / 100)).toFixed(2);
+        b.total_landed_cost = +(b.product_value_dest + b.duty_amount + b.vat_amount).toFixed(2);
+      }
+
+      function buildDemoMock(payload, chess) {
+        var data = JSON.parse(JSON.stringify(chess ? MOCK_CHESS : MOCK));
+        recalcDemoBreakdown(data.breakdown, payload.price_inr);
+        if (data.fta_savings && data.fta_savings.duty_without_fta != null && chess) {
+          data.fta_savings.duty_without_fta = +(data.breakdown.product_value_dest * 0.05).toFixed(2);
+          var sav = data.fta_savings.duty_without_fta - (data.fta_savings.duty_with_fta || 0);
+          data.fta_savings.savings_per_order = +sav.toFixed(2);
+        }
+        data.error = null;
+        return data;
+      }
+
+      function displayRulesOfOrigin(ro) {
+        if (!ro) return "";
+        if (/value addition\s*>?=\s*30/i.test(ro)) {
+          return "Eligibility: At least 30% of product value must be added in India";
+        }
+        if (/RVC\s*>?=\s*35/i.test(ro)) {
+          return "Eligibility: At least 35% of value must come from the region (see agreement for exact rules)";
+        }
+        return ro;
+      }
+
+      function formatINR(n) {
+        try {
+          return "₹" + Number(n).toLocaleString("en-IN", { maximumFractionDigits: 2 });
+        } catch (e) {
+          return "₹" + n;
+        }
+      }
+
+      function confidenceClass(c) {
+        const x = Number(c) || 0;
+        if (x >= 0.8) return "high";
+        if (x >= 0.6) return "med";
+        return "low";
+      }
+
+      function detectRetries(chain) {
+        const idx = [];
+        let seen = {};
+        (chain || []).forEach((row, i) => {
+          const s = row.step;
+          if (s === "hs_retrieval" && seen[s] !== undefined) idx.push(i);
+          seen[s] = i;
+        });
+        return new Set(idx);
+      }
+
+      function renderResults(data, usedMock) {
+        const panel = document.getElementById("results-panel");
+        const errEl = document.getElementById("err-container");
+        errEl.innerHTML = "";
+        if (usedMock || data.error) {
+          errEl.innerHTML =
+            '<div class="err-box" style="background:#fef3c7;border-color:rgba(245,158,11,0.4);color:#92400e;">Our AI engine is temporarily unavailable. Showing a sample result so you can see how Landed works.</div>';
+        }
+
+        const conf = Number(data.classification_confidence) || 0;
+        const confPill = confidenceLabelFromScore(conf);
+
+        let ambHtml = "";
+        if (data.ambiguous_classification) {
+          ambHtml =
+            '<div class="callout-warn"><strong>Heads up</strong> — This product could fall into more than one customs category. We’ve picked the most likely one, but you may want a customs broker to confirm before setting final prices.</div>';
+        }
+
+        const descPlain = data.hs_description || "";
+        document.getElementById("classification-card").innerHTML =
+          '<div class="result-hero">' +
+          '<div class="cls-plain">Your product falls under: <strong>' +
+          escapeHtml(descPlain || "—") +
+          "</strong></div>" +
+          '<div class="hs-row"><span>HS Code</span><span class="hs-code-val">' +
+          escapeHtml(data.hs_code || "—") +
+          "</span></div>" +
+          '<div class="cls-header">' +
+          '<span class="pill-conf ' +
+          confidenceClass(conf) +
+          '">' +
+          escapeHtml(confPill) +
+          " · " +
+          Math.round(conf * 100) +
+          "%</span></div>" +
+          ambHtml +
+          '<div class="factors">' +
+          (data.key_factors || [])
+            .map(function (k) {
+              return '<span class="factor-pill">' + escapeHtml(k) + "</span>";
+            })
+            .join("") +
+          "</div></div>";
+
+        const chain = data.reasoning_chain || [];
+        const retrySet = detectRetries(chain);
+        const timeline = document.getElementById("timeline");
+        timeline.innerHTML = chain
+          .map(function (row, i) {
+            const isRetry = retrySet.has(i);
+            const summ = sanitizeStepSummary(row.summary || "");
+            return (
+              '<div class="tl-item' +
+              (isRetry ? " retry loop-back" : "") +
+              '">' +
+              '<div class="tl-icon">' +
+              (isRetry ? "↻" : stepIcons[row.step] || "•") +
+              "</div>" +
+              '<div class="tl-body">' +
+              '<div class="tl-name">' +
+              escapeHtml(stepLabel(row.step)) +
+              (isRetry ? " (second look)" : "") +
+              "</div>" +
+              '<div class="tl-summary">' +
+              escapeHtml(summ) +
+              "</div></div></div>"
+            );
+          })
+          .join("");
+
+        const b = data.breakdown || {};
+        const cur = esc(b.currency);
+        const dutyPct = b.effective_duty_rate_pct != null ? Number(b.effective_duty_rate_pct) : 0;
+        const vatPct = b.vat_rate_pct != null ? Number(b.vat_rate_pct) : 0;
+        const vatLabel = esc(b.vat_name || "Tax");
+        document.getElementById("breakdown").innerHTML =
+          '<div class="receipt-card">' +
+          '<div class="receipt-line"><span>Product price</span><span>' +
+          formatINR(b.product_value_inr) +
+          (b.product_value_dest != null ? ' <span style="color:var(--muted);font-weight:500;">(' + num(b.product_value_dest) + " " + cur + ")</span>" : "") +
+          "</span></div>" +
+          '<div class="receipt-line"><span>Import duty (' +
+          num(dutyPct) +
+          "%)</span><span>" +
+          (b.duty_amount != null ? num(b.duty_amount) + " " + cur : "—") +
+          "</span></div>" +
+          '<div class="receipt-line"><span>' +
+          vatLabel +
+          " (" +
+          num(vatPct) +
+          "%)</span><span>" +
+          (b.vat_amount != null ? num(b.vat_amount) + " " + cur : "—") +
+          "</span></div>" +
+          '<div class="receipt-total"><span>Total your buyer pays</span><span>' +
+          (b.total_landed_cost != null ? num(b.total_landed_cost) + " " + cur : "—") +
+          "</span></div>" +
+          '<div class="receipt-foot">Exchange rate used: 1 INR ≈ ' +
+          (b.exchange_rate != null ? String(b.exchange_rate) : "—") +
+          " " +
+          cur +
+          " (indicative). " +
+          (b.de_minimis_applied ? "Small-order exemption applied. " : "") +
+          "</div></div>";
+
+        const fta = data.fta_savings || {};
+        const ftaSlot = document.getElementById("fta-slot");
+        if (fta.fta_name && (fta.savings_per_order != null || fta.preferential_rate != null)) {
+          const dutyFrom = fta.duty_without_fta != null ? num(fta.duty_without_fta) : "—";
+          const dutyTo = fta.duty_with_fta != null ? num(fta.duty_with_fta) : "0";
+          const sav = fta.savings_per_order != null ? num(fta.savings_per_order) : "—";
+          const curF = esc(data.breakdown && data.breakdown.currency ? data.breakdown.currency : "");
+          ftaSlot.innerHTML =
+            '<div class="fta-callout">' +
+            "<h4>Trade deal savings · " +
+            escapeHtml(fta.fta_name) +
+            "</h4>" +
+            "<p>India has a trade agreement with this country that can <strong>lower import duty</strong> when your paperwork qualifies.</p>" +
+            '<p class="money">Rough duty savings: ~' +
+            curF +
+            " " +
+            sav +
+            " per shipment (indicative)</p>" +
+            "<p><strong>If there were no deal:</strong> about " +
+            dutyFrom +
+            " " +
+            curF +
+            " import duty · <strong>With the deal:</strong> about " +
+            dutyTo +
+            " " +
+            curF +
+            "</p>" +
+            "<p><strong>To get this rate:</strong> " +
+            (fta.requires_coo
+              ? "Your shipment needs a Certificate of Origin (your freight forwarder can usually arrange this)."
+              : "Check the agreement text for what paperwork is required.") +
+            "</p>" +
+            "<p><strong>Eligibility</strong> — " +
+            escapeHtml(displayRulesOfOrigin(fta.rules_of_origin || "")) +
+            "</p></div>";
+        } else {
+          ftaSlot.innerHTML =
+            '<p style="margin-top:16px;font-size:0.85rem;color:var(--muted);">No trade-deal savings in our sample data for this route, or they don’t apply to this product.</p>';
+        }
+
+        const alts = data.alternatives || [];
+        const altSlot = document.getElementById("alternatives-slot");
+        if (alts.length) {
+          altSlot.innerHTML =
+            '<div class="alt-block panel" style="margin-top:16px;"><h5>Other categories customs might consider</h5>' +
+            alts
+              .map(function (a) {
+                return (
+                  '<div class="alt-row"><strong style="font-family:var(--mono)">' +
+                  escapeHtml(a.hs_code) +
+                  "</strong> — " +
+                  escapeHtml(a.description) +
+                  '<br/><span style="color:var(--muted);font-size:0.8rem;">' +
+                  Math.round((Number(a.confidence) || 0) * 100) +
+                  "% likely · " +
+                  escapeHtml(a.why_not || "") +
+                  "</span></div>"
+                );
+              })
+              .join("") +
+            "</div>";
+        } else {
+          altSlot.innerHTML = "";
+        }
+
+        document.getElementById("disclaimer").textContent = data.disclaimer || "";
+
+        if (data.simple_explanation) {
+          document.getElementById("classification-card").innerHTML +=
+            '<div class="plain-summary" style="margin-top:20px;border-radius:var(--radius-lg);"><span class="lbl">What this means for you</span>' +
+            escapeHtml(plainEnglishGuard(data.simple_explanation)) +
+            "</div>";
+        }
+        if (data.classification_reasoning) {
+          document.getElementById("classification-card").innerHTML +=
+            '<details class="technical-details" style="margin-top:16px;border-radius:var(--radius);"><summary>Show technical details</summary><div class="inner">' +
+            escapeHtml(data.classification_reasoning) +
+            "</div></details>";
+        }
+
+        panel.classList.add("visible");
+        panel.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+
+      function num(x) {
+        if (x == null) return "—";
+        var n = Number(x);
+        if (isNaN(n)) return String(x);
+        return n.toLocaleString("en-IN", { maximumFractionDigits: 2 });
+      }
+
+      function esc(s) {
+        return s == null ? "" : String(s);
+      }
+
+      function escapeHtml(s) {
+        if (s == null) return "";
+        return String(s)
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;");
+      }
+
+      function fillExample(ex) {
+        document.getElementById("product-name").value = ex.title;
+        document.getElementById("product-notes").value = ex.description || "";
+        document.getElementById("material-adv").value = ex.material || "";
+        document.getElementById("weight-adv").value = ex.weight != null ? ex.weight : "";
+        document.getElementById("price").value = ex.price;
+        document.getElementById("country").value = ex.country;
+        document.getElementById("try-it").scrollIntoView({ behavior: "smooth" });
+      }
+
+      function buildExamples() {
+        var root = document.getElementById("examples");
+        EXAMPLES.forEach(function (ex) {
+          var d = document.createElement("div");
+          d.className = "ex-card";
+          d.innerHTML =
+            (ex.ambiguous ? '<span class="badge-amb">⚠️ Ambiguous</span>' : "") +
+            "<h4>" +
+            escapeHtml(ex.title) +
+            "</h4>" +
+            "<p>" +
+            escapeHtml(ex.description) +
+            '</p><div class="ex-meta">' +
+            '<span class="tag">' +
+            escapeHtml(ex.material) +
+            "</span>" +
+            '<span class="tag price">' +
+            formatINR(ex.price) +
+            "</span>" +
+            '<span class="tag">' +
+            escapeHtml(ex.country) +
+            "</span></div>";
+          d.addEventListener("click", function () {
+            fillExample(ex);
+          });
+          root.appendChild(d);
+        });
+      }
+
+      var loadTimer = null;
+      var loadInterval = null;
+      var minLoadMs = 5200;
+
+      function showLoading(active) {
+        var el = document.getElementById("loading");
+        var steps = el.querySelectorAll(".load-step");
+        if (!active) {
+          el.classList.remove("active");
+          steps.forEach(function (s) {
+            s.classList.remove("active", "done");
+          });
+          if (loadTimer) clearTimeout(loadTimer);
+          if (loadInterval) clearInterval(loadInterval);
+          loadTimer = loadInterval = null;
+          return;
+        }
+        el.classList.add("active");
+        var i = 0;
+        steps.forEach(function (s, j) {
+          s.classList.toggle("done", j < i);
+          s.classList.toggle("active", j === i);
+        });
+        loadInterval = setInterval(function () {
+          i++;
+          if (i >= steps.length) {
+            i = steps.length - 1;
+          }
+          steps.forEach(function (s, j) {
+            s.classList.toggle("done", j < i);
+            s.classList.toggle("active", j === i);
+          });
+        }, 820);
+      }
+
+      document.getElementById("form").addEventListener("submit", function (e) {
+        e.preventDefault();
+        var submit = document.getElementById("submit");
+        submit.disabled = true;
+        showLoading(true);
+        var t0 = Date.now();
+
+        var payload = {
+          product_title: document.getElementById("product-name").value.trim(),
+          product_description: document.getElementById("product-notes").value.trim() || null,
+          material: document.getElementById("material-adv").value.trim() || null,
+          weight_grams: document.getElementById("weight-adv").value
+            ? parseInt(document.getElementById("weight-adv").value, 10)
+            : null,
+          price_inr: parseFloat(document.getElementById("price").value),
+          destination_country: document.getElementById("country").value,
+        };
+
+        var chess =
+          /marble/i.test(payload.product_title + " " + (payload.product_description || "")) &&
+          /chess/i.test(payload.product_title + " " + (payload.product_description || ""));
+
+        fetch(API, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload),
+        })
+          .then(function (res) {
+            return res.json().then(function (body) {
+              return { ok: res.ok, status: res.status, body: body };
+            });
+          })
+          .then(function (r) {
+            var elapsed = Date.now() - t0;
+            var rest = Math.max(0, minLoadMs - elapsed);
+            loadTimer = setTimeout(function () {
+              showLoading(false);
+              submit.disabled = false;
+              if (
+                r.ok &&
+                r.body &&
+                r.body.hs_code != null &&
+                r.body.breakdown &&
+                !r.body.detail
+              ) {
+                if (r.body.error) {
+                  renderResults(buildDemoMock(payload, chess), true);
+                } else {
+                  renderResults(r.body, false);
+                }
+              } else {
+                renderResults(buildDemoMock(payload, chess), true);
+              }
+            }, rest);
+          })
+          .catch(function () {
+            var elapsed = Date.now() - t0;
+            var rest = Math.max(0, minLoadMs - elapsed);
+            loadTimer = setTimeout(function () {
+              showLoading(false);
+              submit.disabled = false;
+              renderResults(buildDemoMock(payload, chess), true);
+            }, rest);
+          });
+      });
+
+      buildExamples();
+
+      var dl = document.getElementById("docs-link");
+      if (dl) dl.href = window.location.origin.replace(/\/demo\/?$/, "") + "/docs";
+    })();
+  </script>
+</body>
+</html>

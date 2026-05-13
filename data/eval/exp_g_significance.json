@@ -1,0 +1,146 @@
+{
+  "presets_run": [
+    {
+      "india_atlas_landed_rag_vs_india_atlas_no_rag": {
+        "n_pairs": 53,
+        "ids_intersection_only": true,
+        "india_atlas_landed_rag": {
+          "acc_match4_pct": 45.283,
+          "correct": 24
+        },
+        "india_atlas_no_rag": {
+          "acc_match4_pct": 22.6415,
+          "correct": 12
+        },
+        "difference_b_minus_a_pct": -22.6415,
+        "contingency": {
+          "india_atlas_landed_rag_only_correct": 16,
+          "india_atlas_no_rag_only_correct": 4,
+          "both_correct": 8,
+          "both_wrong": 25
+        },
+        "mcnemar_exact_two_sided_p": 0.011818,
+        "discordant_total": 20,
+        "bootstrap_b_minus_acc_pct_CI95": [
+          -37.7358,
+          -7.5472
+        ],
+        "files": {
+          "a": "data/eval/results_atlas_india_landed.json",
+          "b": "data/eval/results_india_cbp_no_rag.json"
+        }
+      }
+    },
+    {
+      "india_d2c_landed_rag_vs_india_d2c_no_rag": {
+        "n_pairs": 61,
+        "ids_intersection_only": true,
+        "india_d2c_landed_rag": {
+          "acc_match4_pct": 75.4098,
+          "correct": 46
+        },
+        "india_d2c_no_rag": {
+          "acc_match4_pct": 31.1475,
+          "correct": 19
+        },
+        "difference_b_minus_a_pct": -44.2623,
+        "contingency": {
+          "india_d2c_landed_rag_only_correct": 30,
+          "india_d2c_no_rag_only_correct": 3,
+          "both_correct": 16,
+          "both_wrong": 12
+        },
+        "mcnemar_exact_two_sided_p": 1e-06,
+        "discordant_total": 33,
+        "bootstrap_b_minus_acc_pct_CI95": [
+          -59.0164,
+          -29.5082
+        ],
+        "files": {
+          "a": "docs/benchmark/benchmark_landed.json",
+          "b": "data/eval/results_india_d2c_no_rag.json"
+        }
+      }
+    },
+    {
+      "india_atlas_landed_rag_vs_india_atlas_oracle": {
+        "n_pairs": 53,
+        "ids_intersection_only": true,
+        "india_atlas_landed_rag": {
+          "acc_match4_pct": 45.283,
+          "correct": 24
+        },
+        "india_atlas_oracle": {
+          "acc_match4_pct": 30.1887,
+          "correct": 16
+        },
+        "difference_b_minus_a_pct": -15.0943,
+        "contingency": {
+          "india_atlas_landed_rag_only_correct": 12,
+          "india_atlas_oracle_only_correct": 4,
+          "both_correct": 12,
+          "both_wrong": 25
+        },
+        "mcnemar_exact_two_sided_p": 0.076813,
+        "discordant_total": 16,
+        "bootstrap_b_minus_acc_pct_CI95": [
+          -30.1887,
+          -1.8868
+        ],
+        "files": {
+          "a": "data/eval/results_atlas_india_landed.json",
+          "b": "data/eval/results_india_cbp_oracle.json"
+        }
+      }
+    },
+    {
+      "china_atlas_landed_rag_vs_china_atlas_no_rag": {
+        "n_pairs": 387,
+        "ids_intersection_only": true,
+        "china_atlas_landed_rag": {
+          "acc_match4_pct": 32.5581,
+          "correct": 126
+        },
+        "china_atlas_no_rag": {
+          "acc_match4_pct": 15.2455,
+          "correct": 59
+        },
+        "difference_b_minus_a_pct": -17.3127,
+        "contingency": {
+          "china_atlas_landed_rag_only_correct": 85,
+          "china_atlas_no_rag_only_correct": 18,
+          "both_correct": 41,
+          "both_wrong": 243
+        },
+        "mcnemar_exact_two_sided_p": 0.0,
+        "discordant_total": 103,
+        "bootstrap_b_minus_acc_pct_CI95": [
+          -22.2222,
+          -12.6615
+        ],
+        "files": {
+          "a": "data/eval/results_atlas_china_landed.json",
+          "b": "data/eval/results_china_cbp_no_rag.json"
+        }
+      }
+    }
+  ],
+  "skipped": [],
+  "oracle_vs_rag_bootstrap": {
+    "n_pairs": 53,
+    "n_resamples": 10000,
+    "seed": 42,
+    "prop_oracle_gt_rag": 0.0145,
+    "bootstrap_oracle_minus_rag_acc_pct_CI95": [
+      -28.3019,
+      -1.8868
+    ],
+    "mean_bootstrap_oracle_minus_rag_acc_pct": -15.1355,
+    "files": {
+      "rag": "data/eval/results_atlas_india_landed.json",
+      "oracle": "data/eval/results_india_cbp_oracle.json"
+    },
+    "oracle_acc_match4_pct": 30.1887,
+    "rag_acc_match4_pct": 45.283
+  }
+}

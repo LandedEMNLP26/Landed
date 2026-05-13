@@ -1,0 +1,150 @@
+{
+  "source_results": "/Users/kartheek/projects/landed/docs/benchmark/benchmark_landed_retrieval.json",
+  "failure_count": 16,
+  "summary_counts": {
+    "reasoning_failure": 9,
+    "retrieval_failure": 7
+  },
+  "summary_pct": {
+    "reasoning_failure": 56.2,
+    "retrieval_failure": 43.8
+  },
+  "items": [
+    {
+      "id": "ctrl_001",
+      "title": "Pure Silk Banarasi Saree",
+      "expected_hs4": "5007",
+      "got_hs4": "6214",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "ctrl_009",
+      "title": "Kolhapuri Leather Chappal",
+      "expected_hs4": "6403",
+      "got_hs4": "4202",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "ctrl_010",
+      "title": "Block-Printed Cotton Kurta",
+      "expected_hs4": "6205",
+      "got_hs4": "5208",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "india_006",
+      "title": "Sterling Silver Kundan Earrings",
+      "expected_hs4": "7113",
+      "got_hs4": "7117",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "india_007",
+      "title": "Kanchipuram Silk Dupatta",
+      "expected_hs4": "5007",
+      "got_hs4": "6214",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "india_008",
+      "title": "Cotton Chikankari Kurti for Women",
+      "expected_hs4": "6211",
+      "got_hs4": "6206",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "india_012",
+      "title": "Phulkari Dupatta from Punjab",
+      "expected_hs4": "5810",
+      "got_hs4": "6214",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "regional_001",
+      "title": "nalgonda gegulu",
+      "expected_hs4": "1905",
+      "got_hs4": "8306",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "regional_008",
+      "title": "imli candy",
+      "expected_hs4": "1704",
+      "got_hs4": "2007",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "regional_016",
+      "title": "gamcha",
+      "expected_hs4": "6302",
+      "got_hs4": "5211",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "regional_018",
+      "title": "batik cotton saree",
+      "expected_hs4": "5208",
+      "got_hs4": "5007",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "regional_021",
+      "title": "chandan mala",
+      "expected_hs4": "4420",
+      "got_hs4": "7117",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "hard_005",
+      "title": "Brass Telescope Vintage Replica",
+      "expected_hs4": "9005",
+      "got_hs4": "8306",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "hard_008",
+      "title": "Bamboo Yoga Mat",
+      "expected_hs4": "4601",
+      "got_hs4": "4602",
+      "label": "reasoning_failure",
+      "rationale": "Ground-truth chapter (2-digit) appears in retrieved tariff or precedent signals"
+    },
+    {
+      "id": "hard_009",
+      "title": "Agarwood Incense Sticks",
+      "expected_hs4": "3307",
+      "got_hs4": "4420",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    },
+    {
+      "id": "hard_011",
+      "title": "Ikat Cotton Tote Bag",
+      "expected_hs4": "4202",
+      "got_hs4": "6305",
+      "label": "retrieval_failure",
+      "rationale": "Ground-truth chapter (2-digit) not found among retrieved tariff/precedent signals",
+      "taxonomy": "chapter2"
+    }
+  ],
+  "taxonomy_mode": "chapter2_signal"
+}

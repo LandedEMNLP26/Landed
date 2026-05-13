@@ -1,0 +1,11 @@
+[build]
+builder = "nixpacks"
+
+[deploy]
+# Liveness probe must hit a fast route (see `railway_health_check` in main.py).
+# If deploys crash-loop, set Variables: LANDED_SKIP_CORPUS_WARMUP=1 on small instances
+# to skip background Chroma ingest (reduces RAM spikes on 512MB plans).
+restartPolicyType = "ON_FAILURE"
+restartPolicyMaxRetries = 10
+healthcheckPath = "/health"
+healthcheckTimeout = 300

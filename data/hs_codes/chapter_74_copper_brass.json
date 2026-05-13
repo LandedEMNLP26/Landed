@@ -1,0 +1,37 @@
+{
+  "chapter": "74",
+  "chapter_title": "Copper and articles thereof",
+  "headings": [
+    {
+      "hs_code": "7418",
+      "description": "Table, kitchen or other household articles of copper",
+      "subheadings": [
+        {
+          "hs_code": "7418.10",
+          "description": "Table/kitchen/household articles",
+          "explanatory_notes": "Utensils",
+          "common_indian_products": [
+            "Hammered copper water bottle Ayurvedic",
+            "Copper handi cookware"
+          ],
+          "classification_notes": "Functional copper vs ornamental 8306."
+        }
+      ]
+    },
+    {
+      "hs_code": "7419",
+      "description": "Other articles of copper",
+      "subheadings": [
+        {
+          "hs_code": "7419.99",
+          "description": "Other",
+          "explanatory_notes": "Artisan copper articles",
+          "common_indian_products": [
+            "Etched copper wall plate"
+          ],
+          "classification_notes": "May overlap with ornamental base metal."
+        }
+      ]
+    }
+  ]
+}

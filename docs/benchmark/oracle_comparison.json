@@ -1,0 +1,105 @@
+{
+  "generated_at": "2026-04-16T14:07:28.509314+00:00",
+  "landed_source": "/Users/kartheek/projects/landed/docs/benchmark/benchmark_landed.json",
+  "fixture": "/Users/kartheek/projects/landed/data/eval/benchmark_india_v1.json",
+  "anthropic_model": "claude-sonnet-4-6",
+  "filter": "confidence < 0.75 OR tier in (LOW, MEDIUM)",
+  "summary": {
+    "uncertain_subset_size": 4,
+    "sonnet": {
+      "correct": 1,
+      "attempted": 4,
+      "accuracy_pct": 25.0
+    },
+    "zonos": {
+      "correct": 1,
+      "attempted": 4,
+      "accuracy_pct": 25.0
+    },
+    "wins": {
+      "sonnet": 0,
+      "zonos": 0,
+      "tie": 4
+    },
+    "by_india_specificity": {
+      "high": {
+        "sonnet": "1/1",
+        "zonos": "1/1"
+      },
+      "very_high": {
+        "sonnet": "0/3",
+        "zonos": "0/3"
+      }
+    }
+  },
+  "results": [
+    {
+      "id": "india_006",
+      "product_title": "Sterling Silver Kundan Earrings",
+      "expected_hs4": "7113",
+      "landed_hs4": "7113",
+      "landed_correct": true,
+      "landed_confidence": 0.5,
+      "tier": "india_craft",
+      "india_specificity": "high",
+      "sonnet_hs4": "7113",
+      "sonnet_correct": true,
+      "sonnet_error": null,
+      "zonos_hs4": "7113",
+      "zonos_correct": true,
+      "zonos_error": null,
+      "oracle_winner": "tie"
+    },
+    {
+      "id": "regional_001",
+      "product_title": "nalgonda gegulu",
+      "expected_hs4": "1905",
+      "landed_hs4": "8306",
+      "landed_correct": false,
+      "landed_confidence": 0.5,
+      "tier": "regional_language",
+      "india_specificity": "very_high",
+      "sonnet_hs4": "0713",
+      "sonnet_correct": false,
+      "sonnet_error": null,
+      "zonos_hs4": "3004",
+      "zonos_correct": false,
+      "zonos_error": null,
+      "oracle_winner": "tie"
+    },
+    {
+      "id": "regional_020",
+      "product_title": "neem datun",
+      "expected_hs4": "1211",
+      "landed_hs4": "4421",
+      "landed_correct": false,
+      "landed_confidence": 0.5,
+      "tier": "regional_language",
+      "india_specificity": "very_high",
+      "sonnet_hs4": "1404",
+      "sonnet_correct": false,
+      "sonnet_error": null,
+      "zonos_hs4": "3306",
+      "zonos_correct": false,
+      "zonos_error": null,
+      "oracle_winner": "tie"
+    },
+    {
+      "id": "regional_021",
+      "product_title": "chandan mala",
+      "expected_hs4": "4420",
+      "landed_hs4": "7117",
+      "landed_correct": false,
+      "landed_confidence": 0.5,
+      "tier": "regional_language",
+      "india_specificity": "very_high",
+      "sonnet_hs4": "3307",
+      "sonnet_correct": false,
+      "sonnet_error": null,
+      "zonos_hs4": "7117",
+      "zonos_correct": false,
+      "zonos_error": null,
+      "oracle_winner": "tie"
+    }
+  ]
+}

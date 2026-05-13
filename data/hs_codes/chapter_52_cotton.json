@@ -1,0 +1,46 @@
+{
+  "chapter": "52",
+  "chapter_title": "Cotton",
+  "headings": [
+    {
+      "hs_code": "5208",
+      "description": "Woven fabrics of cotton",
+      "subheadings": [
+        {
+          "hs_code": "5208.52",
+          "description": "Plain weave, >200g/m2",
+          "explanatory_notes": "Heavy cotton",
+          "common_indian_products": [
+            "Khadi handloom fabric yardage",
+            "Organic cotton textile"
+          ],
+          "classification_notes": "Fabric meter vs finished garment 6205."
+        },
+        {
+          "hs_code": "5208.11",
+          "description": "Plain weave, <200g/m2",
+          "explanatory_notes": "Light cotton voile",
+          "common_indian_products": [
+            "Jaipur block print cotton fabric unstitched"
+          ],
+          "classification_notes": "Block-printed yardage → fabric chapter."
+        }
+      ]
+    },
+    {
+      "hs_code": "5209",
+      "description": "Woven fabrics of cotton, denim",
+      "subheadings": [
+        {
+          "hs_code": "5209.42",
+          "description": "Denim",
+          "explanatory_notes": "Blue denim rolls",
+          "common_indian_products": [
+            "Indian selvedge denim fabric"
+          ],
+          "classification_notes": ""
+        }
+      ]
+    }
+  ]
+}

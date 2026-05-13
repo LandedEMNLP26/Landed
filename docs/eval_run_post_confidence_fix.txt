@@ -1,0 +1,145 @@
+  API: http://127.0.0.1:8000/api/v1/landed-cost
+  Classifying 50 products (this can take several minutes)…
+  [--------------------------------]  0/50 (  0%) .. Pure Silk Banarasi Saree                         [--------------------------------]  1/50 (  2%) ok Pure Silk Banarasi Saree                         [--------------------------------]  1/50 (  2%) .. Sterling Silver Kundan Earrings                  [#-------------------------------]  2/50 (  4%) ok Sterling Silver Kundan Earrings                  [#-------------------------------]  2/50 (  4%) .. Organic Turmeric Powder                          [#-------------------------------]  3/50 (  6%) ok Organic Turmeric Powder                          [#-------------------------------]  3/50 (  6%) .. Handmade Brass Ganesha Statue                    [##------------------------------]  4/50 (  8%) ok Handmade Brass Ganesha Statue                    [##------------------------------]  4/50 (  8%) .. Block-Printed Cotton Kurta for Men               [###-----------------------------]  5/50 ( 10%) ok Block-Printed Cotton Kurta for Men               [###-----------------------------]  5/50 ( 10%) .. Pashmina Shawl from Kashmir                      [###-----------------------------]  6/50 ( 12%) ok Pashmina Shawl from Kashmir                      [###-----------------------------]  6/50 ( 12%) .. Kumkumadi Ayurvedic Face Cream                   [####----------------------------]  7/50 ( 14%) ok Kumkumadi Ayurvedic Face Cream                   [####----------------------------]  7/50 ( 14%) .. Leather Messenger Bag                            [#####---------------------------]  8/50 ( 16%) ok Leather Messenger Bag                            [#####---------------------------]  8/50 ( 16%) .. Pure Mysore Sandalwood Essential Oil             [#####---------------------------]  9/50 ( 18%) ok Pure Mysore Sandalwood Essential Oil             [#####---------------------------]  9/50 ( 18%) .. Marble Chess Set with Inlay                      [######--------------------------] 10/50 ( 20%) XX Marble Chess Set with Inlay                      [######--------------------------] 10/50 ( 20%) .. Brass Meenakari Diya Set                         [#######-------------------------] 11/50 ( 22%) ok Brass Meenakari Diya Set                         [#######-------------------------] 11/50 ( 22%) .. Cotton Chikankari Kurti for Women                [#######-------------------------] 12/50 ( 24%) XX Cotton Chikankari Kurti for Women                [#######-------------------------] 12/50 ( 24%) .. Darjeeling First Flush Green Tea                 [########------------------------] 13/50 ( 26%) ok Darjeeling First Flush Green Tea                 [########------------------------] 13/50 ( 26%) .. Bidri Silver Inlay Vase                          [########------------------------] 14/50 ( 28%) XX Bidri Silver Inlay Vase                          [########------------------------] 14/50 ( 28%) .. Kanchipuram Silk Dupatta                         [#########-----------------------] 15/50 ( 30%) ok Kanchipuram Silk Dupatta                         [#########-----------------------] 15/50 ( 30%) .. Wooden Elephant Figurine                         [##########----------------------] 16/50 ( 32%) ok Wooden Elephant Figurine                         [##########----------------------] 16/50 ( 32%) .. Kerala Organic Coconut Oil                       [##########----------------------] 17/50 ( 34%) ok Kerala Organic Coconut Oil                       [##########----------------------] 17/50 ( 34%) .. Dhokra Brass Horse Figurine                      [###########---------------------] 18/50 ( 36%) ok Dhokra Brass Horse Figurine                      [###########---------------------] 18/50 ( 36%) .. Jaipur Blue Pottery Vase                         [############--------------------] 19/50 ( 38%) XX Jaipur Blue Pottery Vase                         [############--------------------] 19/50 ( 38%) .. Assam CTC Black Tea                              [############--------------------] 20/50 ( 40%) ok Assam CTC Black Tea                              [############--------------------] 20/50 ( 40%) .. Brass Kundan Jhumka Earrings                     [#############-------------------] 21/50 ( 42%) ok Brass Kundan Jhumka Earrings                     [#############-------------------] 21/50 ( 42%) .. Chanderi Silk Cotton Saree                       [##############------------------] 22/50 ( 44%) ok Chanderi Silk Cotton Saree                       [##############------------------] 22/50 ( 44%) .. Rajasthani Lac Bangles Set                       [##############------------------] 23/50 ( 46%) XX Rajasthani Lac Bangles Set                       [##############------------------] 23/50 ( 46%) .. Agarwood Incense Sticks                          [###############-----------------] 24/50 ( 48%) XX Agarwood Incense Sticks                          [###############-----------------] 24/50 ( 48%) .. Madhubani Painting on Handmade Paper             [################----------------] 25/50 ( 50%) ok Madhubani Painting on Handmade Paper             [################----------------] 25/50 ( 50%) .. Coir Doormat                                     [################----------------] 26/50 ( 52%) XX Coir Doormat                                     [################----------------] 26/50 ( 52%) .. Mango Pickle (Aam ka Achaar)                     [#################---------------] 27/50 ( 54%) XX Mango Pickle (Aam ka Achaar)                     [#################---------------] 27/50 ( 54%) .. Kolhapuri Leather Chappal                        [#################---------------] 28/50 ( 56%) XX Kolhapuri Leather Chappal                        [#################---------------] 28/50 ( 56%) .. Warli Art Print on Canvas                        [##################--------------] 29/50 ( 58%) XX Warli Art Print on Canvas                        [##################--------------] 29/50 ( 58%) .. Kashmiri Walnut Wood Jewelry Box                 [###################-------------] 30/50 ( 60%) XX Kashmiri Walnut Wood Jewelry Box                 [###################-------------] 30/50 ( 60%) .. Khadi Cotton Scarf                               [###################-------------] 31/50 ( 62%) XX Khadi Cotton Scarf                               [###################-------------] 31/50 ( 62%) .. Neem Wood Comb                                   [####################------------] 32/50 ( 64%) ok Neem Wood Comb                                   [####################------------] 32/50 ( 64%) .. Terracotta Wall Hanging Mask                     [#####################-----------] 33/50 ( 66%) XX Terracotta Wall Hanging Mask                     [#####################-----------] 33/50 ( 66%) .. Rogan Art Painted Clutch Bag                     [#####################-----------] 34/50 ( 68%) ok Rogan Art Painted Clutch Bag                     [#####################-----------] 34/50 ( 68%) .. Bastar Iron Craft Owl                            [######################----------] 35/50 ( 70%) ok Bastar Iron Craft Owl                            [######################----------] 35/50 ( 70%) .. Saffron (Kesar) from Kashmir                     [#######################---------] 36/50 ( 72%) ok Saffron (Kesar) from Kashmir                     [#######################---------] 36/50 ( 72%) .. Phulkari Dupatta from Punjab                     [#######################---------] 37/50 ( 74%) XX Phulkari Dupatta from Punjab                     [#######################---------] 37/50 ( 74%) .. Bamboo Yoga Mat                                  [########################--------] 38/50 ( 76%) XX Bamboo Yoga Mat                                  [########################--------] 38/50 ( 76%) .. Tanjore Painting                                 [########################--------] 39/50 ( 78%) ok Tanjore Painting                                 [########################--------] 39/50 ( 78%) .. Spiced Chai Masala Powder                        [#########################-------] 40/50 ( 80%) XX Spiced Chai Masala Powder                        [#########################-------] 40/50 ( 80%) .. Kalamkari Hand-Painted Silk Stole                [##########################------] 41/50 ( 82%) XX Kalamkari Hand-Painted Silk Stole                [##########################------] 41/50 ( 82%) .. Brass Telescope Vintage Replica                  [##########################------] 42/50 ( 84%) XX Brass Telescope Vintage Replica                  [##########################------] 42/50 ( 84%) .. Ikat Cotton Tote Bag                             [###########################-----] 43/50 ( 86%) ok Ikat Cotton Tote Bag                             [###########################-----] 43/50 ( 86%) .. Rose Water from Kannauj                          [############################----] 44/50 ( 88%) ok Rose Water from Kannauj                          [############################----] 44/50 ( 88%) .. Ajrakh Block Print Bedsheet                      [############################----] 45/50 ( 90%) XX Ajrakh Block Print Bedsheet                      [############################----] 45/50 ( 90%) .. Dokra Brass Necklace                             [#############################---] 46/50 ( 92%) XX Dokra Brass Necklace                             [#############################---] 46/50 ( 92%) .. Multani Mitti Face Pack                          [##############################--] 47/50 ( 94%) XX Multani Mitti Face Pack                          [##############################--] 47/50 ( 94%) .. Hand-Knotted Silk Carpet                         [##############################--] 48/50 ( 96%) ok Hand-Knotted Silk Carpet                         [##############################--] 48/50 ( 96%) .. Pattachitra Painting on Palm Leaf                [###############################-] 49/50 ( 98%) ok Pattachitra Painting on Palm Leaf                [###############################-] 49/50 ( 98%) .. Silver Filigree Earrings from Cuttack            [################################] 50/50 (100%) XX Silver Filigree Earrings from Cuttack          
+
+
+================================================================================
+  LANDED — Classification Accuracy Evaluation
+  50 Indian D2C products | 2026-03-28T09:02:38.252087 UTC
+================================================================================
+
+  #    Product                                  Expected   Got        Match  Conf     Time  
+  ---- ---------------------------------------- ---------- ---------- ------ -------- ------
+  1    Pure Silk Banarasi Saree                 5007       5007       ✅      35%      56.0s 
+  2    Sterling Silver Kundan Earrings          7113       7113       ✅      35%      0.9s  
+  3    Organic Turmeric Powder                  0910       0910       ✅      35%      0.9s  
+  4    Handmade Brass Ganesha Statue            8306       8306       ✅      35%      0.9s  
+  5    Block-Printed Cotton Kurta for Men       6205       6205       ✅      35%      0.9s  
+  6    Pashmina Shawl from Kashmir              6214       6214       ✅      35%      0.9s  
+  7    Kumkumadi Ayurvedic Face Cream           3304       3304       ✅      35%      1.0s  
+  8    Leather Messenger Bag                    4202       4202       ✅      35%      1.0s  
+  9    Pure Mysore Sandalwood Essential Oil     3301       3301       ✅      35%      1.0s  
+  10   Marble Chess Set with Inlay              9504       6802       ❌      35%      1.0s  
+  11   Brass Meenakari Diya Set                 8306       8306       ✅      35%      1.0s  
+  12   Cotton Chikankari Kurti for Women        6206       6205       ❌      35%      1.0s  
+  13   Darjeeling First Flush Green Tea         0902       0902       ✅      35%      0.9s  
+  14   Bidri Silver Inlay Vase                  8306       7117       ❌      35%      1.0s  
+  15   Kanchipuram Silk Dupatta                 5007       5007       ✅      35%      0.9s  
+  16   Wooden Elephant Figurine                 4420       4420       ✅      35%      0.9s  
+  17   Kerala Organic Coconut Oil               1513       1513       ✅      35%      1.0s  
+  18   Dhokra Brass Horse Figurine              8306       8306       ✅      35%      1.0s  
+  19   Jaipur Blue Pottery Vase                 6913       6912       ❌      35%      0.9s  
+  20   Assam CTC Black Tea                      0902       0902       ✅      35%      0.9s  
+  21   Brass Kundan Jhumka Earrings             7117       7117       ✅      35%      0.9s  
+  22   Chanderi Silk Cotton Saree               5007       5007       ✅      35%      1.0s  
+  23   Rajasthani Lac Bangles Set               7117       6912       ❌      35%      0.9s  
+  24   Agarwood Incense Sticks                  3307       9403       ❌      35%      1.0s  
+  25   Madhubani Painting on Handmade Paper     9701       9701       ✅      35%      0.9s  
+  26   Coir Doormat                             5702       4602       ❌      35%      70.7s 
+  27   Mango Pickle (Aam ka Achaar)             2001       1513       ❌      35%      1.0s  
+  28   Kolhapuri Leather Chappal                6403       4202       ❌      35%      1.1s  
+  29   Warli Art Print on Canvas                4911       9701       ❌      35%      0.9s  
+  30   Kashmiri Walnut Wood Jewelry Box         4420       6214       ❌      35%      0.9s  
+  31   Khadi Cotton Scarf                       6214       5208       ❌      35%      0.9s  
+  32   Neem Wood Comb                           9615       9615       ✅      35%      0.9s  
+  33   Terracotta Wall Hanging Mask             6913       9701       ❌      35%      71.3s 
+  34   Rogan Art Painted Clutch Bag             4202       4202       ✅      35%      0.9s  
+  35   Bastar Iron Craft Owl                    8306       8306       ✅      35%      0.9s  
+  36   Saffron (Kesar) from Kashmir             0910       0910       ✅      35%      1.0s  
+  37   Phulkari Dupatta from Punjab             5810       5705       ❌      35%      1.0s  
+  38   Bamboo Yoga Mat                          4601       4602       ❌      35%      61.3s 
+  39   Tanjore Painting                         9701       9701       ✅      35%      1.0s  
+  40   Spiced Chai Masala Powder                0910       0902       ❌      35%      0.9s  
+  41   Kalamkari Hand-Painted Silk Stole        6214       5007       ❌      35%      1.0s  
+  42   Brass Telescope Vintage Replica          9005       8306       ❌      35%      1.0s  
+  43   Ikat Cotton Tote Bag                     4202       4202       ✅      35%      1.0s  
+  44   Rose Water from Kannauj                  3301       3301       ✅      35%      1.0s  
+  45   Ajrakh Block Print Bedsheet              6302       5208       ❌      35%      0.9s  
+  46   Dokra Brass Necklace                     7117       8306       ❌      35%      0.9s  
+  47   Multani Mitti Face Pack                  3304       3303       ❌      35%      0.9s  
+  48   Hand-Knotted Silk Carpet                 5701       5701       ✅      35%      0.9s  
+  49   Pattachitra Painting on Palm Leaf        9701       9701       ✅      35%      1.1s  
+  50   Silver Filigree Earrings from Cuttack    7113       7117       ❌      35%      0.9s  
+
+================================================================================
+  RESULTS SUMMARY
+================================================================================
+  Overall:    28/50  (56.0%)
+  Easy      8/9  (88.9%)
+  Medium    9/23  (39.1%)
+  Hard      11/18  (61.1%)
+
+  ⛔ BELOW — North Star target (need ≥80.0% at 4-digit level)
+
+  MISCLASSIFIED PRODUCTS:
+  ----------------------------------------------------------------------
+  10. Marble Chess Set with Inlay
+     Expected: 9504 | Got: 6802 | Confidence: 35%
+     Note: AMBIGUOUS — 9504 game or 6802 marble article
+  12. Cotton Chikankari Kurti for Women
+     Expected: 6206 | Got: 6205 | Confidence: 35%
+     Note: Women's woven cotton blouse/top = Ch.62
+  14. Bidri Silver Inlay Vase
+     Expected: 8306 | Got: 7117 | Confidence: 35%
+     Note: Ornamental base metal despite silver inlay
+  19. Jaipur Blue Pottery Vase
+     Expected: 6913 | Got: 6912 | Confidence: 35%
+     Note: Ornamental ceramic article
+  23. Rajasthani Lac Bangles Set
+     Expected: 7117 | Got: 6912 | Confidence: 35%
+     Note: Imitation jewelry — lac is not precious
+  24. Agarwood Incense Sticks
+     Expected: 3307 | Got: 9403 | Confidence: 35%
+     Note: Incense = 3307
+  26. Coir Doormat
+     Expected: 5702 | Got: 4602 | Confidence: 35%
+     Note: Coir floor covering = carpet chapter 57
+  27. Mango Pickle (Aam ka Achaar)
+     Expected: 2001 | Got: 1513 | Confidence: 35%
+     Note: Preserved vegetable preparation
+  28. Kolhapuri Leather Chappal
+     Expected: 6403 | Got: 4202 | Confidence: 35%
+     Note: Leather footwear = 6403
+  29. Warli Art Print on Canvas
+     Expected: 4911 | Got: 9701 | Confidence: 35%
+     Note: Printed REPRODUCTION not original — 4911 not 9701
+  30. Kashmiri Walnut Wood Jewelry Box
+     Expected: 4420 | Got: 6214 | Confidence: 35%
+     Note: Wooden ornamental article
+  31. Khadi Cotton Scarf
+     Expected: 6214 | Got: 5208 | Confidence: 35%
+     Note: Scarf of cotton = 6214
+  33. Terracotta Wall Hanging Mask
+     Expected: 6913 | Got: 9701 | Confidence: 35%
+     Note: Ornamental ceramic
+  37. Phulkari Dupatta from Punjab
+     Expected: 5810 | Got: 5705 | Confidence: 35%
+     Note: Embroidered textile in the piece — tricky
+  38. Bamboo Yoga Mat
+     Expected: 4601 | Got: 4602 | Confidence: 35%
+     Note: Bamboo plaited product
+  40. Spiced Chai Masala Powder
+     Expected: 0910 | Got: 0902 | Confidence: 35%
+     Note: Mixed spice = 0910
+  41. Kalamkari Hand-Painted Silk Stole
+     Expected: 6214 | Got: 5007 | Confidence: 35%
+     Note: Stole/scarf = 6214, not fabric, not painting
+  42. Brass Telescope Vintage Replica
+     Expected: 9005 | Got: 8306 | Confidence: 35%
+     Note: Functional optical instrument, not ornamental
+  45. Ajrakh Block Print Bedsheet
+     Expected: 6302 | Got: 5208 | Confidence: 35%
+     Note: Bed linen = 6302
+  46. Dokra Brass Necklace
+     Expected: 7117 | Got: 8306 | Confidence: 35%
+     Note: Brass = imitation jewelry 7117 despite being artistic
+  47. Multani Mitti Face Pack
+     Expected: 3304 | Got: 3303 | Confidence: 35%
+     Note: Beauty preparation = 3304
+  50. Silver Filigree Earrings from Cuttack
+     Expected: 7113 | Got: 7117 | Confidence: 35%
+     Note: Pure silver jewelry = 7113
+
+================================================================================
+  Full results written to: /Users/kartheek/projects/landed/docs/eval_results.json
+

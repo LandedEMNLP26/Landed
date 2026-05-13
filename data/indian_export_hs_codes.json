@@ -1,0 +1,2444 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "focus": "Indian D2C / e-commerce export HS4 headings for synthetic eval generation",
+    "source": "data/hs_codes/*.json merged with export supplement list",
+    "heading_count": 253
+  },
+  "sections": [
+    {
+      "section_id": "II",
+      "name": "Vegetable products",
+      "headings": [
+        {
+          "hs4": "0713",
+          "description": "Dried leguminous vegetables, shelled",
+          "chapter": "07",
+          "indian_examples": [
+            "Export pack toor dal",
+            "Organic chana dal bulk",
+            "Urad dal premium"
+          ]
+        },
+        {
+          "hs4": "0801",
+          "description": "Coconuts, Brazil nuts and cashew nuts",
+          "chapter": "08",
+          "indian_examples": [
+            "Raw cashew kernels W320",
+            "Konkan dried coconut chips"
+          ]
+        },
+        {
+          "hs4": "0803",
+          "description": "Bananas, including plantains",
+          "chapter": "08",
+          "indian_examples": [
+            "Red banana chips retail",
+            "Nendran banana powder"
+          ]
+        },
+        {
+          "hs4": "0804",
+          "description": "Dates, figs, pineapples, avocados, guavas, mangoes",
+          "chapter": "08",
+          "indian_examples": [
+            "Alphonso mango pulp tin",
+            "Ratnagiri mango slices dried"
+          ]
+        },
+        {
+          "hs4": "0805",
+          "description": "Citrus fruit",
+          "chapter": "08",
+          "indian_examples": [
+            "Nagpur orange gift box",
+            "Kinnow segments IQF"
+          ]
+        },
+        {
+          "hs4": "0806",
+          "description": "Grapes",
+          "chapter": "08",
+          "indian_examples": [
+            "Nashik table grapes carton",
+            "Raisins seedless export"
+          ]
+        },
+        {
+          "hs4": "0901",
+          "description": "Coffee",
+          "chapter": "09",
+          "indian_examples": [
+            "Coorg arabica roasted beans",
+            "Chikmagalur instant coffee spray dried"
+          ]
+        },
+        {
+          "hs4": "0904",
+          "description": "Pepper of the genus Piper",
+          "chapter": "09",
+          "indian_examples": [
+            "Malabar black pepper",
+            "Tellicherry peppercorns",
+            "Coorg pepper powder",
+            "Organic black pepper powder"
+          ]
+        },
+        {
+          "hs4": "0910",
+          "description": "Ginger, saffron, turmeric and other spices",
+          "chapter": "09",
+          "indian_examples": [
+            "Erode organic turmeric powder",
+            "Lakadong turmeric",
+            "Alleppey dry ginger",
+            "Organic ginger powder",
+            "Kashmiri saffron",
+            "Premium mogra saffron"
+          ]
+        },
+        {
+          "hs4": "1006",
+          "description": "Rice",
+          "chapter": "10",
+          "indian_examples": [
+            "Basmati 1121 long grain",
+            "Sona masoori parboiled bulk"
+          ]
+        },
+        {
+          "hs4": "1101",
+          "description": "Wheat or meslin flour",
+          "chapter": "11",
+          "indian_examples": [
+            "Chakki atta 10kg",
+            "Multigrain flour blend D2C"
+          ]
+        },
+        {
+          "hs4": "1106",
+          "description": "Flour, meal and powder",
+          "chapter": "11",
+          "indian_examples": [
+            "Ragi flour millet pack",
+            "Bajra flour stone ground"
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "III",
+      "name": "Animal, vegetable or microbial fats and oils",
+      "headings": [
+        {
+          "hs4": "1511",
+          "description": "Palm oil",
+          "chapter": "15",
+          "indian_examples": [
+            "Edible palmolein 15L tin",
+            "Palm stearin industrial drum"
+          ]
+        },
+        {
+          "hs4": "1517",
+          "description": "Margarine; edible mixtures of animal or vegetable fats",
+          "chapter": "15",
+          "indian_examples": [
+            "Vegan butter spread tub",
+            "Bakery shortening block"
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "IV",
+      "name": "Prepared foodstuffs; beverages; tobacco",
+      "headings": [
+        {
+          "hs4": "1701",
+          "description": "Cane or beet sugar",
+          "chapter": "17",
+          "indian_examples": [
+            "Khandsari raw sugar jar",
+            "Jaggery cube cluster export"
+          ]
+        },
+        {
+          "hs4": "1704",
+          "description": "Sugar confectionery",
+          "chapter": "17",
+          "indian_examples": [
+            "Mumbai chocolate-coated jaggery bites",
+            "Aam papad candy strips"
+          ]
+        },
+        {
+          "hs4": "1806",
+          "description": "Chocolate and other food preparations containing cocoa",
+          "chapter": "18",
+          "indian_examples": [
+            "Bean-to-bar dark 70% bar",
+            "Masala chocolate gift box"
+          ]
+        },
+        {
+          "hs4": "1901",
+          "description": "Malt extract; food preparations of flour",
+          "chapter": "19",
+          "indian_examples": [
+            "Protein cereal mix pouch",
+            "Instant porridge cup"
+          ]
+        },
+        {
+          "hs4": "1902",
+          "description": "Pasta",
+          "chapter": "19",
+          "indian_examples": [
+            "Whole wheat penne retail",
+            "Gluten-free millet fusilli"
+          ]
+        },
+        {
+          "hs4": "1904",
+          "description": "Prepared foods obtained by swelling or roasting cereals",
+          "chapter": "19",
+          "indian_examples": [
+            "Roasted makhana mix",
+            "Masala puffed rice chivda"
+          ]
+        },
+        {
+          "hs4": "1905",
+          "description": "Bread, pastry, cakes, biscuits",
+          "chapter": "19",
+          "indian_examples": [
+            "Kerala banana chips thin",
+            "Jeera butter cookies tin"
+          ]
+        },
+        {
+          "hs4": "2001",
+          "description": "Vegetables, fruit, nuts prepared or preserved by vinegar",
+          "chapter": "20",
+          "indian_examples": [
+            "Mango pickle premium jar",
+            "Lime chutney cold-pressed oil"
+          ]
+        },
+        {
+          "hs4": "2002",
+          "description": "Tomatoes prepared or preserved",
+          "chapter": "20",
+          "indian_examples": [
+            "Tomato puree brick pack",
+            "Sundried tomato in oil jar"
+          ]
+        },
+        {
+          "hs4": "2005",
+          "description": "Other vegetables prepared or preserved",
+          "chapter": "20",
+          "indian_examples": [
+            "Mixed veg curried boil-in-bag",
+            "Bhindi fry ready meal retort"
+          ]
+        },
+        {
+          "hs4": "2006",
+          "description": "Vegetables, fruit, nuts, fruit-peel preserved by sugar",
+          "chapter": "20",
+          "indian_examples": [
+            "Amla murabba jar",
+            "Candied papaya retail"
+          ]
+        },
+        {
+          "hs4": "2007",
+          "description": "Jams, fruit jellies, marmalades, puree or pastes",
+          "chapter": "20",
+          "indian_examples": [
+            "Alphonso jam boutique jar",
+            "Fig preserve export tin"
+          ]
+        },
+        {
+          "hs4": "2008",
+          "description": "Fruit, nuts, edible parts preserved or prepared",
+          "chapter": "20",
+          "indian_examples": [
+            "Jackfruit chips vacuum",
+            "Dried guava slices"
+          ]
+        },
+        {
+          "hs4": "2009",
+          "description": "Fruit juices",
+          "chapter": "20",
+          "indian_examples": [
+            "NFC guava juice glass bottle",
+            "Mixed tropical juice carton"
+          ]
+        },
+        {
+          "hs4": "2101",
+          "description": "Extracts of coffee, tea or mate; roasted chicory",
+          "chapter": "21",
+          "indian_examples": [
+            "Instant masala chai premix sachets",
+            "Chicory coffee blend bag"
+          ]
+        },
+        {
+          "hs4": "2102",
+          "description": "Yeasts; prepared baking powders",
+          "chapter": "21",
+          "indian_examples": [
+            "Active dry yeast retail",
+            "Baking soda pharma grade"
+          ]
+        },
+        {
+          "hs4": "2103",
+          "description": "Sauces and preparations therefor",
+          "chapter": "21",
+          "indian_examples": [
+            "Andhra chili garlic chutney",
+            "Tamarind concentrate bottle"
+          ]
+        },
+        {
+          "hs4": "2104",
+          "description": "Soups and broths",
+          "chapter": "21",
+          "indian_examples": [
+            "Rasam mix concentrate pouch",
+            "Tomato soup dehydrated cup"
+          ]
+        },
+        {
+          "hs4": "2105",
+          "description": "Ice cream and other edible ice",
+          "chapter": "21",
+          "indian_examples": [
+            "Mango kulfi sticks retail",
+            "Vegan coconut ice cream pint"
+          ]
+        },
+        {
+          "hs4": "2106",
+          "description": "Food preparations not elsewhere specified",
+          "chapter": "21",
+          "indian_examples": [
+            "Ayurvedic digestive chewable",
+            "Electrolyte ORS sachets"
+          ]
+        },
+        {
+          "hs4": "2202",
+          "description": "Waters, including mineral and aerated; non-alcoholic beverages",
+          "chapter": "22",
+          "indian_examples": [
+            "Nimbu pani concentrate",
+            "Aam panna syrup"
+          ]
+        },
+        {
+          "hs4": "2204",
+          "description": "Wine of fresh grapes",
+          "chapter": "22",
+          "indian_examples": [
+            "Nashik chenin 750ml export",
+            "Sparkling wine gift pack"
+          ]
+        },
+        {
+          "hs4": "2309",
+          "description": "Preparations of a kind used in animal feeding",
+          "chapter": "23",
+          "indian_examples": [
+            "Grain-free dog food kibble",
+            "Cat tuna treat pouch"
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "V",
+      "name": "Mineral products",
+      "headings": [
+        {
+          "hs4": "2520",
+          "description": "Gypsum; anhydrite; plasters",
+          "chapter": "25",
+          "indian_examples": [
+            "Dental plaster retail pack",
+            "Gypsum casting powder"
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "VI",
+      "name": "Chemical or allied industries",
+      "headings": [
+        {
+          "hs4": "2811",
+          "description": "Acids; anhydrides; halides; hypo-, per- and peroxy-acids",
+          "chapter": "28",
+          "indian_examples": [
+            "Citric acid monohydrate bag",
+            "Lab-grade acetic acid bottle"
+          ]
+        },
+        {
+          "hs4": "2828",
+          "description": "Hypochlorites; chlorites; hypobromites",
+          "chapter": "28",
+          "indian_examples": [
+            "Sodium hypochlorite disinfectant",
+            "Bleach household bottle"
+          ]
+        },
+        {
+          "hs4": "2842",
+          "description": "Other salts of inorganic acids or peroxysalts",
+          "chapter": "28",
+          "indian_examples": [
+            "Alum block deodorant grade",
+            "Potassium nitrate tech"
+          ]
+        },
+        {
+          "hs4": "3004",
+          "description": "Medicaments",
+          "chapter": "30",
+          "indian_examples": [
+            "Ayurvedic liver capsule bottle",
+            "Paracetamol tablet strip export"
+          ]
+        },
+        {
+          "hs4": "3211",
+          "description": "Prepared driers",
+          "chapter": "32",
+          "indian_examples": [
+            "Linseed oil drier 500ml",
+            "Paint drier compound"
+          ]
+        },
+        {
+          "hs4": "3214",
+          "description": "Glaziers' putty; cements; mastics; fillers",
+          "chapter": "32",
+          "indian_examples": [
+            "Wall putty 20kg bag",
+            "Silicone sealant tube"
+          ]
+        },
+        {
+          "hs4": "3215",
+          "description": "Printing ink, writing or drawing ink",
+          "chapter": "32",
+          "indian_examples": [
+            "Screen printing CMYK set",
+            "Fountain pen ink bottle"
+          ]
+        },
+        {
+          "hs4": "3301",
+          "description": "Essential oils",
+          "chapter": "33",
+          "indian_examples": [
+            "Mysore sandalwood oil",
+            "Kannauj rose attar bulk oil",
+            "Jasmine sambac absolute",
+            "Nag Champa oil blends for diffuser base"
+          ]
+        },
+        {
+          "hs4": "3303",
+          "description": "Perfumes and toilet waters",
+          "chapter": "33",
+          "indian_examples": [
+            "ITTAR spray perfume Jaipur",
+            "Mitti attar roll-on"
+          ]
+        },
+        {
+          "hs4": "3304",
+          "description": "Beauty or make-up preparations",
+          "chapter": "33",
+          "indian_examples": [
+            "Kumkumadi face cream",
+            "Ayurvedic night cream skincare"
+          ]
+        },
+        {
+          "hs4": "3305",
+          "description": "Preparations for use on the hair",
+          "chapter": "33",
+          "indian_examples": [
+            "Coconut hair oil 200ml",
+            "Henna conditioning mask jar"
+          ]
+        },
+        {
+          "hs4": "3306",
+          "description": "Preparations for oral or dental hygiene",
+          "chapter": "33",
+          "indian_examples": [
+            "Neem toothpaste tube",
+            "Bamboo toothbrush bundle"
+          ]
+        },
+        {
+          "hs4": "3401",
+          "description": "Soap; organic surface-active products for washing",
+          "chapter": "34",
+          "indian_examples": [
+            "Glycerin bath soap bar",
+            "Laundry soap slab"
+          ]
+        },
+        {
+          "hs4": "3402",
+          "description": "Organic surface-active agents; washing preparations",
+          "chapter": "34",
+          "indian_examples": [
+            "Dishwash liquid refill",
+            "Floor cleaner concentrate"
+          ]
+        },
+        {
+          "hs4": "3405",
+          "description": "Polishes and creams, for footwear, furniture, floors",
+          "chapter": "34",
+          "indian_examples": [
+            "Shoe polish tin black",
+            "Brass polishing cream"
+          ]
+        },
+        {
+          "hs4": "3506",
+          "description": "Prepared glues and prepared adhesives",
+          "chapter": "35",
+          "indian_examples": [
+            "Wood glue bottle",
+            "Hot melt glue sticks"
+          ]
+        },
+        {
+          "hs4": "3701",
+          "description": "Photographic plates and film in the flat",
+          "chapter": "37",
+          "indian_examples": [
+            "Graphic arts film roll",
+            "Medical X-ray plate"
+          ]
+        },
+        {
+          "hs4": "3808",
+          "description": "Insecticides; rodenticides; fungicides; herbicides",
+          "chapter": "38",
+          "indian_examples": [
+            "Neem bio-pesticide concentrate",
+            "Cockroach gel bait"
+          ]
+        },
+        {
+          "hs4": "3809",
+          "description": "Finishing agents; dye carriers; products for the textile industry",
+          "chapter": "38",
+          "indian_examples": [
+            "Textile softener flake",
+            "Sizing agent drum"
+          ]
+        },
+        {
+          "hs4": "3824",
+          "description": "Prepared binders for foundry moulds or cores",
+          "chapter": "38",
+          "indian_examples": [
+            "Refractory binder export pack",
+            "Core wash coating"
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "VII",
+      "name": "Plastics and rubber",
+      "headings": [
+        {
+          "hs4": "3901",
+          "description": "Polymers of ethylene, in primary forms",
+          "chapter": "39",
+          "indian_examples": [
+            "LDPE granules bag",
+            "HDPE pellets bulk"
+          ]
+        },
+        {
+          "hs4": "3902",
+          "description": "Polymers of propylene or of other olefins",
+          "chapter": "39",
+          "indian_examples": [
+            "PP homopolymer granules",
+            "Random copolymer coffee lids"
+          ]
+        },
+        {
+          "hs4": "3919",
+          "description": "Self-adhesive plates, sheets, film, foil, tape",
+          "chapter": "39",
+          "indian_examples": [
+            "BOPP packing tape roll",
+            "Vinyl decal sheets A4"
+          ]
+        },
+        {
+          "hs4": "3923",
+          "description": "Articles for the conveyance or packing of goods",
+          "chapter": "39",
+          "indian_examples": [
+            "PP woven rice bag",
+            "PET bottle preform export"
+          ]
+        },
+        {
+          "hs4": "3924",
+          "description": "Tableware, kitchenware, other household articles",
+          "chapter": "39",
+          "indian_examples": [
+            "Plastic tiffin box set",
+            "Microwave container pack"
+          ]
+        },
+        {
+          "hs4": "3926",
+          "description": "Other articles of plastics",
+          "chapter": "39",
+          "indian_examples": [
+            "ID card holders bulk",
+            "Plastic diya festive pack"
+          ]
+        },
+        {
+          "hs4": "4001",
+          "description": "Natural rubber, balata, gutta-percha, similar gums",
+          "chapter": "40",
+          "indian_examples": [
+            "RSS3 rubber bale",
+            "Latex concentrate drum"
+          ]
+        },
+        {
+          "hs4": "4009",
+          "description": "Tubes, pipes and hoses, of vulcanized rubber",
+          "chapter": "40",
+          "indian_examples": [
+            "Flexible radiator hose",
+            "Silicone tubing medical"
+          ]
+        },
+        {
+          "hs4": "4015",
+          "description": "Articles of apparel and clothing accessories",
+          "chapter": "40",
+          "indian_examples": [
+            "Rubber gloves examination",
+            "Rain poncho PVC"
+          ]
+        },
+        {
+          "hs4": "4016",
+          "description": "Other articles of vulcanized rubber",
+          "chapter": "40",
+          "indian_examples": [
+            "Rubber feet for furniture",
+            "EPDM gasket sheet"
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "VIII",
+      "name": "Raw hides, skins, leather, furskins",
+      "headings": [
+        {
+          "hs4": "4104",
+          "description": "Tanned or crust hides and skins",
+          "chapter": "41",
+          "indian_examples": [
+            "Goat crust leather grade",
+            "Buffalo wet blue side"
+          ]
+        },
+        {
+          "hs4": "4113",
+          "description": "Other leather",
+          "chapter": "41",
+          "indian_examples": [
+            "Furniture upholstery leather hide",
+            "Embossed leather small goods"
+          ]
+        },
+        {
+          "hs4": "4202",
+          "description": "Trunks, handbags and similar",
+          "chapter": "42",
+          "indian_examples": [
+            "Vintage trunk luggage Pune",
+            "Buffalo leather messenger bag",
+            "Vegetable-tanned laptop satchel",
+            "RFID leather wallet",
+            "Hand-stitched billfold",
+            "Leather laptop sleeve",
+            "Canvas weekender bag"
+          ]
+        },
+        {
+          "hs4": "4203",
+          "description": "Articles of apparel and clothing accessories, of leather",
+          "chapter": "42",
+          "indian_examples": [
+            "Leather belt reversible",
+            "Leather driving gloves"
+          ]
+        },
+        {
+          "hs4": "4205",
+          "description": "Other articles of leather",
+          "chapter": "42",
+          "indian_examples": [
+            "Leather journal cover",
+            "Horse saddle care kit"
+          ]
+        },
+        {
+          "hs4": "4302",
+          "description": "Fur skins assembled",
+          "chapter": "43",
+          "indian_examples": [
+            "Fur collar trim strip",
+            "Fur hat export sample"
+          ]
+        },
+        {
+          "hs4": "4304",
+          "description": "Artificial fur and articles thereof",
+          "chapter": "43",
+          "indian_examples": [
+            "Faux fur throw blanket",
+            "Synthetic fur keychain"
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "IX",
+      "name": "Wood, cork, straw, basketware",
+      "headings": [
+        {
+          "hs4": "4401",
+          "description": "Fuel wood, wood chips, sawdust",
+          "chapter": "44",
+          "indian_examples": [
+            "Biomass wood chips bag",
+            "Sawdust briquette pallet"
+          ]
+        },
+        {
+          "hs4": "4407",
+          "description": "Wood sawn lengthwise",
+          "chapter": "44",
+          "indian_examples": [
+            "Imported mahogany panels for furniture",
+            "Teak sawn timber plank",
+            "Pinewood shelving board"
+          ]
+        },
+        {
+          "hs4": "4408",
+          "description": "Sheets for veneering",
+          "chapter": "44",
+          "indian_examples": [
+            "Decorative veneer bundle",
+            "MDF core veneer export"
+          ]
+        },
+        {
+          "hs4": "4409",
+          "description": "Wood continuously shaped",
+          "chapter": "44",
+          "indian_examples": [
+            "Wooden dowels pack",
+            "Moulding rail profile"
+          ]
+        },
+        {
+          "hs4": "4412",
+          "description": "Plywood, veneered panels and similar",
+          "chapter": "44",
+          "indian_examples": [
+            "Marine plywood 12mm",
+            "Bamboo ply sheet"
+          ]
+        },
+        {
+          "hs4": "4418",
+          "description": "Builders' joinery and carpentry of wood",
+          "chapter": "44",
+          "indian_examples": [
+            "Teak door frame kit",
+            "Wooden window shutter"
+          ]
+        },
+        {
+          "hs4": "4420",
+          "description": "Statuettes and other ornaments, of wood",
+          "chapter": "44",
+          "indian_examples": [
+            "Rosewood Ganesha carving",
+            "Sandalwood panel art"
+          ]
+        },
+        {
+          "hs4": "4504",
+          "description": "Agglomerated cork",
+          "chapter": "45",
+          "indian_examples": [
+            "Cork sheet gaskets",
+            "Cork notice board panel"
+          ]
+        },
+        {
+          "hs4": "4602",
+          "description": "Basketwork",
+          "chapter": "46",
+          "indian_examples": [
+            "Assam bamboo fruit basket",
+            "Eco picnic hamper",
+            "Kerala rattan laundry basket",
+            "Bamboo laundry basket",
+            "Cane lampshade frame"
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "X",
+      "name": "Pulp of wood, paper, paperboard",
+      "headings": [
+        {
+          "hs4": "4707",
+          "description": "Recovered paper or paperboard",
+          "chapter": "47",
+          "indian_examples": [
+            "OCC waste paper bale",
+            "Sorted white ledger scrap"
+          ]
+        },
+        {
+          "hs4": "4802",
+          "description": "Uncoated paper in rolls",
+          "chapter": "48",
+          "indian_examples": [
+            "Maplitho paper reel",
+            "Kraft liner board jumbo"
+          ]
+        },
+        {
+          "hs4": "4804",
+          "description": "Uncoated kraft paper and paperboard",
+          "chapter": "48",
+          "indian_examples": [
+            "Virgin kraft paper roll",
+            "Testliner export tonnage"
+          ]
+        },
+        {
+          "hs4": "4811",
+          "description": "Paper, paperboard, cellulose wadding, coated",
+          "chapter": "48",
+          "indian_examples": [
+            "PE coated cup stock",
+            "Gloss art paper sheet"
+          ]
+        },
+        {
+          "hs4": "4818",
+          "description": "Toilet paper, towels, napkins",
+          "chapter": "48",
+          "indian_examples": [
+            "Bamboo tissue roll pack",
+            "Recycled napkin bulk"
+          ]
+        },
+        {
+          "hs4": "4819",
+          "description": "Cartons, boxes, cases, bags",
+          "chapter": "48",
+          "indian_examples": [
+            "Corrugated mailer box",
+            "Pizza box brown kraft"
+          ]
+        },
+        {
+          "hs4": "4820",
+          "description": "Registers, notebooks, order books, receipt books",
+          "chapter": "48",
+          "indian_examples": [
+            "Spiral exam notebook",
+            "Eco journal dotted"
+          ]
+        },
+        {
+          "hs4": "4901",
+          "description": "Printed books, brochures, leaflets",
+          "chapter": "49",
+          "indian_examples": [
+            "Yoga manual paperback",
+            "Children's board book export"
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "XI",
+      "name": "Textiles and textile articles",
+      "headings": [
+        {
+          "hs4": "5004",
+          "description": "Silk yarn",
+          "chapter": "50",
+          "indian_examples": [
+            "Mulberry silk yarn cone",
+            "Tussar silk yarn hank"
+          ]
+        },
+        {
+          "hs4": "5005",
+          "description": "Yarn spun from silk waste",
+          "chapter": "50",
+          "indian_examples": [
+            "Spun silk yarn cone",
+            "Noil yarn weaving"
+          ]
+        },
+        {
+          "hs4": "5007",
+          "description": "Woven fabrics of silk or silk waste",
+          "chapter": "50",
+          "indian_examples": [
+            "Banarasi brocade unstitched fabric",
+            "Pure Katan silk yardage",
+            "Tussar silk fabric by meter",
+            "Dupion silk textile"
+          ]
+        },
+        {
+          "hs4": "5106",
+          "description": "Carded wool yarn",
+          "chapter": "51",
+          "indian_examples": [
+            "Handknit wool hank",
+            "Worsted wool cone export"
+          ]
+        },
+        {
+          "hs4": "5108",
+          "description": "Yarn of fine animal hair",
+          "chapter": "51",
+          "indian_examples": [
+            "Pashmina yarn cone",
+            "Camel hair yarn skein"
+          ]
+        },
+        {
+          "hs4": "5208",
+          "description": "Woven fabrics of cotton",
+          "chapter": "52",
+          "indian_examples": [
+            "Khadi handloom fabric yardage",
+            "Organic cotton textile",
+            "Jaipur block print cotton fabric unstitched",
+            "Jaipuri cotton yardage",
+            "Poplin shirting roll"
+          ]
+        },
+        {
+          "hs4": "5209",
+          "description": "Woven fabrics of cotton, denim",
+          "chapter": "52",
+          "indian_examples": [
+            "Indian selvedge denim fabric",
+            "Selvedge denim roll",
+            "Khadi denim yardage"
+          ]
+        },
+        {
+          "hs4": "5303",
+          "description": "Jute and other textile bast fibres",
+          "chapter": "53",
+          "indian_examples": [
+            "Hessian cloth roll",
+            "Jute yarn export cone"
+          ]
+        },
+        {
+          "hs4": "5309",
+          "description": "Woven fabrics of flax",
+          "chapter": "53",
+          "indian_examples": [
+            "Linen fabric yardage",
+            "Ramie blend tablecloth roll"
+          ]
+        },
+        {
+          "hs4": "5407",
+          "description": "Woven fabrics of synthetic filament yarn",
+          "chapter": "54",
+          "indian_examples": [
+            "Polyester satin roll",
+            "Chiffon scarf length bolt"
+          ]
+        },
+        {
+          "hs4": "5509",
+          "description": "Yarn of synthetic staple fibres",
+          "chapter": "55",
+          "indian_examples": [
+            "Polyester spun yarn",
+            "Viscose blended cone"
+          ]
+        },
+        {
+          "hs4": "5603",
+          "description": "Nonwovens",
+          "chapter": "56",
+          "indian_examples": [
+            "Spunbond meltblown layer",
+            "Geotextile roll export"
+          ]
+        },
+        {
+          "hs4": "5607",
+          "description": "Twine, cordage, ropes and cables",
+          "chapter": "56",
+          "indian_examples": [
+            "PP braided rope coil",
+            "Jute twine bale"
+          ]
+        },
+        {
+          "hs4": "5609",
+          "description": "Articles of yarn, twine, cordage, rope or cables",
+          "chapter": "56",
+          "indian_examples": [
+            "Macramé cord spool",
+            "Dori for kites bulk"
+          ]
+        },
+        {
+          "hs4": "5701",
+          "description": "Woven carpets (knotted)",
+          "chapter": "57",
+          "indian_examples": [
+            "Kashmir silk/wool rug 6x9",
+            "Agra hand-knotted carpet"
+          ]
+        },
+        {
+          "hs4": "5703",
+          "description": "Carpets and other textile floor coverings, tufted",
+          "chapter": "57",
+          "indian_examples": [
+            "Tufted acrylic rug",
+            "Wall-to-wall carpet tile"
+          ]
+        },
+        {
+          "hs4": "5705",
+          "description": "Other carpets",
+          "chapter": "57",
+          "indian_examples": [
+            "Panja durrie cotton",
+            "Kilim-style area rug"
+          ]
+        },
+        {
+          "hs4": "5801",
+          "description": "Velvet, terry, warp pile fabrics",
+          "chapter": "58",
+          "indian_examples": [
+            "Towel terry cloth roll",
+            "Velveteen yardage"
+          ]
+        },
+        {
+          "hs4": "5810",
+          "description": "Embroidery in the piece, strips or motifs",
+          "chapter": "58",
+          "indian_examples": [
+            "Schiffli embroidery yardage",
+            "Zari border patch roll"
+          ]
+        },
+        {
+          "hs4": "5903",
+          "description": "Textile fabrics impregnated, coated, covered or laminated",
+          "chapter": "59",
+          "indian_examples": [
+            "PVC tarpaulin roll",
+            "Outdoor awning fabric"
+          ]
+        },
+        {
+          "hs4": "5906",
+          "description": "Rubberised textile fabrics",
+          "chapter": "59",
+          "indian_examples": [
+            "Rubberised raincoat fabric",
+            "Diving suit textile"
+          ]
+        },
+        {
+          "hs4": "5907",
+          "description": "Other textile articles; textile articles for technical uses",
+          "chapter": "59",
+          "indian_examples": [
+            "Conveyor belt textile ply",
+            "Filter cloth roll"
+          ]
+        },
+        {
+          "hs4": "6001",
+          "description": "Pile fabrics, knitted or crocheted",
+          "chapter": "60",
+          "indian_examples": [
+            "Polar fleece fabric bolt",
+            "Velour knit roll"
+          ]
+        },
+        {
+          "hs4": "6005",
+          "description": "Warp knit fabrics",
+          "chapter": "60",
+          "indian_examples": [
+            "Tricot lining fabric",
+            "Mesh sport knit"
+          ]
+        },
+        {
+          "hs4": "6104",
+          "description": "Women's or girls' suits, ensembles, jackets, dresses, skirts",
+          "chapter": "61",
+          "indian_examples": [
+            "Knitted women blazer export",
+            "Girls skater dress knit"
+          ]
+        },
+        {
+          "hs4": "6105",
+          "description": "Men's shirts, knitted",
+          "chapter": "61",
+          "indian_examples": [
+            "Organic cotton knit polo",
+            "Winter wool blend tee rare",
+            "Merino wool blend henley (knitted)",
+            "Polo shirt pique knit",
+            "Formal shirt knitted blend"
+          ]
+        },
+        {
+          "hs4": "6107",
+          "description": "Underpants, briefs, nightshirts, pyjamas, etc.",
+          "chapter": "61",
+          "indian_examples": [
+            "Men's boxer brief knit",
+            "Women's leggings seamless"
+          ]
+        },
+        {
+          "hs4": "6109",
+          "description": "T-shirts, singlets and other vests",
+          "chapter": "61",
+          "indian_examples": [
+            "Organic cotton tee retail",
+            "Tank top gym pack"
+          ]
+        },
+        {
+          "hs4": "6110",
+          "description": "Jerseys, pullovers, cardigans, knitted",
+          "chapter": "61",
+          "indian_examples": [
+            "Hand-knit Himachal wool-like cotton sweater",
+            "Cashmere blend sweater",
+            "Hoodie fleece export"
+          ]
+        },
+        {
+          "hs4": "6112",
+          "description": "Track suits, ski suits; swimwear",
+          "chapter": "61",
+          "indian_examples": [
+            "Cricket training tracksuit",
+            "Rash guard surf top"
+          ]
+        },
+        {
+          "hs4": "6113",
+          "description": "Garments, knitted, coated or impregnated",
+          "chapter": "61",
+          "indian_examples": [
+            "PU coated rain jacket knit",
+            "Oil-resistant work shirt"
+          ]
+        },
+        {
+          "hs4": "6114",
+          "description": "Other garments, knitted or crocheted",
+          "chapter": "61",
+          "indian_examples": [
+            "Kids romper onesie",
+            "Knitted shrug bolero"
+          ]
+        },
+        {
+          "hs4": "6115",
+          "description": "Panty hose, tights, socks",
+          "chapter": "61",
+          "indian_examples": [
+            "Mercerized cotton socks",
+            "Compression calf sleeves"
+          ]
+        },
+        {
+          "hs4": "6117",
+          "description": "Made-up clothing accessories, knitted",
+          "chapter": "61",
+          "indian_examples": [
+            "Knitted scarf export",
+            "Fingerless gloves acrylic"
+          ]
+        },
+        {
+          "hs4": "6203",
+          "description": "Men's or boys' suits, ensembles, jackets, trousers",
+          "chapter": "62",
+          "indian_examples": [
+            "Linen suit two-piece",
+            "Boys school shorts woven"
+          ]
+        },
+        {
+          "hs4": "6204",
+          "description": "Women's or girls' suits, ensembles, jackets, dresses",
+          "chapter": "62",
+          "indian_examples": [
+            "Indo-western jacket set",
+            "Girls party frock woven"
+          ]
+        },
+        {
+          "hs4": "6205",
+          "description": "Men's shirts, not knitted",
+          "chapter": "62",
+          "indian_examples": [
+            "Jaipur block print cotton kurta men's",
+            "Chikankari cotton kurta"
+          ]
+        },
+        {
+          "hs4": "6206",
+          "description": "Women's blouses/shirts",
+          "chapter": "62",
+          "indian_examples": [
+            "Banarasi silk blouse piece finished"
+          ]
+        },
+        {
+          "hs4": "6208",
+          "description": "Women's or girls' singlets, slips, petticoats, etc.",
+          "chapter": "62",
+          "indian_examples": [
+            "Cotton slip dress liner",
+            "Nursing camisole woven"
+          ]
+        },
+        {
+          "hs4": "6210",
+          "description": "Garments made up of fabrics of headings 5602, 5603, 5903, etc.",
+          "chapter": "62",
+          "indian_examples": [
+            "Disposable coverall suit",
+            "High-vis safety vest"
+          ]
+        },
+        {
+          "hs4": "6211",
+          "description": "Track suits, ski suits; swimwear",
+          "chapter": "62",
+          "indian_examples": [
+            "Woven badminton shorts set",
+            "Board shorts quick dry"
+          ]
+        },
+        {
+          "hs4": "6213",
+          "description": "Handkerchiefs",
+          "chapter": "62",
+          "indian_examples": [
+            "Printed cotton hankie set",
+            "Linen pocket square"
+          ]
+        },
+        {
+          "hs4": "6214",
+          "description": "Shawls, scarves, mantillas",
+          "chapter": "62",
+          "indian_examples": [
+            "Kashmir silk embroidery shawl",
+            "Pashmina shawl with hand embroidery",
+            "100% cashmere Pashmina shawl"
+          ]
+        },
+        {
+          "hs4": "6215",
+          "description": "Ties, bow ties and cravats",
+          "chapter": "62",
+          "indian_examples": [
+            "Silk tie gift box",
+            "School tie woven"
+          ]
+        },
+        {
+          "hs4": "6216",
+          "description": "Gloves, mittens and mitts",
+          "chapter": "62",
+          "indian_examples": [
+            "Driving leather gloves",
+            "Garden glove cotton"
+          ]
+        },
+        {
+          "hs4": "6217",
+          "description": "Made-up clothing accessories; garment parts",
+          "chapter": "62",
+          "indian_examples": [
+            "Sew-in garment labels bulk",
+            "Velcro patch strip"
+          ]
+        },
+        {
+          "hs4": "6304",
+          "description": "Articles for bed/table/toilet",
+          "chapter": "63",
+          "indian_examples": [
+            "Jaipuri razai quilt",
+            "Hand block bedspread",
+            "Quilted cushion cover",
+            "Door curtain sheer"
+          ]
+        },
+        {
+          "hs4": "6305",
+          "description": "Sacks and bags",
+          "chapter": "63",
+          "indian_examples": [
+            "Jute gunny sack new",
+            "FIBC bulk bag export"
+          ]
+        },
+        {
+          "hs4": "6306",
+          "description": "Tarpaulins, sails, camping goods",
+          "chapter": "63",
+          "indian_examples": [
+            "Heavy duty monsoon tarp"
+          ]
+        },
+        {
+          "hs4": "6307",
+          "description": "Other made up articles",
+          "chapter": "63",
+          "indian_examples": [
+            "Yoga strap cotton",
+            "Fridge cover printed"
+          ]
+        },
+        {
+          "hs4": "6309",
+          "description": "Worn clothing and worn textile articles",
+          "chapter": "63",
+          "indian_examples": [
+            "Sorted used jeans bale",
+            "Vintage sari bundle"
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "XII",
+      "name": "Footwear, headgear, umbrellas, feathers",
+      "headings": [
+        {
+          "hs4": "6402",
+          "description": "Footwear with outer soles of rubber or plastics",
+          "chapter": "64",
+          "indian_examples": [
+            "EVA flip-flops bulk",
+            "PVC monsoon sandal"
+          ]
+        },
+        {
+          "hs4": "6403",
+          "description": "Footwear with outer soles of leather, etc.",
+          "chapter": "64",
+          "indian_examples": [
+            "Goodyear welt brogue",
+            "Kolhapuri leather sandal"
+          ]
+        },
+        {
+          "hs4": "6404",
+          "description": "Footwear with outer soles of rubber or plastics, textile upper",
+          "chapter": "64",
+          "indian_examples": [
+            "Knitted sneaker export",
+            "Ballet flat textile"
+          ]
+        },
+        {
+          "hs4": "6405",
+          "description": "Other footwear",
+          "chapter": "64",
+          "indian_examples": [
+            "Felt house slipper",
+            "Wool boot liner sock"
+          ]
+        },
+        {
+          "hs4": "6504",
+          "description": "Hats and other headgear, plaited",
+          "chapter": "65",
+          "indian_examples": [
+            "Straw sun hat export",
+            "Palm leaf hat"
+          ]
+        },
+        {
+          "hs4": "6505",
+          "description": "Hats and other headgear, knitted",
+          "chapter": "65",
+          "indian_examples": [
+            "Wool beanie knit",
+            "Sports cap polyester"
+          ]
+        },
+        {
+          "hs4": "6601",
+          "description": "Umbrellas and sun umbrellas",
+          "chapter": "66",
+          "indian_examples": [
+            "Compact umbrella auto open",
+            "Golf umbrella windproof"
+          ]
+        },
+        {
+          "hs4": "6702",
+          "description": "Artificial flowers, foliage, fruit; articles thereof",
+          "chapter": "67",
+          "indian_examples": [
+            "Marigold garland plastic",
+            "Silk lotus decor stem"
+          ]
+        },
+        {
+          "hs4": "6704",
+          "description": "Wigs, false beards, eyebrows",
+          "chapter": "67",
+          "indian_examples": [
+            "Synthetic wig lace front",
+            "Halloween beard set"
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "XIII",
+      "name": "Stone, plaster, cement, ceramics, glass",
+      "headings": [
+        {
+          "hs4": "6802",
+          "description": "Monumental/building stone worked",
+          "chapter": "68",
+          "indian_examples": [
+            "Agra marble inlaid tabletop (semi-precious)",
+            "Marble chess board artisan",
+            "Marble jali panel",
+            "Garden fountain stone",
+            "Granite countertop slab",
+            "Marble temple step"
+          ]
+        },
+        {
+          "hs4": "6804",
+          "description": "Millstones, grindstones, grinding wheels",
+          "chapter": "68",
+          "indian_examples": [
+            "Stone flour mill chakki",
+            "Bench grinder wheel"
+          ]
+        },
+        {
+          "hs4": "6806",
+          "description": "Slag wool, rock wool, mineral wools",
+          "chapter": "68",
+          "indian_examples": [
+            "Rockwool insulation roll",
+            "Loose mineral wool bag"
+          ]
+        },
+        {
+          "hs4": "6810",
+          "description": "Articles of cement, of concrete or of artificial stone",
+          "chapter": "68",
+          "indian_examples": [
+            "Concrete garden planter",
+            "GRC decorative panel export"
+          ]
+        },
+        {
+          "hs4": "6815",
+          "description": "Articles of stone or of other mineral substances",
+          "chapter": "68",
+          "indian_examples": [
+            "Soapstone cookware kadai",
+            "Slate coaster set"
+          ]
+        },
+        {
+          "hs4": "6902",
+          "description": "Refractory bricks, blocks, tiles",
+          "chapter": "69",
+          "indian_examples": [
+            "High alumina brick pallet",
+            "Silica refractory tile"
+          ]
+        },
+        {
+          "hs4": "6907",
+          "description": "Ceramic flags and paving",
+          "chapter": "69",
+          "indian_examples": [
+            "Vitrified floor tile box",
+            "Terracotta hex paver"
+          ]
+        },
+        {
+          "hs4": "6909",
+          "description": "Ceramic troughs, tubs; ceramic pots, jars",
+          "chapter": "69",
+          "indian_examples": [
+            "Garden ceramic planter",
+            "Pickle ceramic barni"
+          ]
+        },
+        {
+          "hs4": "6912",
+          "description": "Ceramic tableware, kitchenware",
+          "chapter": "69",
+          "indian_examples": [
+            "Blue pottery Jaipur plates",
+            "Stoneware dinner set"
+          ]
+        },
+        {
+          "hs4": "6913",
+          "description": "Statuettes and ornamental ceramics",
+          "chapter": "69",
+          "indian_examples": [
+            "Porcelain figurine gifts"
+          ]
+        },
+        {
+          "hs4": "7009",
+          "description": "Glass mirrors",
+          "chapter": "70",
+          "indian_examples": [
+            "Beveled bathroom mirror",
+            "Decor wall mirror frameless"
+          ]
+        },
+        {
+          "hs4": "7010",
+          "description": "Carboys, bottles, jars, phials, etc.",
+          "chapter": "70",
+          "indian_examples": [
+            "Amber medicine bottle wholesale",
+            "Glass honey jar twist"
+          ]
+        },
+        {
+          "hs4": "7013",
+          "description": "Glassware of a kind used for table, kitchen, toilet",
+          "chapter": "70",
+          "indian_examples": [
+            "Borosilicate casserole dish",
+            "Colored glass tumbler set"
+          ]
+        },
+        {
+          "hs4": "7018",
+          "description": "Glass pearls, imitation stones, etc.",
+          "chapter": "70",
+          "indian_examples": [
+            "Glass crystal chatons",
+            "Rhinestone chain trim"
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "XIV",
+      "name": "Natural or cultured pearls; precious metals; jewelry",
+      "headings": [
+        {
+          "hs4": "7113",
+          "description": "Articles of jewelry of precious metal",
+          "chapter": "71",
+          "indian_examples": [
+            "Silver kundan earrings",
+            "Silver meenakari necklace",
+            "Sterling toe rings",
+            "22k gold temple necklace"
+          ]
+        },
+        {
+          "hs4": "7116",
+          "description": "Articles of natural/cultured pearls, precious stones",
+          "chapter": "71",
+          "indian_examples": [
+            "Polki diamond ring mount",
+            "Pearl string necklace",
+            "Polki uncut earrings"
+          ]
+        },
+        {
+          "hs4": "7117",
+          "description": "Imitation jewelry",
+          "chapter": "71",
+          "indian_examples": [
+            "Brass kundan look earrings",
+            "Oxidized silver-finish alloy jhumkas"
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "XV",
+      "name": "Base metals and articles thereof",
+      "headings": [
+        {
+          "hs4": "7219",
+          "description": "Flat-rolled products of stainless steel, of width <600mm",
+          "chapter": "72",
+          "indian_examples": [
+            "SS strip coil export",
+            "Shim stock sheet"
+          ]
+        },
+        {
+          "hs4": "7220",
+          "description": "Flat-rolled products of stainless steel, width ≥600mm",
+          "chapter": "72",
+          "indian_examples": [
+            "SS 304 sheet",
+            "Decorative SS sheet hairline"
+          ]
+        },
+        {
+          "hs4": "7308",
+          "description": "Structures and parts of structures, of iron or steel",
+          "chapter": "73",
+          "indian_examples": [
+            "Steel pergola frame kit",
+            "Mezzanine platform section"
+          ]
+        },
+        {
+          "hs4": "7310",
+          "description": "Tanks, casks, drums, cans, boxes, similar containers",
+          "chapter": "73",
+          "indian_examples": [
+            "Mild steel water tank",
+            "200L drum new"
+          ]
+        },
+        {
+          "hs4": "7317",
+          "description": "Nails, tacks, drawing pins, staples",
+          "chapter": "73",
+          "indian_examples": [
+            "Wire nails 1kg box",
+            "Upholstery staples bulk"
+          ]
+        },
+        {
+          "hs4": "7318",
+          "description": "Screws, bolts, nuts, washers, similar articles",
+          "chapter": "73",
+          "indian_examples": [
+            "SS hex bolt kit",
+            "Self-drilling screw collated"
+          ]
+        },
+        {
+          "hs4": "7321",
+          "description": "Stoves, ranges, grates, cookers, barbecue, similar",
+          "chapter": "73",
+          "indian_examples": [
+            "Cast iron tawa pre-seasoned",
+            "Charcoal BBQ grill export"
+          ]
+        },
+        {
+          "hs4": "7323",
+          "description": "Iron or steel table, kitchen or other household articles",
+          "chapter": "73",
+          "indian_examples": [
+            "Stainless steel dinner set",
+            "Iron kada cookware"
+          ]
+        },
+        {
+          "hs4": "7326",
+          "description": "Other articles of iron or steel",
+          "chapter": "73",
+          "indian_examples": [
+            "Steel craft stencil",
+            "Bicycle spoke bulk"
+          ]
+        },
+        {
+          "hs4": "7418",
+          "description": "Table, kitchen or other household articles of copper",
+          "chapter": "74",
+          "indian_examples": [
+            "Hammered copper water bottle Ayurvedic",
+            "Copper handi cookware",
+            "Copper water bottle hammered",
+            "Copper serving hand"
+          ]
+        },
+        {
+          "hs4": "7419",
+          "description": "Other articles of copper",
+          "chapter": "74",
+          "indian_examples": [
+            "Etched copper wall plate"
+          ]
+        },
+        {
+          "hs4": "7615",
+          "description": "Table, kitchen or other household articles, of aluminium",
+          "chapter": "76",
+          "indian_examples": [
+            "Hard anodized pressure cooker",
+            "Aluminum foil container pack"
+          ]
+        },
+        {
+          "hs4": "7616",
+          "description": "Other articles of aluminium",
+          "chapter": "76",
+          "indian_examples": [
+            "Aluminum extrusion profile",
+            "Heat sink extrusion bar"
+          ]
+        },
+        {
+          "hs4": "8205",
+          "description": "Hand tools, pneumatic, hydraulic or self-contained electric",
+          "chapter": "82",
+          "indian_examples": [
+            "Combination plier induction",
+            "Torque wrench 1/2"
+          ]
+        },
+        {
+          "hs4": "8207",
+          "description": "Interchangeable tools for hand tools or machine tools",
+          "chapter": "82",
+          "indian_examples": [
+            "HSS drill bit set",
+            "Carbide insert turning"
+          ]
+        },
+        {
+          "hs4": "8212",
+          "description": "Razors and razor blades",
+          "chapter": "82",
+          "indian_examples": [
+            "Safety razor brass handle",
+            "DE blade bulk pack"
+          ]
+        },
+        {
+          "hs4": "8215",
+          "description": "Spoons, forks, ladles, skimmers, etc.",
+          "chapter": "82",
+          "indian_examples": [
+            "SS cutlery set 24pc",
+            "Wooden salad servers"
+          ]
+        },
+        {
+          "hs4": "8301",
+          "description": "Padlocks and locks; clasps and frames with clasps",
+          "chapter": "83",
+          "indian_examples": [
+            "Brass padlock 60mm",
+            "Mortise lock body export"
+          ]
+        },
+        {
+          "hs4": "8302",
+          "description": "Hinges, mountings, fittings for doors, windows",
+          "chapter": "83",
+          "indian_examples": [
+            "SS door hinge 4in",
+            "Cabinet soft-close hinge"
+          ]
+        },
+        {
+          "hs4": "8306",
+          "description": "Bells, gongs, statuettes, frames, ornaments, of base metal",
+          "chapter": "83",
+          "indian_examples": [
+            "Brass large Ganesha idol",
+            "Bronze Nataraja statue small",
+            "Metal toran decorative",
+            "Brass urli centerpiece"
+          ]
+        },
+        {
+          "hs4": "8307",
+          "description": "Flexible tubing of base metal",
+          "chapter": "83",
+          "indian_examples": [
+            "Corrugated gas connector",
+            "Flexible SS hose braided"
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "XVI",
+      "name": "Machinery and electrical equipment",
+      "headings": [
+        {
+          "hs4": "8406",
+          "description": "Steam turbines",
+          "chapter": "84",
+          "indian_examples": [
+            "Micro steam turbine educational",
+            "Impulse turbine spare rotor"
+          ]
+        },
+        {
+          "hs4": "8409",
+          "description": "Parts suitable for engines or motors",
+          "chapter": "84",
+          "indian_examples": [
+            "Cylinder liner sleeve",
+            "Piston ring set"
+          ]
+        },
+        {
+          "hs4": "8413",
+          "description": "Pumps for liquids; liquid elevators",
+          "chapter": "84",
+          "indian_examples": [
+            "Mono block water pump",
+            "Diaphragm dosing pump"
+          ]
+        },
+        {
+          "hs4": "8414",
+          "description": "Air or vacuum pumps, compressors, fans",
+          "chapter": "84",
+          "indian_examples": [
+            "Centrifugal exhaust fan",
+            "Portable air compressor oil-free"
+          ]
+        },
+        {
+          "hs4": "8418",
+          "description": "Refrigerators, freezers, heat pumps",
+          "chapter": "84",
+          "indian_examples": [
+            "Mini fridge 50L hotel",
+            "Chest freezer export"
+          ]
+        },
+        {
+          "hs4": "8423",
+          "description": "Weighing machinery",
+          "chapter": "84",
+          "indian_examples": [
+            "Platform scale 300kg",
+            "Jewellery precision balance"
+          ]
+        },
+        {
+          "hs4": "8424",
+          "description": "Mechanical appliances for projecting liquids or powders",
+          "chapter": "84",
+          "indian_examples": [
+            "Garden sprayer 16L",
+            "Fogging machine disinfect"
+          ]
+        },
+        {
+          "hs4": "8425",
+          "description": "Pulley tackle and hoists; winches; jacks",
+          "chapter": "84",
+          "indian_examples": [
+            "Chain hoist 1 ton",
+            "Scissor jack automotive"
+          ]
+        },
+        {
+          "hs4": "8433",
+          "description": "Harvesting or agricultural machinery",
+          "chapter": "84",
+          "indian_examples": [
+            "Rotary tiller attachment",
+            "Combine cutter blade"
+          ]
+        },
+        {
+          "hs4": "8459",
+          "description": "Machine-tools for drilling, boring, milling",
+          "chapter": "84",
+          "indian_examples": [
+            "Bench drill press",
+            "CNC mill small"
+          ]
+        },
+        {
+          "hs4": "8471",
+          "description": "Automatic data processing machines and units thereof",
+          "chapter": "84",
+          "indian_examples": [
+            "Raspberry Pi kit",
+            "POS terminal android"
+          ]
+        },
+        {
+          "hs4": "8479",
+          "description": "Machines and mechanical appliances having individual functions",
+          "chapter": "84",
+          "indian_examples": [
+            "Packaging banding machine",
+            "Induction cap sealer"
+          ]
+        },
+        {
+          "hs4": "8481",
+          "description": "Taps, cocks, valves and similar appliances",
+          "chapter": "84",
+          "indian_examples": [
+            "Brass ball valve 1in",
+            "Solenoid valve 24V"
+          ]
+        },
+        {
+          "hs4": "8501",
+          "description": "Electric motors and generators",
+          "chapter": "85",
+          "indian_examples": [
+            "BLDC ceiling fan motor",
+            "Stepper motor NEMA17"
+          ]
+        },
+        {
+          "hs4": "8504",
+          "description": "Electrical transformers, static converters",
+          "chapter": "85",
+          "indian_examples": [
+            "Step-down 24V transformer",
+            "SMPS 12V 10A"
+          ]
+        },
+        {
+          "hs4": "8507",
+          "description": "Electric accumulators, incl. separators",
+          "chapter": "85",
+          "indian_examples": [
+            "Li-ion pack 18650",
+            "Lead acid UPS battery"
+          ]
+        },
+        {
+          "hs4": "8508",
+          "description": "Vacuum cleaners",
+          "chapter": "85",
+          "indian_examples": [
+            "Cordless stick vacuum",
+            "Industrial wet-dry vacuum"
+          ]
+        },
+        {
+          "hs4": "8509",
+          "description": "Electro-mechanical domestic appliances",
+          "chapter": "85",
+          "indian_examples": [
+            "Mixer grinder 750W",
+            "Food processor export"
+          ]
+        },
+        {
+          "hs4": "8511",
+          "description": "Electrical ignition or starting equipment",
+          "chapter": "85",
+          "indian_examples": [
+            "Spark plug copper",
+            "Ignition coil aftermarket"
+          ]
+        },
+        {
+          "hs4": "8512",
+          "description": "Electrical lighting equipment for cycles or motor vehicles",
+          "chapter": "85",
+          "indian_examples": [
+            "LED headlamp bulb H4",
+            "Fog lamp assembly"
+          ]
+        },
+        {
+          "hs4": "8513",
+          "description": "Portable electric lamps",
+          "chapter": "85",
+          "indian_examples": [
+            "Rechargeable LED torch",
+            "Camping lantern USB"
+          ]
+        },
+        {
+          "hs4": "8516",
+          "description": "Electric instantaneous or storage water heaters, etc.",
+          "chapter": "85",
+          "indian_examples": [
+            "Immersion rod 1500W",
+            "OTG oven tabletop"
+          ]
+        },
+        {
+          "hs4": "8517",
+          "description": "Telephone sets, smartphones, machines for transmission",
+          "chapter": "85",
+          "indian_examples": [
+            "GSM module breakout",
+            "VoIP desk phone"
+          ]
+        },
+        {
+          "hs4": "8518",
+          "description": "Microphones; loudspeakers; headphones; amplifiers",
+          "chapter": "85",
+          "indian_examples": [
+            "Podcast condenser mic",
+            "Bluetooth speaker 20W"
+          ]
+        },
+        {
+          "hs4": "8528",
+          "description": "Monitors, projectors, reception apparatus for television",
+          "chapter": "85",
+          "indian_examples": [
+            "LED monitor 24in",
+            "Portable mini projector"
+          ]
+        },
+        {
+          "hs4": "8536",
+          "description": "Electrical apparatus for switching or protecting electrical circuits",
+          "chapter": "85",
+          "indian_examples": [
+            "MCB 32A twin",
+            "Rocker switch panel mount"
+          ]
+        },
+        {
+          "hs4": "8537",
+          "description": "Boards, panels, consoles, cabinets for electric control",
+          "chapter": "85",
+          "indian_examples": [
+            "PLC enclosure IP65",
+            "Solar junction box"
+          ]
+        },
+        {
+          "hs4": "8539",
+          "description": "Electric filament or discharge lamps",
+          "chapter": "85",
+          "indian_examples": [
+            "LED bulb 9W bulk",
+            "Tube light battens export"
+          ]
+        },
+        {
+          "hs4": "8544",
+          "description": "Insulated wire, cable; optical fibre cables",
+          "chapter": "85",
+          "indian_examples": [
+            "House wiring copper roll",
+            "HDMI cable high speed"
+          ]
+        },
+        {
+          "hs4": "8547",
+          "description": "Insulating fittings for electrical machines",
+          "chapter": "85",
+          "indian_examples": [
+            "Ceramic standoff insulator",
+            "Bushing transformer"
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "XVII",
+      "name": "Vehicles, aircraft, vessels",
+      "headings": [
+        {
+          "hs4": "8607",
+          "description": "Parts of railway locomotives or rolling stock",
+          "chapter": "86",
+          "indian_examples": [
+            "Rail coach window rubber",
+            "Bogie spring leaf"
+          ]
+        },
+        {
+          "hs4": "8708",
+          "description": "Parts and accessories of motor vehicles",
+          "chapter": "87",
+          "indian_examples": [
+            "Headlamp assembly aftermarket",
+            "Brake pad semi-metallic"
+          ]
+        },
+        {
+          "hs4": "8712",
+          "description": "Bicycles and other cycles",
+          "chapter": "87",
+          "indian_examples": [
+            "City commuter bicycle",
+            "Kids cycle 16in export"
+          ]
+        },
+        {
+          "hs4": "8714",
+          "description": "Parts and accessories of bicycles",
+          "chapter": "87",
+          "indian_examples": [
+            "Alloy wheel rim 700C",
+            "Disc brake rotor 160mm"
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "XVIII",
+      "name": "Optical, photographic, medical, clocks, musical instruments",
+      "headings": [
+        {
+          "hs4": "9001",
+          "description": "Optical fibres, fibre bundles, cables",
+          "chapter": "90",
+          "indian_examples": [
+            "Patch cord single-mode",
+            "OTDR launch cable"
+          ]
+        },
+        {
+          "hs4": "9003",
+          "description": "Frames and mountings for spectacles, goggles",
+          "chapter": "90",
+          "indian_examples": [
+            "Acetate spectacle frame",
+            "Safety goggle anti-fog"
+          ]
+        },
+        {
+          "hs4": "9004",
+          "description": "Spectacles, goggles",
+          "chapter": "90",
+          "indian_examples": [
+            "Blue-light computer glasses",
+            "Reading glasses +2"
+          ]
+        },
+        {
+          "hs4": "9017",
+          "description": "Drawing, marking-out or mathematical calculating instruments",
+          "chapter": "90",
+          "indian_examples": [
+            "Technical drawing set",
+            "Vernier caliper digital"
+          ]
+        },
+        {
+          "hs4": "9025",
+          "description": "Hydrometers, thermometers, pyrometers, barometers",
+          "chapter": "90",
+          "indian_examples": [
+            "Infrared thermometer gun",
+            "Lab mercury-free thermometer"
+          ]
+        },
+        {
+          "hs4": "9026",
+          "description": "Instruments for measuring length",
+          "chapter": "90",
+          "indian_examples": [
+            "Digital micrometer 0-25mm",
+            "Laser distance meter"
+          ]
+        },
+        {
+          "hs4": "9102",
+          "description": "Wrist-watches, pocket-watches, other watches",
+          "chapter": "91",
+          "indian_examples": [
+            "Quartz dress watch steel",
+            "Sports digital watch"
+          ]
+        },
+        {
+          "hs4": "9105",
+          "description": "Other clocks",
+          "chapter": "91",
+          "indian_examples": [
+            "Wall clock silent sweep",
+            "Alarm clock retro twin bell"
+          ]
+        },
+        {
+          "hs4": "9208",
+          "description": "Musical instruments, the sound produced electronically",
+          "chapter": "92",
+          "indian_examples": [
+            "MIDI keyboard 61-key",
+            "Electronic tabla module"
+          ]
+        },
+        {
+          "hs4": "9209",
+          "description": "Parts and accessories for musical instruments",
+          "chapter": "92",
+          "indian_examples": [
+            "Guitar string set acoustic",
+            "Tabla leather head"
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "XX",
+      "name": "Miscellaneous manufactured articles",
+      "headings": [
+        {
+          "hs4": "9401",
+          "description": "Seats",
+          "chapter": "94",
+          "indian_examples": [
+            "Ergonomic office chair mesh",
+            "Plastic monobloc chair"
+          ]
+        },
+        {
+          "hs4": "9403",
+          "description": "Other furniture and parts",
+          "chapter": "94",
+          "indian_examples": [
+            "Rosewood carved coffee table",
+            "Jodhpur solid wood bed frame",
+            "Cane rocking chair Assam"
+          ]
+        },
+        {
+          "hs4": "9404",
+          "description": "Mattress supports; articles of bedding",
+          "chapter": "94",
+          "indian_examples": [
+            "Memory foam mattress roll",
+            "Latex pillow contour"
+          ]
+        },
+        {
+          "hs4": "9405",
+          "description": "Luminaires and lighting fittings",
+          "chapter": "94",
+          "indian_examples": [
+            "LED street light housing",
+            "Pendant lamp brass antique"
+          ]
+        },
+        {
+          "hs4": "9503",
+          "description": "Tricycles, scooters, dolls, toys, puzzles",
+          "chapter": "95",
+          "indian_examples": [
+            "Channapatna wooden toys",
+            "Kondapalli dolls",
+            "Wooden channapatna toy",
+            "STEM robotics kit junior"
+          ]
+        },
+        {
+          "hs4": "9504",
+          "description": "Video game consoles; articles for billiards, casino; chess and similar games",
+          "chapter": "95",
+          "indian_examples": [
+            "Walnut chess set folding",
+            "Marble chess tournament set",
+            "Carrom board tournament",
+            "Chess set weighted"
+          ]
+        },
+        {
+          "hs4": "9505",
+          "description": "Festive, carnival or other entertainment articles",
+          "chapter": "95",
+          "indian_examples": [
+            "Diwali paper lantern pack",
+            "Wedding confetti cannon refill"
+          ]
+        },
+        {
+          "hs4": "9506",
+          "description": "Articles and equipment for general physical exercise, gymnastics",
+          "chapter": "95",
+          "indian_examples": [
+            "Yoga block cork",
+            "Resistance band set"
+          ]
+        },
+        {
+          "hs4": "9507",
+          "description": "Fishing rods, hooks, lines, decoy birds, hunting decoys",
+          "chapter": "95",
+          "indian_examples": [
+            "Telescopic fishing rod",
+            "Artificial lure spinner"
+          ]
+        },
+        {
+          "hs4": "9601",
+          "description": "Worked ivory, bone, horn, shells",
+          "chapter": "96",
+          "indian_examples": [
+            "Buffalo horn comb art"
+          ]
+        },
+        {
+          "hs4": "9602",
+          "description": "Vegetable mineral carving material, articles of wax, etc.",
+          "chapter": "96",
+          "indian_examples": [
+            "Soapstone carving blank",
+            "Aromatic wax tablets"
+          ]
+        },
+        {
+          "hs4": "9603",
+          "description": "Brooms, brushes, mops, feather dusters",
+          "chapter": "96",
+          "indian_examples": [
+            "Coconut coir broom",
+            "Paint brush pro set"
+          ]
+        },
+        {
+          "hs4": "9605",
+          "description": "Travel sets for personal toilet, sewing or shoe or clothes cleaning",
+          "chapter": "96",
+          "indian_examples": [
+            "Leather manicure kit",
+            "Travel shoe shine set"
+          ]
+        },
+        {
+          "hs4": "9606",
+          "description": "Buttons, press-fasteners, snap-fasteners, button moulds",
+          "chapter": "96",
+          "indian_examples": [
+            "Horn coat button set",
+            "Snap fastener brass"
+          ]
+        },
+        {
+          "hs4": "9608",
+          "description": "Ball point pens; felt tipped and porous tipped pens",
+          "chapter": "96",
+          "indian_examples": [
+            "Gel pen bulk office",
+            "Brush pen lettering set"
+          ]
+        },
+        {
+          "hs4": "9612",
+          "description": "Ribbon, bows and similar articles",
+          "chapter": "96",
+          "indian_examples": [
+            "Satin ribbon roll export",
+            "Organza bow hair clip"
+          ]
+        },
+        {
+          "hs4": "9613",
+          "description": "Cigarette lighters and other lighters",
+          "chapter": "96",
+          "indian_examples": [
+            "Refillable jet lighter",
+            "Kitchen gas lighter long"
+          ]
+        },
+        {
+          "hs4": "9615",
+          "description": "Combs, hairpins",
+          "chapter": "96",
+          "indian_examples": [
+            "Neem wood comb finished"
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "XXI",
+      "name": "Works of art, collectors' pieces and antiques",
+      "headings": [
+        {
+          "hs4": "9701",
+          "description": "Paintings, drawings, pastels executed entirely by hand",
+          "chapter": "97",
+          "indian_examples": [
+            "Mughal miniature antique",
+            "Madhubani painting original",
+            "Warli canvas original",
+            "Tanjore gold foil painting"
+          ]
+        }
+      ]
+    }
+  ]
+}

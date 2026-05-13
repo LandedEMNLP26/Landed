@@ -1,0 +1,38 @@
+{
+  "chapter": "95",
+  "chapter_title": "Toys, games and sports equipment",
+  "headings": [
+    {
+      "hs_code": "9503",
+      "description": "Tricycles, scooters, dolls, toys, puzzles",
+      "subheadings": [
+        {
+          "hs_code": "9503.00",
+          "description": "Other toys reduced-size models",
+          "explanatory_notes": "Traditional toys",
+          "common_indian_products": [
+            "Channapatna wooden toys",
+            "Kondapalli dolls"
+          ],
+          "classification_notes": ""
+        }
+      ]
+    },
+    {
+      "hs_code": "9504",
+      "description": "Video game consoles; articles for billiards, casino; chess and similar games",
+      "subheadings": [
+        {
+          "hs_code": "9504.90",
+          "description": "Other",
+          "explanatory_notes": "Board games chess",
+          "common_indian_products": [
+            "Walnut chess set folding",
+            "Marble chess tournament set"
+          ],
+          "classification_notes": "Game function primary — ambiguous vs ornamental stone 6802 when marble inlay dominates."
+        }
+      ]
+    }
+  ]
+}

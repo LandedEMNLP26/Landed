@@ -1,0 +1,41 @@
+{
+  "chapter": "42",
+  "chapter_title": "Articles of leather; saddlery",
+  "headings": [
+    {
+      "hs_code": "4202",
+      "description": "Trunks, handbags and similar",
+      "subheadings": [
+        {
+          "hs_code": "4202.11",
+          "description": "Trunks, suitcases",
+          "explanatory_notes": "Travel goods",
+          "common_indian_products": [
+            "Vintage trunk luggage Pune"
+          ],
+          "classification_notes": ""
+        },
+        {
+          "hs_code": "4202.12",
+          "description": "Handbags",
+          "explanatory_notes": "Outer surface leather",
+          "common_indian_products": [
+            "Buffalo leather messenger bag",
+            "Vegetable-tanned laptop satchel"
+          ],
+          "classification_notes": "Outer surface leather → 4202. Coated textiles may differ."
+        },
+        {
+          "hs_code": "4202.31",
+          "description": "Articles usually carried in pocket/handbag",
+          "explanatory_notes": "Wallets card holders",
+          "common_indian_products": [
+            "RFID leather wallet",
+            "Hand-stitched billfold"
+          ],
+          "classification_notes": ""
+        }
+      ]
+    }
+  ]
+}

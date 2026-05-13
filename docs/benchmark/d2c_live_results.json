@@ -1,0 +1,620 @@
+{
+  "generated_at": "2026-04-15T05:07:48.033002+00:00",
+  "destination": "US",
+  "base_url": "http://127.0.0.1:8080",
+  "product_count": 5,
+  "results": [
+    {
+      "url": "https://www.kalki.in/products/beige-bandhani-print-lehenga-choli",
+      "brand": "kalki",
+      "category": "lehenga",
+      "title": "beige bandhani print lehenga choli",
+      "description": "",
+      "used_url_fallback": true,
+      "scrape_error": null,
+      "landed": {
+        "hs_code": "6205.20",
+        "hs_description": "Of cotton",
+        "classification_confidence": 0.95,
+        "confidence_label": "High confidence — Safe to ship",
+        "classification_reasoning": "The product is a finished garment made of cotton and other materials, primarily used as a type of traditional Indian clothing, so it falls under Chapter 62, specifically 6205.20.",
+        "simple_explanation": "This product is a handmade, cotton lehenga choli with intricate bandhani print and zari embroidery. It's classified as clothing, so you'll pay duties based on its value as a finished garment.",
+        "key_factors": [
+          "The product is used as a wearable, decorative item, specifically a type of traditional Indian clothing.",
+          "The product is primarily made of cotton, with secondary materials including dye, possibly silk or synthetic threads for embroidery, and gold/silver or copper/polyester for zari."
+        ],
+        "alternatives": [
+          {
+            "hs_code": "6206.10",
+            "description": "",
+            "confidence": 0.05,
+            "why_not": "The product is not made of silk or silk waste, so it does not fall under this heading."
+          },
+          {
+            "hs_code": "6214.30",
+            "description": "",
+            "confidence": 0.05,
+            "why_not": "The product is not made of wool or fine animal hair, so it does not fall under this heading."
+          },
+          {
+            "hs_code": "6307.20.00",
+            "description": "",
+            "confidence": 0.05,
+            "why_not": "The product is a garment, not a made-up textile article like lifejackets or tarpaulins."
+          },
+          {
+            "hs_code": "6306.12",
+            "description": "",
+            "confidence": 0.05,
+            "why_not": "The product is not a tarpaulin or other made-up textile article like a sail or camping good."
+          }
+        ],
+        "reasoning_chain": [
+          {
+            "step": "material_extraction",
+            "summary": "We read your product as mainly cotton. Also mentioned: beige bandhani print (dye, possibly silk or synthetic threads for embroidery), gold/silver (for zari) or copper/polyester (imitation zari). Craft / tradition noted: block_print."
+          },
+          {
+            "step": "function_analysis",
+            "summary": "something you wear or use as a personal accessory. Best described as: clothing. How it's made: woven."
+          },
+          {
+            "step": "web_search_enrichment",
+            "summary": "No web context found for this product name."
+          },
+          {
+            "step": "identity_resolution",
+            "summary": "Product identified as: beige bandhani print lehenga choli, a traditional Indian women's dress consisting of a long skirt and a matching top"
+          },
+          {
+            "step": "hs_retrieval",
+            "summary": "We matched your item to similar lines in a tariff library and pulled 6 possibilities: 6205.20, 6206.10, 6214.30, 6307.20.00, 6306.12."
+          },
+          {
+            "step": "precedent_retrieval",
+            "summary": "We found comparable advance rulings for 5007, 5007, 5007."
+          },
+          {
+            "step": "classification",
+            "summary": "The code that fits best right now is 6205.20 — Of cotton. We're about 95% sure; lower % means customs might see it differently."
+          },
+          {
+            "step": "verification",
+            "summary": "Looks consistent — we're about 95% comfortable using this code for pricing."
+          },
+          {
+            "step": "duty_computation",
+            "summary": "In USD, your buyer pays about 24.0 USD all-in (product + import duty + tax) at our estimate, using code 6205.20. Duty came to 0.0 USD and tax 0.0 USD."
+          }
+        ],
+        "breakdown": {
+          "product_value_inr": 2000.0,
+          "product_value_dest": 24.0,
+          "currency": "USD",
+          "exchange_rate": 0.012,
+          "mfn_duty_rate_pct": 14.9,
+          "effective_duty_rate_pct": 0.0,
+          "duty_type": "MFN",
+          "duty_amount": 0.0,
+          "vat_name": "Sales Tax",
+          "vat_rate_pct": 0.0,
+          "vat_amount": 0.0,
+          "total_landed_cost": 24.0,
+          "de_minimis_applied": true
+        },
+        "fta_savings": {
+          "fta_applicable": false,
+          "fta_name": null,
+          "fta_rate": null,
+          "standard_duty_rate_pct": 14.9,
+          "preferential_rate": null,
+          "standard_duty_inr": 0.0,
+          "preferential_duty_inr": null,
+          "duty_with_fta": null,
+          "duty_without_fta": 0.0,
+          "savings_per_order": null,
+          "requires_coo": null,
+          "rules_of_origin": null
+        },
+        "disclaimer": "Estimates are indicative. Actual duties may vary based on customs assessment.",
+        "ambiguous_classification": false,
+        "error": null,
+        "session_id": "2591e8c3-3cb7-4682-91a0-ea6181f0b123",
+        "extracted_title": null,
+        "extracted_description": null,
+        "url_fetch_fallback": false
+      },
+      "landed_error": null,
+      "zonos": null,
+      "gpt4o": null
+    },
+    {
+      "url": "https://www.kalki.in/products/teal-blue-tissue-silk-saree",
+      "brand": "kalki",
+      "category": "saree",
+      "title": "teal blue tissue silk saree",
+      "description": "",
+      "used_url_fallback": true,
+      "scrape_error": null,
+      "landed": {
+        "hs_code": "5007.90.60",
+        "hs_description": "Other fabrics",
+        "classification_confidence": 0.95,
+        "confidence_label": "High confidence — Safe to ship",
+        "classification_reasoning": "The product is a teal blue tissue silk saree, which is a woven fabric of silk or silk waste, making 5007.90.60 the most appropriate classification.",
+        "simple_explanation": "This teal blue tissue silk saree is classified as a fabric because it's an unstitched saree made of silk, which falls under the category of textile fabrics.",
+        "key_factors": [
+          "textile_fabric",
+          "silk blends"
+        ],
+        "alternatives": [
+          {
+            "hs_code": "5007.20.00",
+            "description": "",
+            "confidence": 0.05,
+            "why_not": "The product is not a fabric containing 85 percent or more by weight of silk or of silk waste other than noil silk."
+          },
+          {
+            "hs_code": "5007.10.60",
+            "description": "",
+            "confidence": 0.05,
+            "why_not": "The product is not a fabric of noil silk."
+          },
+          {
+            "hs_code": "5007.20",
+            "description": "",
+            "confidence": 0.05,
+            "why_not": "The product is not a fabric of noil silk."
+          }
+        ],
+        "reasoning_chain": [
+          {
+            "step": "material_extraction",
+            "summary": "We read your product as mainly silk. Also mentioned: synthetic fibers."
+          },
+          {
+            "step": "function_analysis",
+            "summary": "fabric or cloth (not necessarily finished clothing). Best described as: saree. How it's made: woven."
+          },
+          {
+            "step": "web_search_enrichment",
+            "summary": "No web context found for this product name."
+          },
+          {
+            "step": "identity_resolution",
+            "summary": "Product identified as: handwoven silk dress fabric"
+          },
+          {
+            "step": "hs_retrieval",
+            "summary": "We matched your item to similar lines in a tariff library and pulled 6 possibilities: 5007.90, 5007.20, 5007.20.00, 5007.10.60, 5007.90.60."
+          },
+          {
+            "step": "precedent_retrieval",
+            "summary": "We found comparable advance rulings for 5007, 5007, 5007."
+          },
+          {
+            "step": "classification",
+            "summary": "The code that fits best right now is 5007.90.60 — Other fabrics. We're about 95% sure; lower % means customs might see it differently."
+          },
+          {
+            "step": "verification",
+            "summary": "We scanned for common customs mix-ups and noticed: Classifying as clothing. Overall confidence is about 95%."
+          },
+          {
+            "step": "duty_computation",
+            "summary": "In USD, your buyer pays about 24.0 USD all-in (product + import duty + tax) at our estimate, using code 5007.90.60. Duty came to 0.0 USD and tax 0.0 USD."
+          }
+        ],
+        "breakdown": {
+          "product_value_inr": 2000.0,
+          "product_value_dest": 24.0,
+          "currency": "USD",
+          "exchange_rate": 0.012,
+          "mfn_duty_rate_pct": 5.0,
+          "effective_duty_rate_pct": 0.0,
+          "duty_type": "MFN",
+          "duty_amount": 0.0,
+          "vat_name": "Sales Tax",
+          "vat_rate_pct": 0.0,
+          "vat_amount": 0.0,
+          "total_landed_cost": 24.0,
+          "de_minimis_applied": true
+        },
+        "fta_savings": {
+          "fta_applicable": false,
+          "fta_name": null,
+          "fta_rate": null,
+          "standard_duty_rate_pct": 5.0,
+          "preferential_rate": null,
+          "standard_duty_inr": 0.0,
+          "preferential_duty_inr": null,
+          "duty_with_fta": null,
+          "duty_without_fta": 0.0,
+          "savings_per_order": null,
+          "requires_coo": null,
+          "rules_of_origin": null
+        },
+        "disclaimer": "Estimates are indicative. Actual duties may vary based on customs assessment.",
+        "ambiguous_classification": false,
+        "error": null,
+        "session_id": "df71bd46-5a1c-47d4-a8e7-f2a19244e03b",
+        "extracted_title": null,
+        "extracted_description": null,
+        "url_fetch_fallback": false
+      },
+      "landed_error": null,
+      "zonos": null,
+      "gpt4o": null
+    },
+    {
+      "url": "https://www.kalki.in/products/pink-embroidered-anarkali-suit",
+      "brand": "kalki",
+      "category": "anarkali",
+      "title": "pink embroidered anarkali suit",
+      "description": "",
+      "used_url_fallback": true,
+      "scrape_error": null,
+      "landed": {
+        "hs_code": "6204.19.80",
+        "hs_description": "Women's or girls' suits, ensembles, suit-type jackets, blazers, dresses, skirts, divided skirts,   trousers, bib and brace overalls, breeches and shorts (other than swimwear): | Suits: | Of other textile materials: — Other",
+        "classification_confidence": 0.95,
+        "confidence_label": "High confidence — Safe to ship",
+        "classification_reasoning": "The product is a hand-loomed, embroidered anarkali suit made of cotton or georgette with metallic threads and possibly silk or other fabrics for lining, which falls under Chapter 62, specifically 6204.19.80.",
+        "simple_explanation": "This pink embroidered anarkali suit is classified as clothing, so it's subject to import duties based on its material and construction.",
+        "key_factors": [
+          "The product is a wearable, decorative item used as clothing.",
+          "The product is made of cotton or georgette with metallic threads (zari) and possibly silk or other fabrics for lining."
+        ],
+        "alternatives": [
+          {
+            "hs_code": "6214.10",
+            "description": "",
+            "confidence": 0.05,
+            "why_not": "This code is for shawls, scarves, mantillas of silk or silk waste, which does not match the product's description."
+          }
+        ],
+        "reasoning_chain": [
+          {
+            "step": "material_extraction",
+            "summary": "We read your product as mainly cotton or georgette. Also mentioned: metallic threads (zari), possibly silk or other fabrics for lining. Craft / tradition noted: Chikankari (hand embroidery)."
+          },
+          {
+            "step": "function_analysis",
+            "summary": "something you wear or use as a personal accessory. Best described as: clothing. How it's made: sewn."
+          },
+          {
+            "step": "web_search_enrichment",
+            "summary": "No web context found for this product name."
+          },
+          {
+            "step": "identity_resolution",
+            "summary": "Product identified as: pink embroidered long-sleeved dress with a fitted bodice and a flared skirt"
+          },
+          {
+            "step": "hs_retrieval",
+            "summary": "We matched your item to similar lines in a tariff library and pulled 6 possibilities: 6214.10, 6204.44.20, 6204.19.80, 6204.42.10, 6204.52.10."
+          },
+          {
+            "step": "precedent_retrieval",
+            "summary": "We found comparable advance rulings for 5007, 5007, 5007."
+          },
+          {
+            "step": "classification",
+            "summary": "The code that fits best right now is 6204.19.80 — Other. We're about 95% sure; lower % means customs might see it differently."
+          },
+          {
+            "step": "verification",
+            "summary": "Looks consistent — we're about 95% comfortable using this code for pricing."
+          },
+          {
+            "step": "duty_computation",
+            "summary": "In USD, your buyer pays about 24.0 USD all-in (product + import duty + tax) at our estimate, using code 6204.19.80. Duty came to 0.0 USD and tax 0.0 USD."
+          }
+        ],
+        "breakdown": {
+          "product_value_inr": 2000.0,
+          "product_value_dest": 24.0,
+          "currency": "USD",
+          "exchange_rate": 0.012,
+          "mfn_duty_rate_pct": 14.9,
+          "effective_duty_rate_pct": 0.0,
+          "duty_type": "MFN",
+          "duty_amount": 0.0,
+          "vat_name": "Sales Tax",
+          "vat_rate_pct": 0.0,
+          "vat_amount": 0.0,
+          "total_landed_cost": 24.0,
+          "de_minimis_applied": true
+        },
+        "fta_savings": {
+          "fta_applicable": false,
+          "fta_name": null,
+          "fta_rate": null,
+          "standard_duty_rate_pct": 14.9,
+          "preferential_rate": null,
+          "standard_duty_inr": 0.0,
+          "preferential_duty_inr": null,
+          "duty_with_fta": null,
+          "duty_without_fta": 0.0,
+          "savings_per_order": null,
+          "requires_coo": null,
+          "rules_of_origin": null
+        },
+        "disclaimer": "Estimates are indicative. Actual duties may vary based on customs assessment.",
+        "ambiguous_classification": false,
+        "error": null,
+        "session_id": "2c18ea7e-d288-41fd-abeb-c41f34299f84",
+        "extracted_title": null,
+        "extracted_description": null,
+        "url_fetch_fallback": false
+      },
+      "landed_error": null,
+      "zonos": null,
+      "gpt4o": null
+    },
+    {
+      "url": "https://www.azafashions.com/product/anita-dongre/chanderi-kurta",
+      "brand": "aza",
+      "category": "kurta",
+      "title": "chanderi kurta",
+      "description": "",
+      "used_url_fallback": true,
+      "scrape_error": null,
+      "landed": {
+        "hs_code": "6206.30",
+        "hs_description": "Women's blouses/shirts — Of silk or silk waste",
+        "classification_confidence": 0.5,
+        "confidence_label": "Low confidence — Verify with your CHA",
+        "classification_reasoning": "A chanderi kurta is a finished, sewn women's woven garment (shirt/tunic style) made of cotton-silk blend with decorative zari embroidery. It is classified under Chapter 62 (woven garments) rather than Chapter 61 (knitted) or Chapters 50–60 (raw fabric). Within Chapter 62, heading 6206 covers women's blouses and shirts. Subheading 6206.30 applies to such garments of silk or silk waste, which encompasses silk-blend compositions like this 80% cotton / 20% silk kurta.",
+        "simple_explanation": "This traditional Indian garment is classified as clothing due to its primary function as a wearable item.",
+        "key_factors": [
+          "A chanderi kurta is a finished wearable garment—specifically a women's tunic/shirt worn as everyday or semi-formal apparel. It is a complete, sewn article of clothing ready for wear.",
+          "The product is a cotton-silk blend (80% cotton, 20% silk) with zari (metallic thread) embroidery and embroidery thread as decorative elements. The primary fiber composition is cotton-dominant with silk content, and it is woven (not knitted), as is typical of chanderi fabric."
+        ],
+        "alternatives": [
+          {
+            "hs_code": "6108.39.40",
+            "description": "",
+            "confidence": 0.05,
+            "why_not": "This code applies to knitted or crocheted nightdresses and pajamas containing 70%+ silk; chanderi kurta is woven (not knitted) and is a daywear shirt/tunic, not sleepwear."
+          },
+          {
+            "hs_code": "6107.21.00",
+            "description": "",
+            "confidence": 0.05,
+            "why_not": "This code applies to men's or boys' knitted pajamas/nightshirts of cotton; chanderi kurta is a women's woven garment and daywear, not menswear sleepwear."
+          },
+          {
+            "hs_code": "6107.22.00",
+            "description": "",
+            "confidence": 0.05,
+            "why_not": "This code applies to men's or boys' knitted pajamas/nightshirts of man-made fibers; chanderi kurta is a women's woven garment and daywear, not menswear sleepwear."
+          },
+          {
+            "hs_code": "6307.90.40",
+            "description": "",
+            "confidence": 0.05,
+            "why_not": "This code applies to cords and tassels (made-up textile accessories), not finished garments; a chanderi kurta is a complete wearable shirt/tunic."
+          }
+        ],
+        "reasoning_chain": [
+          {
+            "step": "material_extraction",
+            "summary": "We read your product as mainly cotton or silk blend. Also mentioned: zari (metallic thread), embroidery thread. Craft / tradition noted: zari."
+          },
+          {
+            "step": "function_analysis",
+            "summary": "something you wear or use as a personal accessory. Best described as: clothing. How it's made: sewn."
+          },
+          {
+            "step": "web_search_enrichment",
+            "summary": "No web context found for this product name."
+          },
+          {
+            "step": "identity_resolution",
+            "summary": "Product identified as: long, hand-embroidered, traditional Indian tunic made from silk and cotton"
+          },
+          {
+            "step": "hs_retrieval",
+            "summary": "We matched your item to similar lines in a tariff library and pulled 6 possibilities: 6205.20, 6216.00.13, 6214.10, 6206.10, 6215.10.00."
+          },
+          {
+            "step": "precedent_retrieval",
+            "summary": "We found comparable advance rulings for 5208, 5208, 5208."
+          },
+          {
+            "step": "classification",
+            "summary": "The code that fits best right now is 6205.20 — Of cotton. We're about 95% sure; lower % means customs might see it differently."
+          },
+          {
+            "step": "verification",
+            "summary": "We're only about 50% sure; worth a second look before you rely on it for legal filings."
+          },
+          {
+            "step": "hs_retrieval",
+            "summary": "We matched your item to similar lines in a tariff library and pulled 6 possibilities: 6108.39.40, 6107.21.00, 6206.10, 6107.22.00, 6307.90.40. We widened the search once because the first answer looked uncertain."
+          },
+          {
+            "step": "precedent_retrieval",
+            "summary": "We found comparable advance rulings for 5208, 5208, 5208."
+          },
+          {
+            "step": "classification",
+            "summary": "The code that fits best right now is 6206.30 — . We're about 92% sure; lower % means customs might see it differently."
+          },
+          {
+            "step": "verification",
+            "summary": "We're only about 50% sure; worth a second look before you rely on it for legal filings."
+          },
+          {
+            "step": "duty_computation",
+            "summary": "In USD, your buyer pays about 24.0 USD all-in (product + import duty + tax) at our estimate, using code 6206.30. Duty came to 0.0 USD and tax 0.0 USD."
+          }
+        ],
+        "breakdown": {
+          "product_value_inr": 2000.0,
+          "product_value_dest": 24.0,
+          "currency": "USD",
+          "exchange_rate": 0.012,
+          "mfn_duty_rate_pct": 14.9,
+          "effective_duty_rate_pct": 0.0,
+          "duty_type": "MFN",
+          "duty_amount": 0.0,
+          "vat_name": "Sales Tax",
+          "vat_rate_pct": 0.0,
+          "vat_amount": 0.0,
+          "total_landed_cost": 24.0,
+          "de_minimis_applied": true
+        },
+        "fta_savings": {
+          "fta_applicable": false,
+          "fta_name": null,
+          "fta_rate": null,
+          "standard_duty_rate_pct": 14.9,
+          "preferential_rate": null,
+          "standard_duty_inr": 0.0,
+          "preferential_duty_inr": null,
+          "duty_with_fta": null,
+          "duty_without_fta": 0.0,
+          "savings_per_order": null,
+          "requires_coo": null,
+          "rules_of_origin": null
+        },
+        "disclaimer": "Estimates are indicative. Actual duties may vary based on customs assessment.",
+        "ambiguous_classification": false,
+        "error": null,
+        "session_id": "d1e6d540-59f0-413a-8373-bcf832719b49",
+        "extracted_title": null,
+        "extracted_description": null,
+        "url_fetch_fallback": false
+      },
+      "landed_error": null,
+      "zonos": null,
+      "gpt4o": null
+    },
+    {
+      "url": "https://www.azafashions.com/product/sabyasachi/silk-saree",
+      "brand": "aza",
+      "category": "saree",
+      "title": "silk saree",
+      "description": "",
+      "used_url_fallback": true,
+      "scrape_error": null,
+      "landed": {
+        "hs_code": "5007.10",
+        "hs_description": "Woven fabrics of silk or silk waste — Fabrics of noil silk",
+        "classification_confidence": 0.95,
+        "confidence_label": "High confidence — Safe to ship",
+        "classification_reasoning": "The product is a silk saree, which is a type of textile fabric, and is therefore classified under Chapter 50, specifically 5007.10.",
+        "simple_explanation": "This silk saree is classified as a fabric, so it's grouped with other fabrics for import charges.",
+        "key_factors": [
+          "textile_fabric",
+          "silk"
+        ],
+        "alternatives": [
+          {
+            "hs_code": "6213.90.07",
+            "description": "",
+            "confidence": 0.05,
+            "why_not": "product is not a handkerchief"
+          },
+          {
+            "hs_code": "6206.10",
+            "description": "",
+            "confidence": 0.05,
+            "why_not": "product is not a blouse or shirt"
+          },
+          {
+            "hs_code": "6215.10.00",
+            "description": "",
+            "confidence": 0.05,
+            "why_not": "product is not a tie or cravat"
+          },
+          {
+            "hs_code": "6213.90.05",
+            "description": "",
+            "confidence": 0.05,
+            "why_not": "product does not contain 70% or more silk by weight"
+          }
+        ],
+        "reasoning_chain": [
+          {
+            "step": "material_extraction",
+            "summary": "We read your product as mainly silk."
+          },
+          {
+            "step": "function_analysis",
+            "summary": "fabric or cloth (not necessarily finished clothing). Best described as: fabric. How it's made: woven."
+          },
+          {
+            "step": "web_search_enrichment",
+            "summary": "No web context found for this product name."
+          },
+          {
+            "step": "identity_resolution",
+            "summary": "Product identified as: silk saree, a handwoven silk dress fabric"
+          },
+          {
+            "step": "hs_retrieval",
+            "summary": "We matched your item to similar lines in a tariff library and pulled 6 possibilities: 6213.90.07, 6206.10, 6206.10.00, 6215.10.00, 6213.90.05."
+          },
+          {
+            "step": "precedent_retrieval",
+            "summary": "We found comparable advance rulings for 5007, 5007, 5007."
+          },
+          {
+            "step": "classification",
+            "summary": "The code that fits best right now is 5007.10 — . We're about 95% sure; lower % means customs might see it differently."
+          },
+          {
+            "step": "verification",
+            "summary": "We scanned for common customs mix-ups and noticed: Classifying as clothing. Overall confidence is about 95%."
+          },
+          {
+            "step": "duty_computation",
+            "summary": "In USD, your buyer pays about 24.0 USD all-in (product + import duty + tax) at our estimate, using code 5007.10. Duty came to 0.0 USD and tax 0.0 USD."
+          }
+        ],
+        "breakdown": {
+          "product_value_inr": 2000.0,
+          "product_value_dest": 24.0,
+          "currency": "USD",
+          "exchange_rate": 0.012,
+          "mfn_duty_rate_pct": 5.0,
+          "effective_duty_rate_pct": 0.0,
+          "duty_type": "MFN",
+          "duty_amount": 0.0,
+          "vat_name": "Sales Tax",
+          "vat_rate_pct": 0.0,
+          "vat_amount": 0.0,
+          "total_landed_cost": 24.0,
+          "de_minimis_applied": true
+        },
+        "fta_savings": {
+          "fta_applicable": false,
+          "fta_name": null,
+          "fta_rate": null,
+          "standard_duty_rate_pct": 5.0,
+          "preferential_rate": null,
+          "standard_duty_inr": 0.0,
+          "preferential_duty_inr": null,
+          "duty_with_fta": null,
+          "duty_without_fta": 0.0,
+          "savings_per_order": null,
+          "requires_coo": null,
+          "rules_of_origin": null
+        },
+        "disclaimer": "Estimates are indicative. Actual duties may vary based on customs assessment.",
+        "ambiguous_classification": false,
+        "error": null,
+        "session_id": "ac2e4117-40d2-4e9a-b666-c6f7c7d61b19",
+        "extracted_title": null,
+        "extracted_description": null,
+        "url_fetch_fallback": false
+      },
+      "landed_error": null,
+      "zonos": null,
+      "gpt4o": null
+    }
+  ]
+}

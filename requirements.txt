@@ -1,0 +1,30 @@
+# Merged: pipreqs scan + mandatory packages for Railway.
+# CrossEncoder rerankers: use sentence-transformers (no PyPI package named "cross-encoder").
+fastapi
+uvicorn[standard]
+langchain
+langchain-core
+langchain-community
+langchain-groq
+langchain-openai
+langgraph
+langgraph-checkpoint
+chromadb
+sentence-transformers
+groq
+anthropic
+python-dotenv
+pydantic
+pydantic-settings
+requests
+beautifulsoup4
+pdfplumber
+python-multipart
+torch
+transformers
+tokenizers
+numpy
+scikit-learn
+scipy
+rank-bm25
+typing-extensions

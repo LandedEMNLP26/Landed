@@ -1,0 +1,13 @@
+{
+  "rulings": [
+    {
+      "ruling_id": "AAR/CUSTOM/YYYY/00000",
+      "product_description": "applicant's original product narrative",
+      "product_description_clean": "normalised short description",
+      "hs_code_ruled": "6206.10",
+      "ruling_reasoning": "Authority reasoning excerpt.",
+      "ruling_date": "2023-01-15",
+      "search_text": "combined product + reasoning key terms for embedding"
+    }
+  ]
+}

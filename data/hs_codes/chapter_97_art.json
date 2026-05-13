@@ -1,0 +1,32 @@
+{
+  "chapter": "97",
+  "chapter_title": "Works of art, collectors' pieces and antiques",
+  "headings": [
+    {
+      "hs_code": "9701",
+      "description": "Paintings, drawings, pastels executed entirely by hand",
+      "subheadings": [
+        {
+          "hs_code": "9701.21",
+          "description": "Over 100 years",
+          "explanatory_notes": "Antique paintings",
+          "common_indian_products": [
+            "Mughal miniature antique"
+          ],
+          "classification_notes": "Age tests matter for antiques."
+        },
+        {
+          "hs_code": "9701.91",
+          "description": "Paintings, drawings, pastels — other",
+          "explanatory_notes": "Original art",
+          "common_indian_products": [
+            "Madhubani painting original",
+            "Warli canvas original",
+            "Tanjore gold foil painting"
+          ],
+          "classification_notes": "Original hand-painted → 9701 vs prints 4911."
+        }
+      ]
+    }
+  ]
+}

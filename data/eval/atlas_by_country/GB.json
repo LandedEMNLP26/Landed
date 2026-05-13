@@ -1,0 +1,283 @@
+{
+  "description": "ATLAS CBP CROSS rulings filtered to united kingdom-origin goods",
+  "source": "flexifyai/cross_rulings_hts_dataset_for_tariffs (Apache 2.0)",
+  "filter": "regex country patterns → GB",
+  "total": 25,
+  "items": [
+    {
+      "id": "atlas_train_04299",
+      "title": "What is the HTS US Code for men's knit garments from Great Britain, specifically a tank top and a pullover made of 100% cotton knit mesh fabric?",
+      "tier": "atlas_united_kingdom_origin",
+      "category": "textile",
+      "expected_hs4": "6110",
+      "expected_hs_full": "6110.20.1010",
+      "country": "US",
+      "source": "ATLAS/train/row_4299",
+      "notes": "ATLAS CBP CROSS ruling, united kingdom-origin (GB)"
+    },
+    {
+      "id": "atlas_train_00060",
+      "title": "What is the HTS US Code for a header expander and slip table assemblies from the United Kingdom?",
+      "tier": "atlas_united_kingdom_origin",
+      "category": "general",
+      "expected_hs4": "9027",
+      "expected_hs_full": "9027.50.8015",
+      "country": "US",
+      "source": "ATLAS/train/row_60",
+      "notes": "ATLAS CBP CROSS ruling, united kingdom-origin (GB)"
+    },
+    {
+      "id": "atlas_train_04096",
+      "title": "What is the HTS US Code for a captive air training dummy missile body from the United Kingdom?",
+      "tier": "atlas_united_kingdom_origin",
+      "category": "general",
+      "expected_hs4": "9031",
+      "expected_hs_full": "9031.41.0040",
+      "country": "US",
+      "source": "ATLAS/train/row_4096",
+      "notes": "ATLAS CBP CROSS ruling, united kingdom-origin (GB)"
+    },
+    {
+      "id": "atlas_train_05498",
+      "title": "What is the HTS US Code for hydraulic and pneumatic cylinders, and pneumatic control valves from England?",
+      "tier": "atlas_united_kingdom_origin",
+      "category": "general",
+      "expected_hs4": "8412",
+      "expected_hs_full": "8412.21.0075",
+      "country": "US",
+      "source": "ATLAS/train/row_5498",
+      "notes": "ATLAS CBP CROSS ruling, united kingdom-origin (GB)"
+    },
+    {
+      "id": "atlas_train_13511",
+      "title": "What is the HTS US Code for partially complete air compressors from the United Kingdom?",
+      "tier": "atlas_united_kingdom_origin",
+      "category": "general",
+      "expected_hs4": "8414",
+      "expected_hs_full": "8414.90.4165",
+      "country": "US",
+      "source": "ATLAS/train/row_13511",
+      "notes": "ATLAS CBP CROSS ruling, united kingdom-origin (GB)"
+    },
+    {
+      "id": "atlas_train_03345",
+      "title": "What is the HTS US Code for beer faucets with handles from Great Britain?",
+      "tier": "atlas_united_kingdom_origin",
+      "category": "general",
+      "expected_hs4": "8481",
+      "expected_hs_full": "8481.80.1050",
+      "country": "US",
+      "source": "ATLAS/train/row_3345",
+      "notes": "ATLAS CBP CROSS ruling, united kingdom-origin (GB)"
+    },
+    {
+      "id": "atlas_train_18211",
+      "title": "What is the HTS US Code for two steel soaking tubs from the United Kingdom?",
+      "tier": "atlas_united_kingdom_origin",
+      "category": "general",
+      "expected_hs4": "7326",
+      "expected_hs_full": "7326.90.8660",
+      "country": "US",
+      "source": "ATLAS/train/row_18211",
+      "notes": "ATLAS CBP CROSS ruling, united kingdom-origin (GB)"
+    },
+    {
+      "id": "atlas_train_14202",
+      "title": "What is the HTS US Code for a valve arrangement from the United Kingdom?",
+      "tier": "atlas_united_kingdom_origin",
+      "category": "general",
+      "expected_hs4": "9030",
+      "expected_hs_full": "9030.82.0000",
+      "country": "US",
+      "source": "ATLAS/train/row_14202",
+      "notes": "ATLAS CBP CROSS ruling, united kingdom-origin (GB)"
+    },
+    {
+      "id": "atlas_train_10292",
+      "title": "What is the HTS US Code for steel-framed windows from England?",
+      "tier": "atlas_united_kingdom_origin",
+      "category": "general",
+      "expected_hs4": "7308",
+      "expected_hs_full": "7308.30.5015",
+      "country": "US",
+      "source": "ATLAS/train/row_10292",
+      "notes": "ATLAS CBP CROSS ruling, united kingdom-origin (GB)"
+    },
+    {
+      "id": "atlas_train_17647",
+      "title": "What is the HTS US Code for hydraulic and pneumatic cylinders, and pneumatic control valves from England?",
+      "tier": "atlas_united_kingdom_origin",
+      "category": "general",
+      "expected_hs4": "8481",
+      "expected_hs_full": "8481.20.0080",
+      "country": "US",
+      "source": "ATLAS/train/row_17647",
+      "notes": "ATLAS CBP CROSS ruling, united kingdom-origin (GB)"
+    },
+    {
+      "id": "atlas_train_10961",
+      "title": "What is the HTS US Code for Triethylene glycol monoethyl ether, CAS # 112-50-5, imported in bulk form, from the United Kingdom?",
+      "tier": "atlas_united_kingdom_origin",
+      "category": "general",
+      "expected_hs4": "2909",
+      "expected_hs_full": "2909.49.6000",
+      "country": "US",
+      "source": "ATLAS/train/row_10961",
+      "notes": "ATLAS CBP CROSS ruling, united kingdom-origin (GB)"
+    },
+    {
+      "id": "atlas_train_09666",
+      "title": "What is the HTS US Code for pigeon feeders, pigeon loft traps, weather vanes, and anti cat traps from England?",
+      "tier": "atlas_united_kingdom_origin",
+      "category": "general",
+      "expected_hs4": "9018",
+      "expected_hs_full": "9018.19.9535",
+      "country": "US",
+      "source": "ATLAS/train/row_9666",
+      "notes": "ATLAS CBP CROSS ruling, united kingdom-origin (GB)"
+    },
+    {
+      "id": "atlas_train_07812",
+      "title": "What is the HTS US Code for a valve arrangement from the United Kingdom?",
+      "tier": "atlas_united_kingdom_origin",
+      "category": "general",
+      "expected_hs4": "8483",
+      "expected_hs_full": "8483.60.4040",
+      "country": "US",
+      "source": "ATLAS/train/row_7812",
+      "notes": "ATLAS CBP CROSS ruling, united kingdom-origin (GB)"
+    },
+    {
+      "id": "atlas_train_01820",
+      "title": "What is the HTS US Code for unground thrust ball bearings from Great Britain?",
+      "tier": "atlas_united_kingdom_origin",
+      "category": "jewelry",
+      "expected_hs4": "8482",
+      "expected_hs_full": "8482.10.5004",
+      "country": "US",
+      "source": "ATLAS/train/row_1820",
+      "notes": "ATLAS CBP CROSS ruling, united kingdom-origin (GB)"
+    },
+    {
+      "id": "atlas_train_14734",
+      "title": "What is the HTS US Code for Fluridone, an aquatic herbicide imported in bulk form from the United Kingdom?",
+      "tier": "atlas_united_kingdom_origin",
+      "category": "general",
+      "expected_hs4": "2933",
+      "expected_hs_full": "2933.39.2500",
+      "country": "US",
+      "source": "ATLAS/train/row_14734",
+      "notes": "ATLAS CBP CROSS ruling, united kingdom-origin (GB)"
+    },
+    {
+      "id": "atlas_train_06410",
+      "title": "What is the HTS US Code for molybdenum trioxide (CAS # 1313-27-5) from England?",
+      "tier": "atlas_united_kingdom_origin",
+      "category": "general",
+      "expected_hs4": "2825",
+      "expected_hs_full": "2825.70.0000",
+      "country": "US",
+      "source": "ATLAS/train/row_6410",
+      "notes": "ATLAS CBP CROSS ruling, united kingdom-origin (GB)"
+    },
+    {
+      "id": "atlas_test_00102",
+      "title": "What is the HTS US Code for screws and a washer from the United Kingdom?",
+      "tier": "atlas_united_kingdom_origin",
+      "category": "general",
+      "expected_hs4": "7318",
+      "expected_hs_full": "7318.15.6040",
+      "country": "US",
+      "source": "ATLAS/test/row_102",
+      "notes": "ATLAS CBP CROSS ruling, united kingdom-origin (GB)"
+    },
+    {
+      "id": "atlas_test_00127",
+      "title": "What is the HTS US Code for Hexafluoroisopropanol, CAS # 920-66-1, imported in bulk form from England?",
+      "tier": "atlas_united_kingdom_origin",
+      "category": "general",
+      "expected_hs4": "2905",
+      "expected_hs_full": "2905.59.1000",
+      "country": "US",
+      "source": "ATLAS/test/row_127",
+      "notes": "ATLAS CBP CROSS ruling, united kingdom-origin (GB)"
+    },
+    {
+      "id": "atlas_train_12043",
+      "title": "What is the HTS US Code for steel windows from England?",
+      "tier": "atlas_united_kingdom_origin",
+      "category": "general",
+      "expected_hs4": "7308",
+      "expected_hs_full": "7308.30.5015",
+      "country": "US",
+      "source": "ATLAS/train/row_12043",
+      "notes": "ATLAS CBP CROSS ruling, united kingdom-origin (GB)"
+    },
+    {
+      "id": "atlas_train_00767",
+      "title": "What is the HTS US Code for extended wear soft contact lenses imported from the United Kingdom, specifically in the form of silver stock consisting of three plastic blister tubs, each containing a con",
+      "tier": "atlas_united_kingdom_origin",
+      "category": "general",
+      "expected_hs4": "9001",
+      "expected_hs_full": "9001.30.0000",
+      "country": "US",
+      "source": "ATLAS/train/row_767",
+      "notes": "ATLAS CBP CROSS ruling, united kingdom-origin (GB)"
+    },
+    {
+      "id": "atlas_train_17532",
+      "title": "What is the HTS US Code for a header expander and slip table assemblies from the United Kingdom?",
+      "tier": "atlas_united_kingdom_origin",
+      "category": "general",
+      "expected_hs4": "8481",
+      "expected_hs_full": "8481.80.1090",
+      "country": "US",
+      "source": "ATLAS/train/row_17532",
+      "notes": "ATLAS CBP CROSS ruling, united kingdom-origin (GB)"
+    },
+    {
+      "id": "atlas_train_02053",
+      "title": "What is the HTS US Code for salt and pepper shakers, a lemon squeezer, an ashtray, a candle lamp, and a key holder from the United Kingdom?",
+      "tier": "atlas_united_kingdom_origin",
+      "category": "general",
+      "expected_hs4": "3924",
+      "expected_hs_full": "3924.10.1000",
+      "country": "US",
+      "source": "ATLAS/train/row_2053",
+      "notes": "ATLAS CBP CROSS ruling, united kingdom-origin (GB)"
+    },
+    {
+      "id": "atlas_train_05589",
+      "title": "What is the HTS US Code for screws and a washer from the United Kingdom?",
+      "tier": "atlas_united_kingdom_origin",
+      "category": "general",
+      "expected_hs4": "7318",
+      "expected_hs_full": "7318.15.6040",
+      "country": "US",
+      "source": "ATLAS/train/row_5589",
+      "notes": "ATLAS CBP CROSS ruling, united kingdom-origin (GB)"
+    },
+    {
+      "id": "atlas_train_13940",
+      "title": "What is the HTS US Code for various separate chemically defined compounds, specifically N-Dodecane, 2,2,4-Trimethylpentane, and Tetrachloroethylene, in 10 ml ampoules from the United Kingdom?",
+      "tier": "atlas_united_kingdom_origin",
+      "category": "wood_craft",
+      "expected_hs4": "2901",
+      "expected_hs_full": "2901.10.4000",
+      "country": "US",
+      "source": "ATLAS/train/row_13940",
+      "notes": "ATLAS CBP CROSS ruling, united kingdom-origin (GB)"
+    },
+    {
+      "id": "atlas_train_13048",
+      "title": "What is the HTS US Code for various separate chemically defined compounds, in 10 ml ampoules, from the United Kingdom?",
+      "tier": "atlas_united_kingdom_origin",
+      "category": "general",
+      "expected_hs4": "2901",
+      "expected_hs_full": "2901.10.4000",
+      "country": "US",
+      "source": "ATLAS/train/row_13048",
+      "notes": "ATLAS CBP CROSS ruling, united kingdom-origin (GB)"
+    }
+  ]
+}

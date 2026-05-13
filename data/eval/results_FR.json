@@ -1,0 +1,1770 @@
+{
+  "system": "landed",
+  "generated_at": "2026-05-12T03:19:43.801872+00:00",
+  "fixture": "/Users/kartheek/projects/landed/data/eval/atlas_by_country/FR.json",
+  "summary": {
+    "overall": {
+      "correct": 5,
+      "total": 23,
+      "pct": 21.7
+    },
+    "by_tier": {
+      "atlas_france_origin": {
+        "correct": 5,
+        "total": 23,
+        "pct": 21.7
+      }
+    },
+    "by_india_specificity": {
+      "unknown": {
+        "correct": 5,
+        "total": 23,
+        "pct": 21.7
+      }
+    },
+    "confidence_calibration": {
+      "high (≥0.85)": {
+        "correct": 5,
+        "total": 23,
+        "pct": 21.7
+      },
+      "medium (0.60-0.84)": {
+        "correct": 0,
+        "total": 0,
+        "pct": null
+      },
+      "low (<0.60)": {
+        "correct": 0,
+        "total": 0,
+        "pct": null
+      }
+    }
+  },
+  "results": [
+    {
+      "id": "atlas_train_16218",
+      "title": "What is the HTS US Code for aluminum nuts, screws, plastic furniture fittings, chair parts, table parts, a cement umbrella base, and an umbrella base ring from France?",
+      "tier": "atlas_france_origin",
+      "category": "jewelry",
+      "india_specificity": null,
+      "expected_hs4": "7323",
+      "got_hs4": "8302",
+      "got_hs_full": "8302.10.60",
+      "match4": false,
+      "confidence": 0.88,
+      "confidence_label": "High confidence — Safe to ship",
+      "identity_step": "Product identified as: aluminum and plastic hardware components, and umbrella bases",
+      "seconds": 8.68,
+      "error": null,
+      "notes": "ATLAS CBP CROSS ruling, france-origin (FR)",
+      "retrieved_hs_hits": [
+        {
+          "hs_code": "8302.10.60",
+          "description": "Other",
+          "distance": 0.25685763359069824,
+          "document": "HS 8302.10.60\nChapter 83\nBase metal mountings, fittings and similar articles suitable for furniture, doors, staircases, windows, blinds, coachwork, saddlery, trunks, chests, caskets or the like; base metal hat racks, hat-pegs, brackets and similar fixtures; castors with mountings of base metal; automatic door closers of base metal; and base metal parts thereof: | Hinges, and parts thereof: | Of iron or steel, of aluminum or of zinc:\nOther\nNote 1: Miscellaneous articles of base metal — office/stationery 83.05, bells/gongs 83.06, fittings 83.02, etc.\nNote 2: 83.06 statuettes and ornamental articles of base metal (not toys 95).\nNote 3: Clasps, frames, base metal parts 83.08.\nNote 4: Flexible tubing 83.07; armoured tubing may differ.\nExclusion: Chapter 82 hand tools\nExclusion: Chapter 94 furniture of base metal\nExclusion: Coins/medals specific headings\nKey: 8306 ornamental vs 7323 iron/steel household\nKey: 8306 vs 8301 locks — function"
+        },
+        {
+          "hs_code": "8302.10.30",
+          "description": "Designed for motor vehicles",
+          "distance": 0.25669050216674805,
+          "document": "HS 8302.10.30\nChapter 83\nBase metal mountings, fittings and similar articles suitable for furniture, doors, staircases, windows, blinds, coachwork, saddlery, trunks, chests, caskets or the like; base metal hat racks, hat-pegs, brackets and similar fixtures; castors with mountings of base metal; automatic door closers of base metal; and base metal parts thereof: | Hinges, and parts thereof: | Of iron or steel, of aluminum or of zinc:\nDesigned for motor vehicles\nNote 1: Miscellaneous articles of base metal — office/stationery 83.05, bells/gongs 83.06, fittings 83.02, etc.\nNote 2: 83.06 statuettes and ornamental articles of base metal (not toys 95).\nNote 3: Clasps, frames, base metal parts 83.08.\nNote 4: Flexible tubing 83.07; armoured tubing may differ.\nExclusion: Chapter 82 hand tools\nExclusion: Chapter 94 furniture of base metal\nExclusion: Coins/medals specific headings\nKey: 8306 ornamental vs 7323 iron/steel household\nKey: 8306 vs 8301 locks — function"
+        },
+        {
+          "hs_code": "8302.42.30",
+          "description": "Of iron or steel, of aluminum or of zinc",
+          "distance": 0.2606004476547241,
+          "document": "HS 8302.42.30\nChapter 83\nBase metal mountings, fittings and similar articles suitable for furniture, doors, staircases, windows, blinds, coachwork, saddlery, trunks, chests, caskets or the like; base metal hat racks, hat-pegs, brackets and similar fixtures; castors with mountings of base metal; automatic door closers of base metal; and base metal parts thereof: | Other mountings, fittings and similar articles, and parts thereof: | Other, suitable for furniture:\nOf iron or steel, of aluminum or of zinc\nNote 1: Miscellaneous articles of base metal — office/stationery 83.05, bells/gongs 83.06, fittings 83.02, etc.\nNote 2: 83.06 statuettes and ornamental articles of base metal (not toys 95).\nNote 3: Clasps, frames, base metal parts 83.08.\nNote 4: Flexible tubing 83.07; armoured tubing may differ.\nExclusion: Chapter 82 hand tools\nExclusion: Chapter 94 furniture of base metal\nExclusion: Coins/medals specific headings\nKey: 8306 ornamental vs 7323 iron/steel household\nKey: 8306 vs 8301 locks — function"
+        },
+        {
+          "hs_code": "8302.41.60",
+          "description": "Of iron or steel, of aluminum or of zinc",
+          "distance": 0.2619965672492981,
+          "document": "HS 8302.41.60\nChapter 83\nBase metal mountings, fittings and similar articles suitable for furniture, doors, staircases, windows, blinds, coachwork, saddlery, trunks, chests, caskets or the like; base metal hat racks, hat-pegs, brackets and similar fixtures; castors with mountings of base metal; automatic door closers of base metal; and base metal parts thereof: | Other mountings, fittings and similar articles, and parts thereof: | Suitable for buildings: | Other:\nOf iron or steel, of aluminum or of zinc\nNote 1: Miscellaneous articles of base metal — office/stationery 83.05, bells/gongs 83.06, fittings 83.02, etc.\nNote 2: 83.06 statuettes and ornamental articles of base metal (not toys 95).\nNote 3: Clasps, frames, base metal parts 83.08.\nNote 4: Flexible tubing 83.07; armoured tubing may differ.\nExclusion: Chapter 82 hand tools\nExclusion: Chapter 94 furniture of base metal\nExclusion: Coins/medals specific headings\nKey: 8306 ornamental vs 7323 iron/steel household\nKey: 8306 vs 8301 locks — function"
+        },
+        {
+          "hs_code": "8302.49.60",
+          "description": "Of iron or steel, of aluminum or of zinc",
+          "distance": 0.25932127237319946,
+          "document": "HS 8302.49.60\nChapter 83\nBase metal mountings, fittings and similar articles suitable for furniture, doors, staircases, windows, blinds, coachwork, saddlery, trunks, chests, caskets or the like; base metal hat racks, hat-pegs, brackets and similar fixtures; castors with mountings of base metal; automatic door closers of base metal; and base metal parts thereof: | Other mountings, fittings and similar articles, and parts thereof: | Other: | Other:\nOf iron or steel, of aluminum or of zinc\nNote 1: Miscellaneous articles of base metal — office/stationery 83.05, bells/gongs 83.06, fittings 83.02, etc.\nNote 2: 83.06 statuettes and ornamental articles of base metal (not toys 95).\nNote 3: Clasps, frames, base metal parts 83.08.\nNote 4: Flexible tubing 83.07; armoured tubing may differ.\nExclusion: Chapter 82 hand tools\nExclusion: Chapter 94 furniture of base metal\nExclusion: Coins/medals specific headings\nKey: 8306 ornamental vs 7323 iron/steel household\nKey: 8306 vs 8301 locks — function"
+        },
+        {
+          "hs_code": "8302.30.30",
+          "description": "Of iron or steel, of aluminum or of zinc",
+          "distance": 0.26286637783050537,
+          "document": "HS 8302.30.30\nChapter 83\nBase metal mountings, fittings and similar articles suitable for furniture, doors, staircases, windows, blinds, coachwork, saddlery, trunks, chests, caskets or the like; base metal hat racks, hat-pegs, brackets and similar fixtures; castors with mountings of base metal; automatic door closers of base metal; and base metal parts thereof: | Other mountings, fittings and similar articles suitable for motor vehicles; and parts thereof:\nOf iron or steel, of aluminum or of zinc\nNote 1: Miscellaneous articles of base metal — office/stationery 83.05, bells/gongs 83.06, fittings 83.02, etc.\nNote 2: 83.06 statuettes and ornamental articles of base metal (not toys 95).\nNote 3: Clasps, frames, base metal parts 83.08.\nNote 4: Flexible tubing 83.07; armoured tubing may differ.\nExclusion: Chapter 82 hand tools\nExclusion: Chapter 94 furniture of base metal\nExclusion: Coins/medals specific headings\nKey: 8306 ornamental vs 7323 iron/steel household\nKey: 8306 vs 8301 locks — function"
+        }
+      ],
+      "precedent_hits": [
+        {
+          "hs_code_ruled": "8306",
+          "ruling_id": "SYN/AAR/2023/00215",
+          "product_description": "Brass dokra figurine for table display, lost-wax cast",
+          "document": "Brass dokra figurine for table display, lost-wax cast\nbrass dokra figurine for table display, lost-wax cast\n8306\nBase metal small statuette / ornament for domestic use → base metal articles."
+        },
+        {
+          "hs_code_ruled": "8306",
+          "ruling_id": "SYN/AAR/2022/00205",
+          "product_description": "Brass dokra figurine for table display, lost-wax cast",
+          "document": "Brass dokra figurine for table display, lost-wax cast\nbrass dokra figurine for table display, lost-wax cast\n8306\nBase metal small statuette / ornament for domestic use → base metal articles."
+        },
+        {
+          "hs_code_ruled": "8306",
+          "ruling_id": "SYN/AAR/2022/00165",
+          "product_description": "Brass dokra figurine for table display, lost-wax cast",
+          "document": "Brass dokra figurine for table display, lost-wax cast\nbrass dokra figurine for table display, lost-wax cast\n8306\nBase metal small statuette / ornament for domestic use → base metal articles."
+        }
+      ]
+    },
+    {
+      "id": "atlas_train_02111",
+      "title": "What is the HTS US Code for five coated fabrics from France?",
+      "tier": "atlas_france_origin",
+      "category": "textile",
+      "india_specificity": null,
+      "expected_hs4": "3921",
+      "got_hs4": "5903",
+      "got_hs_full": "5903.20.30",
+      "match4": false,
+      "confidence": 0.95,
+      "confidence_label": "High confidence — Safe to ship",
+      "identity_step": "Product identified as: five coated fabrics from France",
+      "seconds": 8.7,
+      "error": null,
+      "notes": "ATLAS CBP CROSS ruling, france-origin (FR)",
+      "retrieved_hs_hits": [
+        {
+          "hs_code": "5903.10.15",
+          "description": "Over 60 percent by weight of plastics",
+          "distance": 0.29222917556762695,
+          "document": "HS 5903.10.15\nChapter 59\nTextile fabrics impregnated, coated, covered or laminated with plastics, other than those of heading 5902: | With poly(vinyl chloride): | Of man-made fibers: | Fabrics specified in note 9 to section XI:\nOver 60 percent by weight of plastics"
+        },
+        {
+          "hs_code": "5903.10.30",
+          "description": "Other",
+          "distance": 0.29819929599761963,
+          "document": "HS 5903.10.30\nChapter 59\nTextile fabrics impregnated, coated, covered or laminated with plastics, other than those of heading 5902: | With poly(vinyl chloride):\nOther"
+        },
+        {
+          "hs_code": "5903.10.18",
+          "description": "Other (229)",
+          "distance": 0.28447848558425903,
+          "document": "HS 5903.10.18\nChapter 59\nTextile fabrics impregnated, coated, covered or laminated with plastics, other than those of heading 5902: | With poly(vinyl chloride): | Of man-made fibers: | Fabrics specified in note 9 to section XI:\nOther (229)"
+        },
+        {
+          "hs_code": "5903.20.30",
+          "description": "Other",
+          "distance": 0.28253012895584106,
+          "document": "HS 5903.20.30\nChapter 59\nTextile fabrics impregnated, coated, covered or laminated with plastics, other than those of heading 5902: | With polyurethane:\nOther"
+        },
+        {
+          "hs_code": "5903.20.15",
+          "description": "Over 60 percent by weight of plastics",
+          "distance": 0.2814698815345764,
+          "document": "HS 5903.20.15\nChapter 59\nTextile fabrics impregnated, coated, covered or laminated with plastics, other than those of heading 5902: | With polyurethane: | Of man-made fibers: | Fabrics specified in note 9 to section XI:\nOver 60 percent by weight of plastics"
+        },
+        {
+          "hs_code": "5903.10.25",
+          "description": "Other (229)",
+          "distance": 0.29474037885665894,
+          "document": "HS 5903.10.25\nChapter 59\nTextile fabrics impregnated, coated, covered or laminated with plastics, other than those of heading 5902: | With poly(vinyl chloride): | Of man-made fibers: | Other:\nOther (229)"
+        }
+      ],
+      "precedent_hits": [
+        {
+          "hs_code_ruled": "5007",
+          "ruling_id": "SYN/AAR/2023/00214",
+          "product_description": "Handloom Kanjivaram silk saree with zari border, unstitched",
+          "document": "Handloom Kanjivaram silk saree with zari border, unstitched\nhandloom kanjivaram silk saree with zari border, unstitched\n5007\nSilk woven fabric saree length unstitched classified as silk fabric/not garment."
+        },
+        {
+          "hs_code_ruled": "5007",
+          "ruling_id": "SYN/AAR/2022/00194",
+          "product_description": "Handloom Kanjivaram silk saree with zari border, unstitched",
+          "document": "Handloom Kanjivaram silk saree with zari border, unstitched\nhandloom kanjivaram silk saree with zari border, unstitched\n5007\nSilk woven fabric saree length unstitched classified as silk fabric/not garment."
+        },
+        {
+          "hs_code_ruled": "5007",
+          "ruling_id": "SYN/AAR/2022/00174",
+          "product_description": "Handloom Kanjivaram silk saree with zari border, unstitched",
+          "document": "Handloom Kanjivaram silk saree with zari border, unstitched\nhandloom kanjivaram silk saree with zari border, unstitched\n5007\nSilk woven fabric saree length unstitched classified as silk fabric/not garment."
+        }
+      ]
+    },
+    {
+      "id": "atlas_train_14971",
+      "title": "What is the HTS US Code for automatic welding units and welding heads from France?",
+      "tier": "atlas_france_origin",
+      "category": "general",
+      "india_specificity": null,
+      "expected_hs4": "8523",
+      "got_hs4": "8473",
+      "got_hs_full": "8473.40.10",
+      "match4": false,
+      "confidence": 1.0,
+      "confidence_label": "High confidence — Safe to ship",
+      "identity_step": "Product identified as: automatic welding units and welding heads, industrial machinery from France",
+      "seconds": 8.52,
+      "error": null,
+      "notes": "ATLAS CBP CROSS ruling, france-origin (FR)",
+      "retrieved_hs_hits": [
+        {
+          "hs_code": "8473.40.10",
+          "description": "Printed circuit assemblies for automatic teller machines of subheading 8472.90.10",
+          "distance": 0.3379153609275818,
+          "document": "HS 8473.40.10\nChapter 84\nParts and accessories (other than covers, carrying cases and the like) suitable for use solely or principally with machines of headings 8470 to 8472: | Parts and accessories of the machines of heading 8472:\nPrinted circuit assemblies for automatic teller machines of subheading 8472.90.10"
+        },
+        {
+          "hs_code": "8466.94.20",
+          "description": "Bed, base, table, column, cradle, frame, bolster, crown, slide, rod, tailstock and headstock castings, weldments or fabrications",
+          "distance": 0.3447802662849426,
+          "document": "HS 8466.94.20\nChapter 84\nParts and accessories suitable for use solely or principally with the machines of headings 8456 to 8465, including work or tool holders, self-opening dieheads, dividing heads and other special attachments for the machines; tool holders for any type of tool for working in the hand: | Other: | For machines of heading 8462 or 8463: | Cast-iron parts not advanced beyond cleaning, and machined only for the removal of fins, gates, sprues and risers or to permit location in finishing machinery:\nBed, base, table, column, cradle, frame, bolster, crown, slide, rod, tailstock and headstock castings, weldments or fabrications"
+        },
+        {
+          "hs_code": "8466.93.15",
+          "description": "Cast-iron parts not advanced beyond cleaning, and machined only for the removal of fins, gates, sprues and risers or to permit location in finishing machinery",
+          "distance": 0.3443419337272644,
+          "document": "HS 8466.93.15\nChapter 84\nParts and accessories suitable for use solely or principally with the machines of headings 8456 to 8465, including work or tool holders, self-opening dieheads, dividing heads and other special attachments for the machines; tool holders for any type of tool for working in the hand: | Other: | For machines of headings 8456 to 8461: | Other: | Bed, base, table, head, tail, saddle, cradle, cross slide, column, arm, saw arm, wheelhead, tailstock, headstock, ram, frame, work-arbor support, and C-frame castings, weldments or fabrications:\nCast-iron parts not advanced beyond cleaning, and machined only for the removal of fins, gates, sprues and risers or to permit location in finishing machinery"
+        },
+        {
+          "hs_code": "8457.30.00",
+          "description": "Multistation transfer machines",
+          "distance": 0.34626513719558716,
+          "document": "HS 8457.30.00\nChapter 84\nMachining centers, unit construction machines (single station) and multistation transfer machines, for working metal:\nMultistation transfer machines"
+        },
+        {
+          "hs_code": "8431.49.10",
+          "description": "Of machinery of heading 8426",
+          "distance": 0.35237687826156616,
+          "document": "HS 8431.49.10\nChapter 84\nParts suitable for use solely or principally with the machinery of headings 8425 to 8430: | Of machinery of heading 8426, 8429 or 8430: | Other:\nOf machinery of heading 8426"
+        },
+        {
+          "hs_code": "8479.50.00",
+          "description": "Industrial robots, not elsewhere specified or included",
+          "distance": 0.3461933732032776,
+          "document": "HS 8479.50.00\nChapter 84\nMachines and mechanical appliances having individual functions, not specified or included elsewhere in this chapter; parts thereof:\nIndustrial robots, not elsewhere specified or included"
+        }
+      ],
+      "precedent_hits": [
+        {
+          "hs_code_ruled": "8306",
+          "ruling_id": "SYN/AAR/2022/00205",
+          "product_description": "Brass dokra figurine for table display, lost-wax cast",
+          "document": "Brass dokra figurine for table display, lost-wax cast\nbrass dokra figurine for table display, lost-wax cast\n8306\nBase metal small statuette / ornament for domestic use → base metal articles."
+        },
+        {
+          "hs_code_ruled": "8306",
+          "ruling_id": "SYN/AAR/2022/00185",
+          "product_description": "Brass dokra figurine for table display, lost-wax cast",
+          "document": "Brass dokra figurine for table display, lost-wax cast\nbrass dokra figurine for table display, lost-wax cast\n8306\nBase metal small statuette / ornament for domestic use → base metal articles."
+        },
+        {
+          "hs_code_ruled": "8306",
+          "ruling_id": "SYN/AAR/2022/00175",
+          "product_description": "Brass dokra figurine for table display, lost-wax cast",
+          "document": "Brass dokra figurine for table display, lost-wax cast\nbrass dokra figurine for table display, lost-wax cast\n8306\nBase metal small statuette / ornament for domestic use → base metal articles."
+        }
+      ]
+    },
+    {
+      "id": "atlas_train_03859",
+      "title": "What is the HTS US Code for fixed blade and folding hunting knives from France?",
+      "tier": "atlas_france_origin",
+      "category": "general",
+      "india_specificity": null,
+      "expected_hs4": "8211",
+      "got_hs4": "3926",
+      "got_hs_full": "3926.90",
+      "match4": false,
+      "confidence": 0.95,
+      "confidence_label": "High confidence — Safe to ship",
+      "identity_step": "Product identified as: fixed blade and folding hunting knives made from metal, used for hunting and outdoor activities",
+      "seconds": 9.12,
+      "error": null,
+      "notes": "ATLAS CBP CROSS ruling, france-origin (FR)",
+      "retrieved_hs_hits": [
+        {
+          "hs_code": "0201.20.80",
+          "description": "Other",
+          "distance": 0.35779494047164917,
+          "document": "HS 0201.20.80\nChapter 02\nMeat of bovine animals, fresh or chilled: | Other cuts with bone in:\nOther"
+        },
+        {
+          "hs_code": "0201.20.50",
+          "description": "Other",
+          "distance": 0.36150264739990234,
+          "document": "HS 0201.20.50\nChapter 02\nMeat of bovine animals, fresh or chilled: | Other cuts with bone in: | Described in additional U.S. note 3 to this chapter and entered pursuant to its provisions:\nOther"
+        },
+        {
+          "hs_code": "1602.42.40",
+          "description": "Other",
+          "distance": 0.3656209111213684,
+          "document": "HS 1602.42.40\nChapter 16\nOther prepared or preserved meat, meat offal, blood or insects: | Of swine: | Shoulders and cuts thereof:\nOther"
+        },
+        {
+          "hs_code": "0201.20.30",
+          "description": "Other",
+          "distance": 0.36683136224746704,
+          "document": "HS 0201.20.30\nChapter 02\nMeat of bovine animals, fresh or chilled: | Other cuts with bone in: | Described in additional U.S. note 3 to this chapter and entered pursuant to its provisions: | Processed:\nOther"
+        },
+        {
+          "hs_code": "1602.50.05",
+          "description": "Offal",
+          "distance": 0.36691075563430786,
+          "document": "HS 1602.50.05\nChapter 16\nOther prepared or preserved meat, meat offal, blood or insects: | Of bovine animals :\nOffal"
+        },
+        {
+          "hs_code": "1602.41.90",
+          "description": "Other",
+          "distance": 0.36924272775650024,
+          "document": "HS 1602.41.90\nChapter 16\nOther prepared or preserved meat, meat offal, blood or insects: | Of swine: | Hams and cuts thereof: | Other:\nOther"
+        }
+      ],
+      "precedent_hits": [
+        {
+          "hs_code_ruled": "5007",
+          "ruling_id": "SYN/AAR/2023/00214",
+          "product_description": "Handloom Kanjivaram silk saree with zari border, unstitched",
+          "document": "Handloom Kanjivaram silk saree with zari border, unstitched\nhandloom kanjivaram silk saree with zari border, unstitched\n5007\nSilk woven fabric saree length unstitched classified as silk fabric/not garment."
+        },
+        {
+          "hs_code_ruled": "5007",
+          "ruling_id": "SYN/AAR/2022/00194",
+          "product_description": "Handloom Kanjivaram silk saree with zari border, unstitched",
+          "document": "Handloom Kanjivaram silk saree with zari border, unstitched\nhandloom kanjivaram silk saree with zari border, unstitched\n5007\nSilk woven fabric saree length unstitched classified as silk fabric/not garment."
+        },
+        {
+          "hs_code_ruled": "5007",
+          "ruling_id": "SYN/AAR/2022/00174",
+          "product_description": "Handloom Kanjivaram silk saree with zari border, unstitched",
+          "document": "Handloom Kanjivaram silk saree with zari border, unstitched\nhandloom kanjivaram silk saree with zari border, unstitched\n5007\nSilk woven fabric saree length unstitched classified as silk fabric/not garment."
+        }
+      ]
+    },
+    {
+      "id": "atlas_train_08568",
+      "title": "What is the HTS US Code for nitrocellulose in primary form from France and Germany?",
+      "tier": "atlas_france_origin",
+      "category": "general",
+      "india_specificity": null,
+      "expected_hs4": "3912",
+      "got_hs4": "3912",
+      "got_hs_full": "3912.20.00",
+      "match4": true,
+      "confidence": 0.95,
+      "confidence_label": "High confidence — Safe to ship",
+      "identity_step": "Product identified as: nitrocellulose in primary form, a type of plastic material used as a film former in various applications, including coatings, inks, and adhesives",
+      "seconds": 8.56,
+      "error": null,
+      "notes": "ATLAS CBP CROSS ruling, france-origin (FR)",
+      "retrieved_hs_hits": [
+        {
+          "hs_code": "3906.90.50",
+          "description": "Other",
+          "distance": 0.29195308685302734,
+          "document": "HS 3906.90.50\nChapter 39\nAcrylic polymers in primary forms: | Other: | Other:\nOther"
+        },
+        {
+          "hs_code": "3901.90.90",
+          "description": "Other",
+          "distance": 0.3043482303619385,
+          "document": "HS 3901.90.90\nChapter 39\nPolymers of ethylene, in primary forms: | Other: | Other:\nOther"
+        },
+        {
+          "hs_code": "3907.61.00",
+          "description": "Having a viscosity number of 78 ml/g or higher",
+          "distance": 0.3064699172973633,
+          "document": "HS 3907.61.00\nChapter 39\nPolyacetals, other polyethers and epoxide resins, in primary forms; polycarbonates, alkyd resins, polyallyl esters and other polyesters, in primary forms: | Poly(ethylene terephthalate):\nHaving a viscosity number of 78 ml/g or higher"
+        },
+        {
+          "hs_code": "3912.20.00",
+          "description": "Cellulose nitrates (including collodions)",
+          "distance": 0.2446805238723755,
+          "document": "HS 3912.20.00\nChapter 39\nCellulose and its chemical derivatives, not elsewhere specified or included, in primary forms:\nCellulose nitrates (including collodions)"
+        },
+        {
+          "hs_code": "3906.90.20",
+          "description": "Plastics",
+          "distance": 0.27585071325302124,
+          "document": "HS 3906.90.20\nChapter 39\nAcrylic polymers in primary forms: | Other: | Other:\nPlastics"
+        },
+        {
+          "hs_code": "3906.10.00",
+          "description": "Poly(methyl methacrylate)",
+          "distance": 0.30790114402770996,
+          "document": "HS 3906.10.00\nChapter 39\nAcrylic polymers in primary forms:\nPoly(methyl methacrylate)"
+        }
+      ],
+      "precedent_hits": [
+        {
+          "hs_code_ruled": "1905.90",
+          "ruling_id": "SYN/AAR/2023/00221",
+          "product_description": "nalgonda gegulu — traditional fried chickpea flour snack from Nalgonda district, Telangana; jantikalu/chakralu variants; savory extruded snack from besan (chickpea flour), rice flour, spices",
+          "document": "nalgonda gegulu — traditional fried chickpea flour snack from Nalgonda district, Telangana; jantikalu/chakralu variants; savory extruded snack from besan (chickpea flour), rice flour, spices\nnalgonda gegulu gegulu telangana snack besan chickpea flour fried snack prepared food bakers wares 1905 food preparation chickpea\n1905.90\nPrepared food from cereal/flour, baked or fried. Chapter 19 covers preparations of flour/starch (bakers' wares — other). Not raw ingredient (Ch.11), not preserved vegetable (Ch.20). GRI: classify by preparation and primary ingredient.\ngegulu nalgonda gegulu telangana snack chickpea snack besan snack rice flour snack"
+        },
+        {
+          "hs_code_ruled": "5007",
+          "ruling_id": "SYN/AAR/2023/00214",
+          "product_description": "Handloom Kanjivaram silk saree with zari border, unstitched",
+          "document": "Handloom Kanjivaram silk saree with zari border, unstitched\nhandloom kanjivaram silk saree with zari border, unstitched\n5007\nSilk woven fabric saree length unstitched classified as silk fabric/not garment."
+        },
+        {
+          "hs_code_ruled": "5007",
+          "ruling_id": "SYN/AAR/2022/00194",
+          "product_description": "Handloom Kanjivaram silk saree with zari border, unstitched",
+          "document": "Handloom Kanjivaram silk saree with zari border, unstitched\nhandloom kanjivaram silk saree with zari border, unstitched\n5007\nSilk woven fabric saree length unstitched classified as silk fabric/not garment."
+        }
+      ]
+    },
+    {
+      "id": "atlas_train_02029",
+      "title": "What is the HTS US Code for S(+)-3-Bromo-2-methyl-1-propanol, CAS #98244-48-5, imported in bulk form from France?",
+      "tier": "atlas_france_origin",
+      "category": "general",
+      "india_specificity": null,
+      "expected_hs4": "2905",
+      "got_hs4": "2903",
+      "got_hs_full": "2903.69.10",
+      "match4": false,
+      "confidence": 0.95,
+      "confidence_label": "High confidence — Safe to ship",
+      "identity_step": "Product identified as: a chemical intermediate, specifically a brominated alcohol",
+      "seconds": 8.01,
+      "error": null,
+      "notes": "ATLAS CBP CROSS ruling, france-origin (FR)",
+      "retrieved_hs_hits": [
+        {
+          "hs_code": "2903.69.10",
+          "description": "Acetylene tetrabromide; alkyl bromides, other than methyl bromide (bromomethane); methylene dibromide; and vinyl bromide",
+          "distance": 0.31525593996047974,
+          "document": "HS 2903.69.10\nChapter 29\nHalogenated derivatives of hydrocarbons: | Brominated or iodinated derivatives of acyclic hydrocarbons: | Other:\nAcetylene tetrabromide; alkyl bromides, other than methyl bromide (bromomethane); methylene dibromide; and vinyl bromide"
+        },
+        {
+          "hs_code": "2903.61.00",
+          "description": "Methyl bromide (bromomethane)",
+          "distance": 0.29208725690841675,
+          "document": "HS 2903.61.00\nChapter 29\nHalogenated derivatives of hydrocarbons: | Brominated or iodinated derivatives of acyclic hydrocarbons:\nMethyl bromide (bromomethane)"
+        },
+        {
+          "hs_code": "3827.40.00",
+          "description": "Containing methyl bromide (bromomethane) or bromochloromethane",
+          "distance": 0.2583466172218323,
+          "document": "HS 3827.40.00\nChapter 38\nMixtures containing halogenated derivatives of methane, ethane or propane, not elsewhere specified or included:\nContaining methyl bromide (bromomethane) or bromochloromethane"
+        },
+        {
+          "hs_code": "2903.47.10",
+          "description": "1,1,1,3,3-Pentafluoropropane (HFC-245fa) and 1,1,2,2,3-pentafluoropropane (HFC-245ca)",
+          "distance": 0.31641095876693726,
+          "document": "HS 2903.47.10\nChapter 29\nHalogenated derivatives of hydrocarbons: | Saturated fluorinated derivatives of acyclic hydrocarbons:\n1,1,1,3,3-Pentafluoropropane (HFC-245fa) and 1,1,2,2,3-pentafluoropropane (HFC-245ca)"
+        },
+        {
+          "hs_code": "2903.62.10",
+          "description": "Ethylene dibromide (ISO) (1,2-dibromoethane)",
+          "distance": 0.3045889139175415,
+          "document": "HS 2903.62.10\nChapter 29\nHalogenated derivatives of hydrocarbons: | Brominated or iodinated derivatives of acyclic hydrocarbons:\nEthylene dibromide (ISO) (1,2-dibromoethane)"
+        },
+        {
+          "hs_code": "3827.20.00",
+          "description": "Containing bromochlorodifluoromethane (Halon-1211), bromotrifluoromethane (Halon-1301) or dibromotetrafluoroethanes (Halon-2402)",
+          "distance": 0.2955116033554077,
+          "document": "HS 3827.20.00\nChapter 38\nMixtures containing halogenated derivatives of methane, ethane or propane, not elsewhere specified or included:\nContaining bromochlorodifluoromethane (Halon-1211), bromotrifluoromethane (Halon-1301) or dibromotetrafluoroethanes (Halon-2402)"
+        }
+      ],
+      "precedent_hits": [
+        {
+          "hs_code_ruled": "7117",
+          "ruling_id": "SYN/AAR/2022/00206",
+          "product_description": "Lac bangles set fashion jewellery non-precious metal",
+          "document": "Lac bangles set fashion jewellery non-precious metal\nlac bangles set fashion jewellery non-precious metal\n7117\nImitation jewellery of lac/resin, not precious metal Ch.71 fine jewellery."
+        },
+        {
+          "hs_code_ruled": "7117",
+          "ruling_id": "SYN/AAR/2022/00176",
+          "product_description": "Lac bangles set fashion jewellery non-precious metal",
+          "document": "Lac bangles set fashion jewellery non-precious metal\nlac bangles set fashion jewellery non-precious metal\n7117\nImitation jewellery of lac/resin, not precious metal Ch.71 fine jewellery."
+        },
+        {
+          "hs_code_ruled": "7117",
+          "ruling_id": "SYN/AAR/2021/00126",
+          "product_description": "Lac bangles set fashion jewellery non-precious metal",
+          "document": "Lac bangles set fashion jewellery non-precious metal\nlac bangles set fashion jewellery non-precious metal\n7117\nImitation jewellery of lac/resin, not precious metal Ch.71 fine jewellery."
+        }
+      ]
+    },
+    {
+      "id": "atlas_train_06834",
+      "title": "What is the HTS US Code for LoRaWAN network gateways from France and China?",
+      "tier": "atlas_france_origin",
+      "category": "general",
+      "india_specificity": null,
+      "expected_hs4": "8517",
+      "got_hs4": "8517",
+      "got_hs_full": "8517.69.00",
+      "match4": true,
+      "confidence": 0.95,
+      "confidence_label": "High confidence — Safe to ship",
+      "identity_step": "Product identified as: wireless communication device, a type of network gateway for IoT applications",
+      "seconds": 8.33,
+      "error": null,
+      "notes": "ATLAS CBP CROSS ruling, france-origin (FR)",
+      "retrieved_hs_hits": [
+        {
+          "hs_code": "8517.61.00",
+          "description": "Base stations",
+          "distance": 0.34515756368637085,
+          "document": "HS 8517.61.00\nChapter 85\nTelephone sets, including smartphones and other telephones for cellular networks or for other wireless networks; other apparatus for the transmission or reception of voice, images or other data, including apparatus for communication in a wired or wireless network (such as a local or wide area network), other than transmission or reception apparatus of heading 8443, 8525, 8527 or 8528; parts thereof: | Other apparatus for transmission or reception of voice, images or other data, including apparatus for communication in a wired or wireless network (such as a local or wide area network):\nBase stations"
+        },
+        {
+          "hs_code": "8517.69.00",
+          "description": "Other",
+          "distance": 0.3450509309768677,
+          "document": "HS 8517.69.00\nChapter 85\nTelephone sets, including smartphones and other telephones for cellular networks or for other wireless networks; other apparatus for the transmission or reception of voice, images or other data, including apparatus for communication in a wired or wireless network (such as a local or wide area network), other than transmission or reception apparatus of heading 8443, 8525, 8527 or 8528; parts thereof: | Other apparatus for transmission or reception of voice, images or other data, including apparatus for communication in a wired or wireless network (such as a local or wide area network):\nOther"
+        },
+        {
+          "hs_code": "8517.79.00",
+          "description": "Other",
+          "distance": 0.34461814165115356,
+          "document": "HS 8517.79.00\nChapter 85\nTelephone sets, including smartphones and other telephones for cellular networks or for other wireless networks; other apparatus for the transmission or reception of voice, images or other data, including apparatus for communication in a wired or wireless network (such as a local or wide area network), other than transmission or reception apparatus of heading 8443, 8525, 8527 or 8528; parts thereof: | Parts:\nOther"
+        },
+        {
+          "hs_code": "8517.71.00",
+          "description": "Aerials and aerial reflectors of all kinds; parts suitable for use therewith",
+          "distance": 0.33548736572265625,
+          "document": "HS 8517.71.00\nChapter 85\nTelephone sets, including smartphones and other telephones for cellular networks or for other wireless networks; other apparatus for the transmission or reception of voice, images or other data, including apparatus for communication in a wired or wireless network (such as a local or wide area network), other than transmission or reception apparatus of heading 8443, 8525, 8527 or 8528; parts thereof: | Parts:\nAerials and aerial reflectors of all kinds; parts suitable for use therewith"
+        },
+        {
+          "hs_code": "8542.90.00",
+          "description": "Parts",
+          "distance": 0.3787694573402405,
+          "document": "HS 8542.90.00\nChapter 85\nElectronic integrated circuits; parts thereof:\nParts"
+        },
+        {
+          "hs_code": "8517.62.00",
+          "description": "Machines for the reception, conversion and transmission or regeneration of voice, images or other data, including switching and routing apparatus",
+          "distance": 0.3521122932434082,
+          "document": "HS 8517.62.00\nChapter 85\nTelephone sets, including smartphones and other telephones for cellular networks or for other wireless networks; other apparatus for the transmission or reception of voice, images or other data, including apparatus for communication in a wired or wireless network (such as a local or wide area network), other than transmission or reception apparatus of heading 8443, 8525, 8527 or 8528; parts thereof: | Other apparatus for transmission or reception of voice, images or other data, including apparatus for communication in a wired or wireless network (such as a local or wide area network):\nMachines for the reception, conversion and transmission or regeneration of voice, images or other data, including switching and routing apparatus"
+        }
+      ],
+      "precedent_hits": [
+        {
+          "hs_code_ruled": "5007",
+          "ruling_id": "SYN/AAR/2023/00214",
+          "product_description": "Handloom Kanjivaram silk saree with zari border, unstitched",
+          "document": "Handloom Kanjivaram silk saree with zari border, unstitched\nhandloom kanjivaram silk saree with zari border, unstitched\n5007\nSilk woven fabric saree length unstitched classified as silk fabric/not garment."
+        },
+        {
+          "hs_code_ruled": "5007",
+          "ruling_id": "SYN/AAR/2022/00194",
+          "product_description": "Handloom Kanjivaram silk saree with zari border, unstitched",
+          "document": "Handloom Kanjivaram silk saree with zari border, unstitched\nhandloom kanjivaram silk saree with zari border, unstitched\n5007\nSilk woven fabric saree length unstitched classified as silk fabric/not garment."
+        },
+        {
+          "hs_code_ruled": "5007",
+          "ruling_id": "SYN/AAR/2022/00164",
+          "product_description": "Handloom Kanjivaram silk saree with zari border, unstitched",
+          "document": "Handloom Kanjivaram silk saree with zari border, unstitched\nhandloom kanjivaram silk saree with zari border, unstitched\n5007\nSilk woven fabric saree length unstitched classified as silk fabric/not garment."
+        }
+      ]
+    },
+    {
+      "id": "atlas_train_06307",
+      "title": "What is the HTS US Code for printed polyethylene film from France?",
+      "tier": "atlas_france_origin",
+      "category": "general",
+      "india_specificity": null,
+      "expected_hs4": "3924",
+      "got_hs4": "3921",
+      "got_hs_full": "3921.13.11",
+      "match4": false,
+      "confidence": 0.95,
+      "confidence_label": "High confidence — Safe to ship",
+      "identity_step": "Product identified as: printed polyethylene film, a type of plastic packaging material",
+      "seconds": 8.1,
+      "error": null,
+      "notes": "ATLAS CBP CROSS ruling, france-origin (FR)",
+      "retrieved_hs_hits": [
+        {
+          "hs_code": "5903.10.18",
+          "description": "Other (229)",
+          "distance": 0.31369245052337646,
+          "document": "HS 5903.10.18\nChapter 59\nTextile fabrics impregnated, coated, covered or laminated with plastics, other than those of heading 5902: | With poly(vinyl chloride): | Of man-made fibers: | Fabrics specified in note 9 to section XI:\nOther (229)"
+        },
+        {
+          "hs_code": "3902.20.10",
+          "description": "Elastomeric",
+          "distance": 0.31275951862335205,
+          "document": "HS 3902.20.10\nChapter 39\nPolymers of propylene or of other olefins, in primary forms: | Polyisobutylene:\nElastomeric"
+        },
+        {
+          "hs_code": "3902.10.00",
+          "description": "Polypropylene",
+          "distance": 0.30256110429763794,
+          "document": "HS 3902.10.00\nChapter 39\nPolymers of propylene or of other olefins, in primary forms:\nPolypropylene"
+        },
+        {
+          "hs_code": "3921.13.15",
+          "description": "Other (229)",
+          "distance": 0.29984569549560547,
+          "document": "HS 3921.13.15\nChapter 39\nOther plates, sheets, film, foil and strip, of plastics: | Cellular: | Of polyurethanes: | Combined with textile materials: | Products with textile components in which man-made fibers predominate by weight over any other single textile fiber:\nOther (229)"
+        },
+        {
+          "hs_code": "3921.13.11",
+          "description": "Over 70 percent by weight of plastics",
+          "distance": 0.3047294616699219,
+          "document": "HS 3921.13.11\nChapter 39\nOther plates, sheets, film, foil and strip, of plastics: | Cellular: | Of polyurethanes: | Combined with textile materials: | Products with textile components in which man-made fibers predominate by weight over any other single textile fiber:\nOver 70 percent by weight of plastics"
+        },
+        {
+          "hs_code": "3921.13.19",
+          "description": "Other",
+          "distance": 0.30148792266845703,
+          "document": "HS 3921.13.19\nChapter 39\nOther plates, sheets, film, foil and strip, of plastics: | Cellular: | Of polyurethanes: | Combined with textile materials:\nOther"
+        }
+      ],
+      "precedent_hits": [
+        {
+          "hs_code_ruled": "5208",
+          "ruling_id": "SYN/AAR/2022/00203",
+          "product_description": "Handwoven pure cotton kurta fabric piece goods, not stitched garment",
+          "document": "Handwoven pure cotton kurta fabric piece goods, not stitched garment\nhandwoven pure cotton kurta fabric piece goods, not stitched garment\n5208\nWoven cotton fabric in piece → Chapter 52, not made-up garment Ch.62."
+        },
+        {
+          "hs_code_ruled": "5208",
+          "ruling_id": "SYN/AAR/2022/00193",
+          "product_description": "Handwoven pure cotton kurta fabric piece goods, not stitched garment",
+          "document": "Handwoven pure cotton kurta fabric piece goods, not stitched garment\nhandwoven pure cotton kurta fabric piece goods, not stitched garment\n5208\nWoven cotton fabric in piece → Chapter 52, not made-up garment Ch.62."
+        },
+        {
+          "hs_code_ruled": "5208",
+          "ruling_id": "SYN/AAR/2022/00183",
+          "product_description": "Handwoven pure cotton kurta fabric piece goods, not stitched garment",
+          "document": "Handwoven pure cotton kurta fabric piece goods, not stitched garment\nhandwoven pure cotton kurta fabric piece goods, not stitched garment\n5208\nWoven cotton fabric in piece → Chapter 52, not made-up garment Ch.62."
+        }
+      ]
+    },
+    {
+      "id": "atlas_train_11157",
+      "title": "What is the HTS US Code for five PVC coated textile fabrics from France?",
+      "tier": "atlas_france_origin",
+      "category": "textile",
+      "india_specificity": null,
+      "expected_hs4": "3921",
+      "got_hs4": "5903",
+      "got_hs_full": "5903.10.30",
+      "match4": false,
+      "confidence": 0.95,
+      "confidence_label": "High confidence — Safe to ship",
+      "identity_step": "Product identified as: five PVC coated textile fabrics",
+      "seconds": 8.41,
+      "error": null,
+      "notes": "ATLAS CBP CROSS ruling, france-origin (FR)",
+      "retrieved_hs_hits": [
+        {
+          "hs_code": "5903.10.15",
+          "description": "Over 60 percent by weight of plastics",
+          "distance": 0.2511349320411682,
+          "document": "HS 5903.10.15\nChapter 59\nTextile fabrics impregnated, coated, covered or laminated with plastics, other than those of heading 5902: | With poly(vinyl chloride): | Of man-made fibers: | Fabrics specified in note 9 to section XI:\nOver 60 percent by weight of plastics"
+        },
+        {
+          "hs_code": "5903.10.30",
+          "description": "Other",
+          "distance": 0.2495550513267517,
+          "document": "HS 5903.10.30\nChapter 59\nTextile fabrics impregnated, coated, covered or laminated with plastics, other than those of heading 5902: | With poly(vinyl chloride):\nOther"
+        },
+        {
+          "hs_code": "5903.10.20",
+          "description": "Over 70 percent by weight of rubber or plastics",
+          "distance": 0.26039934158325195,
+          "document": "HS 5903.10.20\nChapter 59\nTextile fabrics impregnated, coated, covered or laminated with plastics, other than those of heading 5902: | With poly(vinyl chloride): | Of man-made fibers: | Other:\nOver 70 percent by weight of rubber or plastics"
+        },
+        {
+          "hs_code": "5903.10.18",
+          "description": "Other (229)",
+          "distance": 0.23761332035064697,
+          "document": "HS 5903.10.18\nChapter 59\nTextile fabrics impregnated, coated, covered or laminated with plastics, other than those of heading 5902: | With poly(vinyl chloride): | Of man-made fibers: | Fabrics specified in note 9 to section XI:\nOther (229)"
+        },
+        {
+          "hs_code": "5903.20.15",
+          "description": "Over 60 percent by weight of plastics",
+          "distance": 0.2589392066001892,
+          "document": "HS 5903.20.15\nChapter 59\nTextile fabrics impregnated, coated, covered or laminated with plastics, other than those of heading 5902: | With polyurethane: | Of man-made fibers: | Fabrics specified in note 9 to section XI:\nOver 60 percent by weight of plastics"
+        },
+        {
+          "hs_code": "5903.10.10",
+          "description": "Of cotton",
+          "distance": 0.24771350622177124,
+          "document": "HS 5903.10.10\nChapter 59\nTextile fabrics impregnated, coated, covered or laminated with plastics, other than those of heading 5902: | With poly(vinyl chloride):\nOf cotton"
+        }
+      ],
+      "precedent_hits": [
+        {
+          "hs_code_ruled": "5007",
+          "ruling_id": "SYN/AAR/2023/00214",
+          "product_description": "Handloom Kanjivaram silk saree with zari border, unstitched",
+          "document": "Handloom Kanjivaram silk saree with zari border, unstitched\nhandloom kanjivaram silk saree with zari border, unstitched\n5007\nSilk woven fabric saree length unstitched classified as silk fabric/not garment."
+        },
+        {
+          "hs_code_ruled": "5007",
+          "ruling_id": "SYN/AAR/2022/00194",
+          "product_description": "Handloom Kanjivaram silk saree with zari border, unstitched",
+          "document": "Handloom Kanjivaram silk saree with zari border, unstitched\nhandloom kanjivaram silk saree with zari border, unstitched\n5007\nSilk woven fabric saree length unstitched classified as silk fabric/not garment."
+        },
+        {
+          "hs_code_ruled": "5007",
+          "ruling_id": "SYN/AAR/2022/00164",
+          "product_description": "Handloom Kanjivaram silk saree with zari border, unstitched",
+          "document": "Handloom Kanjivaram silk saree with zari border, unstitched\nhandloom kanjivaram silk saree with zari border, unstitched\n5007\nSilk woven fabric saree length unstitched classified as silk fabric/not garment."
+        }
+      ]
+    },
+    {
+      "id": "atlas_train_05246",
+      "title": "What is the HTS US Code for Nitrocellulose grade C Type I, in primary form, from France?",
+      "tier": "atlas_france_origin",
+      "category": "general",
+      "india_specificity": null,
+      "expected_hs4": "3912",
+      "got_hs4": "2904",
+      "got_hs_full": "2904.20.40",
+      "match4": false,
+      "confidence": 0.95,
+      "confidence_label": "High confidence — Safe to ship",
+      "identity_step": "Product identified as: a type of explosive or propellant material, a nitrocellulose-based product used in various industrial applications",
+      "seconds": 8.28,
+      "error": null,
+      "notes": "ATLAS CBP CROSS ruling, france-origin (FR)",
+      "retrieved_hs_hits": [
+        {
+          "hs_code": "2904.99.30",
+          "description": "1-Bromo-2-nitrobenzene; 1,2-Dichloro-4-nitrobenzene and o-Fluoronitrobenzene",
+          "distance": 0.32605886459350586,
+          "document": "HS 2904.99.30\nChapter 29\nSulfonated, nitrated or nitrosated derivatives of hydrocarbons, whether or not halogenated: | Other: | Other:\n1-Bromo-2-nitrobenzene; 1,2-Dichloro-4-nitrobenzene and o-Fluoronitrobenzene"
+        },
+        {
+          "hs_code": "2904.20.40",
+          "description": "Products described in additional U.S. note 3 to section VI",
+          "distance": 0.32267701625823975,
+          "document": "HS 2904.20.40\nChapter 29\nSulfonated, nitrated or nitrosated derivatives of hydrocarbons, whether or not halogenated: | Derivatives containing only nitro or only nitroso groups: | Other: | Aromatic:\nProducts described in additional U.S. note 3 to section VI"
+        },
+        {
+          "hs_code": "2904.20.10",
+          "description": "p-Nitrotoluene",
+          "distance": 0.32538336515426636,
+          "document": "HS 2904.20.10\nChapter 29\nSulfonated, nitrated or nitrosated derivatives of hydrocarbons, whether or not halogenated: | Derivatives containing only nitro or only nitroso groups:\np-Nitrotoluene"
+        },
+        {
+          "hs_code": "2904.20.20",
+          "description": "Trinitrotoluene",
+          "distance": 0.32248854637145996,
+          "document": "HS 2904.20.20\nChapter 29\nSulfonated, nitrated or nitrosated derivatives of hydrocarbons, whether or not halogenated: | Derivatives containing only nitro or only nitroso groups:\nTrinitrotoluene"
+        },
+        {
+          "hs_code": "2904.20.15",
+          "description": "p-Nitro-o-xylene",
+          "distance": 0.3270384669303894,
+          "document": "HS 2904.20.15\nChapter 29\nSulfonated, nitrated or nitrosated derivatives of hydrocarbons, whether or not halogenated: | Derivatives containing only nitro or only nitroso groups:\np-Nitro-o-xylene"
+        },
+        {
+          "hs_code": "3912.20.00",
+          "description": "Cellulose nitrates (including collodions)",
+          "distance": 0.31930917501449585,
+          "document": "HS 3912.20.00\nChapter 39\nCellulose and its chemical derivatives, not elsewhere specified or included, in primary forms:\nCellulose nitrates (including collodions)"
+        }
+      ],
+      "precedent_hits": [
+        {
+          "hs_code_ruled": "5007",
+          "ruling_id": "SYN/AAR/2023/00214",
+          "product_description": "Handloom Kanjivaram silk saree with zari border, unstitched",
+          "document": "Handloom Kanjivaram silk saree with zari border, unstitched\nhandloom kanjivaram silk saree with zari border, unstitched\n5007\nSilk woven fabric saree length unstitched classified as silk fabric/not garment."
+        },
+        {
+          "hs_code_ruled": "5007",
+          "ruling_id": "SYN/AAR/2022/00164",
+          "product_description": "Handloom Kanjivaram silk saree with zari border, unstitched",
+          "document": "Handloom Kanjivaram silk saree with zari border, unstitched\nhandloom kanjivaram silk saree with zari border, unstitched\n5007\nSilk woven fabric saree length unstitched classified as silk fabric/not garment."
+        },
+        {
+          "hs_code_ruled": "5007",
+          "ruling_id": "SYN/AAR/2021/00134",
+          "product_description": "Handloom Kanjivaram silk saree with zari border, unstitched",
+          "document": "Handloom Kanjivaram silk saree with zari border, unstitched\nhandloom kanjivaram silk saree with zari border, unstitched\n5007\nSilk woven fabric saree length unstitched classified as silk fabric/not garment."
+        }
+      ]
+    },
+    {
+      "id": "atlas_train_09913",
+      "title": "What is the HTS US Code for wooden furniture, mirrors, and chalkboards from France?",
+      "tier": "atlas_france_origin",
+      "category": "wood_craft",
+      "india_specificity": null,
+      "expected_hs4": "9403",
+      "got_hs4": "9403",
+      "got_hs_full": "9403.30.80",
+      "match4": true,
+      "confidence": 0.95,
+      "confidence_label": "High confidence — Safe to ship",
+      "identity_step": "Product identified as: wooden furniture, mirrors, and chalkboards made from wood, used for decoration and functionality in homes and offices",
+      "seconds": 8.23,
+      "error": null,
+      "notes": "ATLAS CBP CROSS ruling, france-origin (FR)",
+      "retrieved_hs_hits": [
+        {
+          "hs_code": "4414.90.00",
+          "description": "Other",
+          "distance": 0.2648208737373352,
+          "document": "HS 4414.90.00\nChapter 44\nWooden frames for paintings, photographs, mirrors or similar objects:\nOther"
+        },
+        {
+          "hs_code": "4414.10.00",
+          "description": "Of tropical wood",
+          "distance": 0.2773226499557495,
+          "document": "HS 4414.10.00\nChapter 44\nWooden frames for paintings, photographs, mirrors or similar objects:\nOf tropical wood"
+        },
+        {
+          "hs_code": "9403.30.80",
+          "description": "Other",
+          "distance": 0.3150688409805298,
+          "document": "HS 9403.30.80\nChapter 94\nOther furniture and parts thereof: | Wooden furniture of a kind used in offices:\nOther\nNote 1: Furniture; bedding/mattresses; lamps; prefabricated buildings — 94.01 seats, 94.03 other furniture, 94.05 lighting.\nNote 2: Furniture for office/medical/school specified subheadings.\nNote 3: Parts of general use Note 2 to Section XV may affect clasps; furniture parts 94.06.\nNote 4: Jewelry box of wood is 44.20 (wood article) not 9403 unless constructed as furniture — small decorative caskets typically 44.20.\nExclusion: Toy furniture 95.03\nExclusion: Camping equip 42/63 depending\nExclusion: Antiques 97.06 if >100 years\nKey: 9403 furniture vs 4420 wooden boxes/caskets\nKey: Seat parts vs complete seat 94.01"
+        },
+        {
+          "hs_code": "9403.30.40",
+          "description": "Bent-wood furniture",
+          "distance": 0.31064361333847046,
+          "document": "HS 9403.30.40\nChapter 94\nOther furniture and parts thereof: | Wooden furniture of a kind used in offices:\nBent-wood furniture\nNote 1: Furniture; bedding/mattresses; lamps; prefabricated buildings — 94.01 seats, 94.03 other furniture, 94.05 lighting.\nNote 2: Furniture for office/medical/school specified subheadings.\nNote 3: Parts of general use Note 2 to Section XV may affect clasps; furniture parts 94.06.\nNote 4: Jewelry box of wood is 44.20 (wood article) not 9403 unless constructed as furniture — small decorative caskets typically 44.20.\nExclusion: Toy furniture 95.03\nExclusion: Camping equip 42/63 depending\nExclusion: Antiques 97.06 if >100 years\nKey: 9403 furniture vs 4420 wooden boxes/caskets\nKey: Seat parts vs complete seat 94.01"
+        },
+        {
+          "hs_code": "9403.40.40",
+          "description": "Bent-wood furniture",
+          "distance": 0.2971506714820862,
+          "document": "HS 9403.40.40\nChapter 94\nOther furniture and parts thereof: | Wooden furniture of a kind used in the kitchen:\nBent-wood furniture\nNote 1: Furniture; bedding/mattresses; lamps; prefabricated buildings — 94.01 seats, 94.03 other furniture, 94.05 lighting.\nNote 2: Furniture for office/medical/school specified subheadings.\nNote 3: Parts of general use Note 2 to Section XV may affect clasps; furniture parts 94.06.\nNote 4: Jewelry box of wood is 44.20 (wood article) not 9403 unless constructed as furniture — small decorative caskets typically 44.20.\nExclusion: Toy furniture 95.03\nExclusion: Camping equip 42/63 depending\nExclusion: Antiques 97.06 if >100 years\nKey: 9403 furniture vs 4420 wooden boxes/caskets\nKey: Seat parts vs complete seat 94.01"
+        },
+        {
+          "hs_code": "9403.40.60",
+          "description": "Designed for motor vehicle use",
+          "distance": 0.309650719165802,
+          "document": "HS 9403.40.60\nChapter 94\nOther furniture and parts thereof: | Wooden furniture of a kind used in the kitchen: | Other:\nDesigned for motor vehicle use\nNote 1: Furniture; bedding/mattresses; lamps; prefabricated buildings — 94.01 seats, 94.03 other furniture, 94.05 lighting.\nNote 2: Furniture for office/medical/school specified subheadings.\nNote 3: Parts of general use Note 2 to Section XV may affect clasps; furniture parts 94.06.\nNote 4: Jewelry box of wood is 44.20 (wood article) not 9403 unless constructed as furniture — small decorative caskets typically 44.20.\nExclusion: Toy furniture 95.03\nExclusion: Camping equip 42/63 depending\nExclusion: Antiques 97.06 if >100 years\nKey: 9403 furniture vs 4420 wooden boxes/caskets\nKey: Seat parts vs complete seat 94.01"
+        }
+      ],
+      "precedent_hits": [
+        {
+          "hs_code_ruled": "8306",
+          "ruling_id": "SYN/AAR/2023/00215",
+          "product_description": "Brass dokra figurine for table display, lost-wax cast",
+          "document": "Brass dokra figurine for table display, lost-wax cast\nbrass dokra figurine for table display, lost-wax cast\n8306\nBase metal small statuette / ornament for domestic use → base metal articles."
+        },
+        {
+          "hs_code_ruled": "8306",
+          "ruling_id": "SYN/AAR/2022/00205",
+          "product_description": "Brass dokra figurine for table display, lost-wax cast",
+          "document": "Brass dokra figurine for table display, lost-wax cast\nbrass dokra figurine for table display, lost-wax cast\n8306\nBase metal small statuette / ornament for domestic use → base metal articles."
+        },
+        {
+          "hs_code_ruled": "8306",
+          "ruling_id": "SYN/AAR/2022/00175",
+          "product_description": "Brass dokra figurine for table display, lost-wax cast",
+          "document": "Brass dokra figurine for table display, lost-wax cast\nbrass dokra figurine for table display, lost-wax cast\n8306\nBase metal small statuette / ornament for domestic use → base metal articles."
+        }
+      ]
+    },
+    {
+      "id": "atlas_train_00576",
+      "title": "What is the HTS US Code for Heparin HyperD 20(m, Heparin HyperD M, Blue Ceramic HyperD, Lysine Ceramic HyperD, and Methyl Ceramic HyperD chromatographic media, in bulk form, from France?",
+      "tier": "atlas_france_origin",
+      "category": "ceramic",
+      "india_specificity": null,
+      "expected_hs4": "3906",
+      "got_hs4": "3001",
+      "got_hs_full": "3001.20.00",
+      "match4": false,
+      "confidence": 0.95,
+      "confidence_label": "High confidence — Safe to ship",
+      "identity_step": "Product identified as: chromatographic media, a laboratory tool used for separating and analyzing substances, made from ceramic and heparin, used in bulk form for scientific research",
+      "seconds": 8.06,
+      "error": null,
+      "notes": "ATLAS CBP CROSS ruling, france-origin (FR)",
+      "retrieved_hs_hits": [
+        {
+          "hs_code": "3001.20.00",
+          "description": "Extracts of glands or other organs or of their secretions",
+          "distance": 0.2972191572189331,
+          "document": "HS 3001.20.00\nChapter 30\nGlands and other organs for organotherapeutic uses, dried, whether or not powdered; extracts of glands or other organs or of their secretions for organotherapeutic uses; heparin and its salts; other human or animal substances prepared for therapeutic or prophylactic uses, not elsewhere specified or included:\nExtracts of glands or other organs or of their secretions"
+        },
+        {
+          "hs_code": "3001.90.01",
+          "description": "Other",
+          "distance": 0.3033892512321472,
+          "document": "HS 3001.90.01\nChapter 30\nGlands and other organs for organotherapeutic uses, dried, whether or not powdered; extracts of glands or other organs or of their secretions for organotherapeutic uses; heparin and its salts; other human or animal substances prepared for therapeutic or prophylactic uses, not elsewhere specified or included:\nOther"
+        },
+        {
+          "hs_code": "3006.93.20",
+          "description": "Containing over 10 percent by dry weight of sugar",
+          "distance": 0.3237573504447937,
+          "document": "HS 3006.93.20\nChapter 30\nPharmaceutical goods specified in note 4 to this chapter: | Other: | Placebos and blinded (or double-blinded) clinical trial kits for a recognized clinical trial, put up in measured doses:\nContaining over 10 percent by dry weight of sugar"
+        },
+        {
+          "hs_code": "8112.21.00",
+          "description": "Unwrought; powders",
+          "distance": 0.327117383480072,
+          "document": "HS 8112.21.00\nChapter 81\nBeryllium, chromium, hafnium, rhenium, thallium, cadmium, germanium, vanadium, gallium, indium and niobium (columbium), and articles of these metals, including waste and scrap: | Chromium:\nUnwrought; powders"
+        },
+        {
+          "hs_code": "3006.93.60",
+          "description": "In liquid form for oral intake",
+          "distance": 0.3079785108566284,
+          "document": "HS 3006.93.60\nChapter 30\nPharmaceutical goods specified in note 4 to this chapter: | Other: | Placebos and blinded (or double-blinded) clinical trial kits for a recognized clinical trial, put up in measured doses:\nIn liquid form for oral intake"
+        },
+        {
+          "hs_code": "3504.00.50",
+          "description": "Other",
+          "distance": 0.33152151107788086,
+          "document": "HS 3504.00.50\nChapter 35\nPeptones and their derivatives; other protein substances and their derivatives, not elsewhere specified or included; hide powder, whether or not chromed:\nOther"
+        }
+      ],
+      "precedent_hits": [
+        {
+          "hs_code_ruled": "6907",
+          "ruling_id": "SYN/AAR/2023/00208",
+          "product_description": "Blue pottery decorative tile handicraft",
+          "document": "Blue pottery decorative tile handicraft\nblue pottery decorative tile handicraft\n6907\nCeramic finishing article for interior wall/floor ornamentation."
+        },
+        {
+          "hs_code_ruled": "6907",
+          "ruling_id": "SYN/AAR/2022/00198",
+          "product_description": "Blue pottery decorative tile handicraft",
+          "document": "Blue pottery decorative tile handicraft\nblue pottery decorative tile handicraft\n6907\nCeramic finishing article for interior wall/floor ornamentation."
+        },
+        {
+          "hs_code_ruled": "6907",
+          "ruling_id": "SYN/AAR/2022/00188",
+          "product_description": "Blue pottery decorative tile handicraft",
+          "document": "Blue pottery decorative tile handicraft\nblue pottery decorative tile handicraft\n6907\nCeramic finishing article for interior wall/floor ornamentation."
+        }
+      ]
+    },
+    {
+      "id": "atlas_train_01162",
+      "title": "What is the HTS US Code for Adjuvant Mixture (A 12127S) from France?",
+      "tier": "atlas_france_origin",
+      "category": "general",
+      "india_specificity": null,
+      "expected_hs4": "3402",
+      "got_hs4": "3004",
+      "got_hs_full": "3004.50.30",
+      "match4": false,
+      "confidence": 0.95,
+      "confidence_label": "High confidence — Safe to ship",
+      "identity_step": "Product identity unclear from title and web context — confidence will be capped.",
+      "seconds": 8.03,
+      "error": null,
+      "notes": "ATLAS CBP CROSS ruling, france-origin (FR)",
+      "retrieved_hs_hits": [
+        {
+          "hs_code": "3817.00.20",
+          "description": "Mixed alkylnaphthalenes",
+          "distance": 0.33214348554611206,
+          "document": "HS 3817.00.20\nChapter 38\nMixed alkylbenzenes and mixed alkylnaphthalenes, other than those of heading 2707 or 2902:\nMixed alkylnaphthalenes"
+        },
+        {
+          "hs_code": "3004.50.30",
+          "description": "Vitamin E",
+          "distance": 0.3371708393096924,
+          "document": "HS 3004.50.30\nChapter 30\nMedicaments (excluding goods of heading 3002, 3005 or 3006) consisting of mixed or unmixed products for therapeutic or prophylactic uses, put up in measured doses (including those in the form of transdermal administration systems) or in forms or packings for retail sale: | Other, containing vitamins or other products of heading 2936: | Containing vitamins synthesized wholly or in part from aromatic or modified aromatic industrial organic compounds:\nVitamin E"
+        },
+        {
+          "hs_code": "2913.00.50",
+          "description": "Other",
+          "distance": 0.3360974192619324,
+          "document": "HS 2913.00.50\nChapter 29\nHalogenated, sulfonated, nitrated or nitrosated derivatives of products of heading 2912:\nOther"
+        },
+        {
+          "hs_code": "3004.32.00",
+          "description": "Containing corticosteroid hormones, their derivatives or structural analogues",
+          "distance": 0.3440479040145874,
+          "document": "HS 3004.32.00\nChapter 30\nMedicaments (excluding goods of heading 3002, 3005 or 3006) consisting of mixed or unmixed products for therapeutic or prophylactic uses, put up in measured doses (including those in the form of transdermal administration systems) or in forms or packings for retail sale: | Other, containing hormones or other products of heading 2937:\nContaining corticosteroid hormones, their derivatives or structural analogues"
+        },
+        {
+          "hs_code": "3004.50.20",
+          "description": "Vitamin B12",
+          "distance": 0.33426618576049805,
+          "document": "HS 3004.50.20\nChapter 30\nMedicaments (excluding goods of heading 3002, 3005 or 3006) consisting of mixed or unmixed products for therapeutic or prophylactic uses, put up in measured doses (including those in the form of transdermal administration systems) or in forms or packings for retail sale: | Other, containing vitamins or other products of heading 2936: | Containing vitamins synthesized wholly or in part from aromatic or modified aromatic industrial organic compounds:\nVitamin B12"
+        },
+        {
+          "hs_code": "2913.00.40",
+          "description": "Other",
+          "distance": 0.33514559268951416,
+          "document": "HS 2913.00.40\nChapter 29\nHalogenated, sulfonated, nitrated or nitrosated derivatives of products of heading 2912: | Aromatic:\nOther"
+        }
+      ],
+      "precedent_hits": [
+        {
+          "hs_code_ruled": "1211.90",
+          "ruling_id": "SYN/AAR/2023/00222",
+          "product_description": "neem datun — neem twig used as natural toothbrush; raw or minimally processed branch of Azadirachta indica for traditional Indian oral hygiene. IMPORTANT: This ruling applies ONLY to raw unprocessed neem twigs used as toothbrushes (datun). It does NOT apply to manufactured products made from neem wood such as combs, utensils, or furniture.",
+          "document": "neem datun — neem twig used as natural toothbrush; raw or minimally processed branch of Azadirachta indica for traditional Indian oral hygiene\nneem datun twig natural toothbrush azadirachta indica oral hygiene\nIMPORTANT: This ruling applies ONLY to raw unprocessed neem twigs used as toothbrushes (datun). It does NOT apply to manufactured products made from neem wood such as combs, utensils, or furniture.\nnot_applicable_to: neem wood comb, neem wood products, manufactured neem goods\n1211.90\nRaw plant material with medicinal/pharmaceutical use. Heading 1211 covers plants and parts used primarily in pharmacy, perfumery, insecticide, etc. Not a manufactured dental product (3306 requires processing/formulation).\nnot_applicable_to: neem wood comb, neem wood products, manufactured neem goods"
+        },
+        {
+          "hs_code_ruled": "0902.10",
+          "ruling_id": "SYN/AAR/2022/00181",
+          "product_description": "Darjeeling first flush green tea loose leaf, Camellia sinensis, retail pack",
+          "document": "Darjeeling first flush green tea loose leaf, Camellia sinensis, retail pack\ndarjeeling first flush green tea loose leaf, camellia sinensis, retail pack\n0902.10\nProduct is green tea (not fermented) of Camellia sinensis in small retail packing → 0902."
+        },
+        {
+          "hs_code_ruled": "0902.10",
+          "ruling_id": "SYN/AAR/2022/00161",
+          "product_description": "Darjeeling first flush green tea loose leaf, Camellia sinensis, retail pack",
+          "document": "Darjeeling first flush green tea loose leaf, Camellia sinensis, retail pack\ndarjeeling first flush green tea loose leaf, camellia sinensis, retail pack\n0902.10\nProduct is green tea (not fermented) of Camellia sinensis in small retail packing → 0902."
+        }
+      ]
+    },
+    {
+      "id": "atlas_train_08033",
+      "title": "What is the HTS US Code for printed polyethylene film from France?",
+      "tier": "atlas_france_origin",
+      "category": "general",
+      "india_specificity": null,
+      "expected_hs4": "3926",
+      "got_hs4": "3901",
+      "got_hs_full": "3901.20.50",
+      "match4": false,
+      "confidence": 0.95,
+      "confidence_label": "High confidence — Safe to ship",
+      "identity_step": "Product identified as: printed polyethylene film, a type of plastic packaging material",
+      "seconds": 8.33,
+      "error": null,
+      "notes": "ATLAS CBP CROSS ruling, france-origin (FR)",
+      "retrieved_hs_hits": [
+        {
+          "hs_code": "3901.20.50",
+          "description": "Other",
+          "distance": 0.322783887386322,
+          "document": "HS 3901.20.50\nChapter 39\nPolymers of ethylene, in primary forms: | Polyethylene having a specific gravity of 0.94 or more:\nOther"
+        },
+        {
+          "hs_code": "3901.10.50",
+          "description": "Other",
+          "distance": 0.3238856792449951,
+          "document": "HS 3901.10.50\nChapter 39\nPolymers of ethylene, in primary forms: | Polyethylene having a specific gravity of less than 0.94:\nOther"
+        },
+        {
+          "hs_code": "3902.20.10",
+          "description": "Elastomeric",
+          "distance": 0.3193258047103882,
+          "document": "HS 3902.20.10\nChapter 39\nPolymers of propylene or of other olefins, in primary forms: | Polyisobutylene:\nElastomeric"
+        },
+        {
+          "hs_code": "3902.20.50",
+          "description": "Other",
+          "distance": 0.3216550946235657,
+          "document": "HS 3902.20.50\nChapter 39\nPolymers of propylene or of other olefins, in primary forms: | Polyisobutylene:\nOther"
+        },
+        {
+          "hs_code": "3902.10.00",
+          "description": "Polypropylene",
+          "distance": 0.3079250454902649,
+          "document": "HS 3902.10.00\nChapter 39\nPolymers of propylene or of other olefins, in primary forms:\nPolypropylene"
+        },
+        {
+          "hs_code": "3921.13.19",
+          "description": "Other",
+          "distance": 0.31487882137298584,
+          "document": "HS 3921.13.19\nChapter 39\nOther plates, sheets, film, foil and strip, of plastics: | Cellular: | Of polyurethanes: | Combined with textile materials:\nOther"
+        }
+      ],
+      "precedent_hits": [
+        {
+          "hs_code_ruled": "8306",
+          "ruling_id": "SYN/AAR/2022/00195",
+          "product_description": "Brass dokra figurine for table display, lost-wax cast",
+          "document": "Brass dokra figurine for table display, lost-wax cast\nbrass dokra figurine for table display, lost-wax cast\n8306\nBase metal small statuette / ornament for domestic use → base metal articles."
+        },
+        {
+          "hs_code_ruled": "8306",
+          "ruling_id": "SYN/AAR/2022/00185",
+          "product_description": "Brass dokra figurine for table display, lost-wax cast",
+          "document": "Brass dokra figurine for table display, lost-wax cast\nbrass dokra figurine for table display, lost-wax cast\n8306\nBase metal small statuette / ornament for domestic use → base metal articles."
+        },
+        {
+          "hs_code_ruled": "8306",
+          "ruling_id": "SYN/AAR/2021/00155",
+          "product_description": "Brass dokra figurine for table display, lost-wax cast",
+          "document": "Brass dokra figurine for table display, lost-wax cast\nbrass dokra figurine for table display, lost-wax cast\n8306\nBase metal small statuette / ornament for domestic use → base metal articles."
+        }
+      ]
+    },
+    {
+      "id": "atlas_train_02091",
+      "title": "What is the HTS US Code for prepared mustard in glass and ceramic containers from France and Germany?",
+      "tier": "atlas_france_origin",
+      "category": "ceramic",
+      "india_specificity": null,
+      "expected_hs4": "7010",
+      "got_hs4": "2103",
+      "got_hs_full": "2103.30.40",
+      "match4": false,
+      "confidence": 0.95,
+      "confidence_label": "High confidence — Safe to ship",
+      "identity_step": "Product identified as: prepared mustard in glass and ceramic containers",
+      "seconds": 7.66,
+      "error": null,
+      "notes": "ATLAS CBP CROSS ruling, france-origin (FR)",
+      "retrieved_hs_hits": [
+        {
+          "hs_code": "2103.30.40",
+          "description": "Prepared mustard",
+          "distance": 0.26415348052978516,
+          "document": "HS 2103.30.40\nChapter 21\nSauces and preparations therefore; mixed condiments and mixed seasonings; mustard flour and meal and prepared mustard: | Mustard flour and meal and prepared mustard:\nPrepared mustard"
+        },
+        {
+          "hs_code": "2103.90.74",
+          "description": "Described in additional U.S. note 4 to this chapter and entered pursuant to its provisions",
+          "distance": 0.2755795121192932,
+          "document": "HS 2103.90.74\nChapter 21\nSauces and preparations therefore; mixed condiments and mixed seasonings; mustard flour and meal and prepared mustard: | Other: | Other: | Mixed condiments and mixed seasonings: | Mixed condiments and mixed seasonings described in additional U.S. note 3 to this chapter:\nDescribed in additional U.S. note 4 to this chapter and entered pursuant to its provisions"
+        },
+        {
+          "hs_code": "2103.30.20",
+          "description": "Mustard flour and meal",
+          "distance": 0.2703104615211487,
+          "document": "HS 2103.30.20\nChapter 21\nSauces and preparations therefore; mixed condiments and mixed seasonings; mustard flour and meal and prepared mustard: | Mustard flour and meal and prepared mustard:\nMustard flour and meal"
+        },
+        {
+          "hs_code": "2103.90.78",
+          "description": "Other",
+          "distance": 0.28704214096069336,
+          "document": "HS 2103.90.78\nChapter 21\nSauces and preparations therefore; mixed condiments and mixed seasonings; mustard flour and meal and prepared mustard: | Other: | Other: | Mixed condiments and mixed seasonings: | Mixed condiments and mixed seasonings described in additional U.S. note 3 to this chapter:\nOther"
+        },
+        {
+          "hs_code": "2103.90.72",
+          "description": "Described in general note 15 of the tariff schedule and entered pursuant to its provisions",
+          "distance": 0.27187657356262207,
+          "document": "HS 2103.90.72\nChapter 21\nSauces and preparations therefore; mixed condiments and mixed seasonings; mustard flour and meal and prepared mustard: | Other: | Other: | Mixed condiments and mixed seasonings: | Mixed condiments and mixed seasonings described in additional U.S. note 3 to this chapter:\nDescribed in general note 15 of the tariff schedule and entered pursuant to its provisions"
+        },
+        {
+          "hs_code": "2103.90.90",
+          "description": "Other",
+          "distance": 0.27152764797210693,
+          "document": "HS 2103.90.90\nChapter 21\nSauces and preparations therefore; mixed condiments and mixed seasonings; mustard flour and meal and prepared mustard: | Other: | Other:\nOther"
+        }
+      ],
+      "precedent_hits": [
+        {
+          "hs_code_ruled": "1905.90",
+          "ruling_id": "SYN/AAR/2023/00221",
+          "product_description": "nalgonda gegulu — traditional fried chickpea flour snack from Nalgonda district, Telangana; jantikalu/chakralu variants; savory extruded snack from besan (chickpea flour), rice flour, spices",
+          "document": "nalgonda gegulu — traditional fried chickpea flour snack from Nalgonda district, Telangana; jantikalu/chakralu variants; savory extruded snack from besan (chickpea flour), rice flour, spices\nnalgonda gegulu gegulu telangana snack besan chickpea flour fried snack prepared food bakers wares 1905 food preparation chickpea\n1905.90\nPrepared food from cereal/flour, baked or fried. Chapter 19 covers preparations of flour/starch (bakers' wares — other). Not raw ingredient (Ch.11), not preserved vegetable (Ch.20). GRI: classify by preparation and primary ingredient.\ngegulu nalgonda gegulu telangana snack chickpea snack besan snack rice flour snack"
+        },
+        {
+          "hs_code_ruled": "8306",
+          "ruling_id": "SYN/AAR/2022/00205",
+          "product_description": "Brass dokra figurine for table display, lost-wax cast",
+          "document": "Brass dokra figurine for table display, lost-wax cast\nbrass dokra figurine for table display, lost-wax cast\n8306\nBase metal small statuette / ornament for domestic use → base metal articles."
+        },
+        {
+          "hs_code_ruled": "8306",
+          "ruling_id": "SYN/AAR/2022/00185",
+          "product_description": "Brass dokra figurine for table display, lost-wax cast",
+          "document": "Brass dokra figurine for table display, lost-wax cast\nbrass dokra figurine for table display, lost-wax cast\n8306\nBase metal small statuette / ornament for domestic use → base metal articles."
+        }
+      ]
+    },
+    {
+      "id": "atlas_train_00125",
+      "title": "What is the HTS US Code for R-Mecamylamine salt and S-Mecamylamine salt from Italy and Phthaladine acetic acid from France?",
+      "tier": "atlas_france_origin",
+      "category": "general",
+      "india_specificity": null,
+      "expected_hs4": "2932",
+      "got_hs4": "2921",
+      "got_hs_full": "2921.44.70",
+      "match4": false,
+      "confidence": 0.95,
+      "confidence_label": "High confidence — Safe to ship",
+      "identity_step": "Product identified as: R-Mecamylamine salt and S-Mecamylamine salt from Italy and Phthaladine acetic acid from France are pharmaceutical compounds used as intermediates or active ingredients in the production of medications.",
+      "seconds": 7.84,
+      "error": null,
+      "notes": "ATLAS CBP CROSS ruling, france-origin (FR)",
+      "retrieved_hs_hits": [
+        {
+          "hs_code": "2921.44.20",
+          "description": "Products described in additional U.S. note 3 to section VI",
+          "distance": 0.3072974681854248,
+          "document": "HS 2921.44.20\nChapter 29\nAmine-function compounds | Aromatic monoamines and their derivatives; salts thereof: | Diphenylamine and its derivatives; salts thereof: | Other:\nProducts described in additional U.S. note 3 to section VI"
+        },
+        {
+          "hs_code": "2921.44.05",
+          "description": "4,4'-Bis (α,α-dimethylbenzyl) diphenylamine; andN-Nitrosodiphenylamine",
+          "distance": 0.32544583082199097,
+          "document": "HS 2921.44.05\nChapter 29\nAmine-function compounds | Aromatic monoamines and their derivatives; salts thereof: | Diphenylamine and its derivatives; salts thereof:\n4,4'-Bis (α,α-dimethylbenzyl) diphenylamine; andN-Nitrosodiphenylamine"
+        },
+        {
+          "hs_code": "2921.44.10",
+          "description": "Nitrodiphenylamine",
+          "distance": 0.3276628851890564,
+          "document": "HS 2921.44.10\nChapter 29\nAmine-function compounds | Aromatic monoamines and their derivatives; salts thereof: | Diphenylamine and its derivatives; salts thereof:\nNitrodiphenylamine"
+        },
+        {
+          "hs_code": "2921.46.00",
+          "description": "Amfetamine (INN), benzfetamine (INN), dexamfetamine (INN), etilamfetamine (INN), fencamfamin (INN), lefetamine (INN), levamfetamine (INN), mefenorex (INN) and phentermine (INN); salts thereof",
+          "distance": 0.3134297728538513,
+          "document": "HS 2921.46.00\nChapter 29\nAmine-function compounds | Aromatic monoamines and their derivatives; salts thereof:\nAmfetamine (INN), benzfetamine (INN), dexamfetamine (INN), etilamfetamine (INN), fencamfamin (INN), lefetamine (INN), levamfetamine (INN), mefenorex (INN) and phentermine (INN); salts thereof"
+        },
+        {
+          "hs_code": "2921.44.70",
+          "description": "Other",
+          "distance": 0.32670557498931885,
+          "document": "HS 2921.44.70\nChapter 29\nAmine-function compounds | Aromatic monoamines and their derivatives; salts thereof: | Diphenylamine and its derivatives; salts thereof: | Other:\nOther"
+        },
+        {
+          "hs_code": "2921.49.10",
+          "description": "4-Amino-2-stilbenesulfonic acid and its salts;p-Ethylaniline; 2,4,6-Trimethylaniline (Mesidine); 2,3-Xylidine; 2,4-Xylidine; 2,5-Xylidine; and 3,4-Xylidine",
+          "distance": 0.3069252371788025,
+          "document": "HS 2921.49.10\nChapter 29\nAmine-function compounds | Aromatic monoamines and their derivatives; salts thereof: | Other:\n4-Amino-2-stilbenesulfonic acid and its salts;p-Ethylaniline; 2,4,6-Trimethylaniline (Mesidine); 2,3-Xylidine; 2,4-Xylidine; 2,5-Xylidine; and 3,4-Xylidine"
+        }
+      ],
+      "precedent_hits": [
+        {
+          "hs_code_ruled": "0902.10",
+          "ruling_id": "SYN/AAR/2022/00191",
+          "product_description": "Darjeeling first flush green tea loose leaf, Camellia sinensis, retail pack",
+          "document": "Darjeeling first flush green tea loose leaf, Camellia sinensis, retail pack\ndarjeeling first flush green tea loose leaf, camellia sinensis, retail pack\n0902.10\nProduct is green tea (not fermented) of Camellia sinensis in small retail packing → 0902."
+        },
+        {
+          "hs_code_ruled": "0902.10",
+          "ruling_id": "SYN/AAR/2022/00181",
+          "product_description": "Darjeeling first flush green tea loose leaf, Camellia sinensis, retail pack",
+          "document": "Darjeeling first flush green tea loose leaf, Camellia sinensis, retail pack\ndarjeeling first flush green tea loose leaf, camellia sinensis, retail pack\n0902.10\nProduct is green tea (not fermented) of Camellia sinensis in small retail packing → 0902."
+        },
+        {
+          "hs_code_ruled": "0902.10",
+          "ruling_id": "SYN/AAR/2021/00121",
+          "product_description": "Darjeeling first flush green tea loose leaf, Camellia sinensis, retail pack",
+          "document": "Darjeeling first flush green tea loose leaf, Camellia sinensis, retail pack\ndarjeeling first flush green tea loose leaf, camellia sinensis, retail pack\n0902.10\nProduct is green tea (not fermented) of Camellia sinensis in small retail packing → 0902."
+        }
+      ]
+    },
+    {
+      "id": "atlas_train_07870",
+      "title": "What is the HTS US Code for automatic welding units and welding heads from France?",
+      "tier": "atlas_france_origin",
+      "category": "general",
+      "india_specificity": null,
+      "expected_hs4": "8515",
+      "got_hs4": "8302",
+      "got_hs_full": "8302.60.30",
+      "match4": false,
+      "confidence": 0.95,
+      "confidence_label": "High confidence — Safe to ship",
+      "identity_step": "Product identified as: automatic welding units and welding heads, industrial machinery from France",
+      "seconds": 8.93,
+      "error": null,
+      "notes": "ATLAS CBP CROSS ruling, france-origin (FR)",
+      "retrieved_hs_hits": [
+        {
+          "hs_code": "8311.20.00",
+          "description": "Cored wire of base metal, for electric arc-welding",
+          "distance": 0.32714033126831055,
+          "document": "HS 8311.20.00\nChapter 83\nWire, rods, tubes, plates, electrodes and similar products of base metal or of metal carbides, coated or cored with flux material, of a kind used for soldering, brazing, welding or deposition of metal or of metal carbides; wire and rods, of agglomerated base metal powder, used for metal spraying; base metal parts thereof:\nCored wire of base metal, for electric arc-welding\nNote 1: Miscellaneous articles of base metal — office/stationery 83.05, bells/gongs 83.06, fittings 83.02, etc.\nNote 2: 83.06 statuettes and ornamental articles of base metal (not toys 95).\nNote 3: Clasps, frames, base metal parts 83.08.\nNote 4: Flexible tubing 83.07; armoured tubing may differ.\nExclusion: Chapter 82 hand tools\nExclusion: Chapter 94 furniture of base metal\nExclusion: Coins/medals specific headings\nKey: 8306 ornamental vs 7323 iron/steel household\nKey: 8306 vs 8301 locks — function"
+        },
+        {
+          "hs_code": "8302.60.30",
+          "description": "Automatic door closers",
+          "distance": 0.31931185722351074,
+          "document": "HS 8302.60.30\nChapter 83\nBase metal mountings, fittings and similar articles suitable for furniture, doors, staircases, windows, blinds, coachwork, saddlery, trunks, chests, caskets or the like; base metal hat racks, hat-pegs, brackets and similar fixtures; castors with mountings of base metal; automatic door closers of base metal; and base metal parts thereof: | Automatic door closers, and parts thereof:\nAutomatic door closers\nNote 1: Miscellaneous articles of base metal — office/stationery 83.05, bells/gongs 83.06, fittings 83.02, etc.\nNote 2: 83.06 statuettes and ornamental articles of base metal (not toys 95).\nNote 3: Clasps, frames, base metal parts 83.08.\nNote 4: Flexible tubing 83.07; armoured tubing may differ.\nExclusion: Chapter 82 hand tools\nExclusion: Chapter 94 furniture of base metal\nExclusion: Coins/medals specific headings\nKey: 8306 ornamental vs 7323 iron/steel household\nKey: 8306 vs 8301 locks — function"
+        },
+        {
+          "hs_code": "8311.90.00",
+          "description": "Other",
+          "distance": 0.322687566280365,
+          "document": "HS 8311.90.00\nChapter 83\nWire, rods, tubes, plates, electrodes and similar products of base metal or of metal carbides, coated or cored with flux material, of a kind used for soldering, brazing, welding or deposition of metal or of metal carbides; wire and rods, of agglomerated base metal powder, used for metal spraying; base metal parts thereof:\nOther\nNote 1: Miscellaneous articles of base metal — office/stationery 83.05, bells/gongs 83.06, fittings 83.02, etc.\nNote 2: 83.06 statuettes and ornamental articles of base metal (not toys 95).\nNote 3: Clasps, frames, base metal parts 83.08.\nNote 4: Flexible tubing 83.07; armoured tubing may differ.\nExclusion: Chapter 82 hand tools\nExclusion: Chapter 94 furniture of base metal\nExclusion: Coins/medals specific headings\nKey: 8306 ornamental vs 7323 iron/steel household\nKey: 8306 vs 8301 locks — function"
+        },
+        {
+          "hs_code": "8302.60.90",
+          "description": "Parts",
+          "distance": 0.3207542300224304,
+          "document": "HS 8302.60.90\nChapter 83\nBase metal mountings, fittings and similar articles suitable for furniture, doors, staircases, windows, blinds, coachwork, saddlery, trunks, chests, caskets or the like; base metal hat racks, hat-pegs, brackets and similar fixtures; castors with mountings of base metal; automatic door closers of base metal; and base metal parts thereof: | Automatic door closers, and parts thereof:\nParts\nNote 1: Miscellaneous articles of base metal — office/stationery 83.05, bells/gongs 83.06, fittings 83.02, etc.\nNote 2: 83.06 statuettes and ornamental articles of base metal (not toys 95).\nNote 3: Clasps, frames, base metal parts 83.08.\nNote 4: Flexible tubing 83.07; armoured tubing may differ.\nExclusion: Chapter 82 hand tools\nExclusion: Chapter 94 furniture of base metal\nExclusion: Coins/medals specific headings\nKey: 8306 ornamental vs 7323 iron/steel household\nKey: 8306 vs 8301 locks — function"
+        },
+        {
+          "hs_code": "8302.10.30",
+          "description": "Designed for motor vehicles",
+          "distance": 0.3164106607437134,
+          "document": "HS 8302.10.30\nChapter 83\nBase metal mountings, fittings and similar articles suitable for furniture, doors, staircases, windows, blinds, coachwork, saddlery, trunks, chests, caskets or the like; base metal hat racks, hat-pegs, brackets and similar fixtures; castors with mountings of base metal; automatic door closers of base metal; and base metal parts thereof: | Hinges, and parts thereof: | Of iron or steel, of aluminum or of zinc:\nDesigned for motor vehicles\nNote 1: Miscellaneous articles of base metal — office/stationery 83.05, bells/gongs 83.06, fittings 83.02, etc.\nNote 2: 83.06 statuettes and ornamental articles of base metal (not toys 95).\nNote 3: Clasps, frames, base metal parts 83.08.\nNote 4: Flexible tubing 83.07; armoured tubing may differ.\nExclusion: Chapter 82 hand tools\nExclusion: Chapter 94 furniture of base metal\nExclusion: Coins/medals specific headings\nKey: 8306 ornamental vs 7323 iron/steel household\nKey: 8306 vs 8301 locks — function"
+        },
+        {
+          "hs_code": "7605.29.00",
+          "description": "Other",
+          "distance": 0.32752472162246704,
+          "document": "HS 7605.29.00\nChapter 76\nAluminum wire: | Of aluminum alloys:\nOther"
+        }
+      ],
+      "precedent_hits": [
+        {
+          "hs_code_ruled": "8306",
+          "ruling_id": "SYN/AAR/2022/00165",
+          "product_description": "Brass dokra figurine for table display, lost-wax cast",
+          "document": "Brass dokra figurine for table display, lost-wax cast\nbrass dokra figurine for table display, lost-wax cast\n8306\nBase metal small statuette / ornament for domestic use → base metal articles."
+        },
+        {
+          "hs_code_ruled": "8306",
+          "ruling_id": "SYN/AAR/2021/00155",
+          "product_description": "Brass dokra figurine for table display, lost-wax cast",
+          "document": "Brass dokra figurine for table display, lost-wax cast\nbrass dokra figurine for table display, lost-wax cast\n8306\nBase metal small statuette / ornament for domestic use → base metal articles."
+        },
+        {
+          "hs_code_ruled": "8306",
+          "ruling_id": "SYN/AAR/2021/00135",
+          "product_description": "Brass dokra figurine for table display, lost-wax cast",
+          "document": "Brass dokra figurine for table display, lost-wax cast\nbrass dokra figurine for table display, lost-wax cast\n8306\nBase metal small statuette / ornament for domestic use → base metal articles."
+        }
+      ]
+    },
+    {
+      "id": "atlas_train_03796",
+      "title": "What is the HTS US Code for L-Lysine Hydrochloride, feed grade, CAS 627-27-2 from France?",
+      "tier": "atlas_france_origin",
+      "category": "general",
+      "india_specificity": null,
+      "expected_hs4": "2922",
+      "got_hs4": "2309",
+      "got_hs_full": "2309.90.44",
+      "match4": false,
+      "confidence": 0.95,
+      "confidence_label": "High confidence — Safe to ship",
+      "identity_step": "Product identified as: L-Lysine Hydrochloride, a feed supplement used in animal nutrition",
+      "seconds": 7.94,
+      "error": null,
+      "notes": "ATLAS CBP CROSS ruling, france-origin (FR)",
+      "retrieved_hs_hits": [
+        {
+          "hs_code": "2806.10.00",
+          "description": "Hydrogen chloride (Hydrochloric acid)",
+          "distance": 0.323286235332489,
+          "document": "HS 2806.10.00\nChapter 28\nHydrogen chloride (Hydrochloric acid); chlorosulfuric acid:\nHydrogen chloride (Hydrochloric acid)"
+        },
+        {
+          "hs_code": "2806.20.00",
+          "description": "Chlorosulfuric acid",
+          "distance": 0.30291610956192017,
+          "document": "HS 2806.20.00\nChapter 28\nHydrogen chloride (Hydrochloric acid); chlorosulfuric acid:\nChlorosulfuric acid"
+        },
+        {
+          "hs_code": "2309.90.24",
+          "description": "Described in additional U.S. note 2 to this chapter and entered pursuant to its provisions",
+          "distance": 0.3199053406715393,
+          "document": "HS 2309.90.24\nChapter 23\nPreparations of a kind used in animal feeding: | Other: | Other: | Animal feeds containing milk or milk derivatives: | Containing over 10 percent by weight of milk solids:\nDescribed in additional U.S. note 2 to this chapter and entered pursuant to its provisions"
+        },
+        {
+          "hs_code": "2309.90.44",
+          "description": "Described in additional U.S. note 2 to this chapter and entered pursuant to its provisions",
+          "distance": 0.3190211057662964,
+          "document": "HS 2309.90.44\nChapter 23\nPreparations of a kind used in animal feeding: | Other: | Other: | Animal feeds containing milk or milk derivatives: | Other:\nDescribed in additional U.S. note 2 to this chapter and entered pursuant to its provisions"
+        },
+        {
+          "hs_code": "2309.90.22",
+          "description": "Described in general note 15 of the tariff schedule and entered pursuant to its provisions",
+          "distance": 0.31430959701538086,
+          "document": "HS 2309.90.22\nChapter 23\nPreparations of a kind used in animal feeding: | Other: | Other: | Animal feeds containing milk or milk derivatives: | Containing over 10 percent by weight of milk solids:\nDescribed in general note 15 of the tariff schedule and entered pursuant to its provisions"
+        },
+        {
+          "hs_code": "2309.90.48",
+          "description": "Other",
+          "distance": 0.32518792152404785,
+          "document": "HS 2309.90.48\nChapter 23\nPreparations of a kind used in animal feeding: | Other: | Other: | Animal feeds containing milk or milk derivatives: | Other:\nOther"
+        }
+      ],
+      "precedent_hits": [
+        {
+          "hs_code_ruled": "7117",
+          "ruling_id": "SYN/AAR/2023/00216",
+          "product_description": "Lac bangles set fashion jewellery non-precious metal",
+          "document": "Lac bangles set fashion jewellery non-precious metal\nlac bangles set fashion jewellery non-precious metal\n7117\nImitation jewellery of lac/resin, not precious metal Ch.71 fine jewellery."
+        },
+        {
+          "hs_code_ruled": "7117",
+          "ruling_id": "SYN/AAR/2022/00206",
+          "product_description": "Lac bangles set fashion jewellery non-precious metal",
+          "document": "Lac bangles set fashion jewellery non-precious metal\nlac bangles set fashion jewellery non-precious metal\n7117\nImitation jewellery of lac/resin, not precious metal Ch.71 fine jewellery."
+        },
+        {
+          "hs_code_ruled": "7117",
+          "ruling_id": "SYN/AAR/2022/00186",
+          "product_description": "Lac bangles set fashion jewellery non-precious metal",
+          "document": "Lac bangles set fashion jewellery non-precious metal\nlac bangles set fashion jewellery non-precious metal\n7117\nImitation jewellery of lac/resin, not precious metal Ch.71 fine jewellery."
+        }
+      ]
+    },
+    {
+      "id": "atlas_train_14481",
+      "title": "What is the HTS US Code for various DEAE-, CM- and SP-Trisacryl; DEAE-, CM- and SP-Spherodex; and Ultrogel-A and -AcA filtration gels from France?",
+      "tier": "atlas_france_origin",
+      "category": "general",
+      "india_specificity": null,
+      "expected_hs4": "3914",
+      "got_hs4": "3914",
+      "got_hs_full": "3914.00.20",
+      "match4": true,
+      "confidence": 0.95,
+      "confidence_label": "High confidence — Safe to ship",
+      "identity_step": "Product identified as: ion exchange and filtration gels used in laboratory and scientific applications",
+      "seconds": 9.96,
+      "error": null,
+      "notes": "ATLAS CBP CROSS ruling, france-origin (FR)",
+      "retrieved_hs_hits": [
+        {
+          "hs_code": "3914.00.20",
+          "description": "Cross-linked polyvinylbenzyltrimethylammonium chloride (Cholestyramine resin USP)",
+          "distance": 0.2901611924171448,
+          "document": "HS 3914.00.20\nChapter 39\nIon-exchangers based on polymers of headings 3901 to 3913, in primary forms:\nCross-linked polyvinylbenzyltrimethylammonium chloride (Cholestyramine resin USP)"
+        },
+        {
+          "hs_code": "2931.20.00",
+          "description": "Tributyltin compounds",
+          "distance": 0.35372889041900635,
+          "document": "HS 2931.20.00\nChapter 29\nOther organo-inorganic compounds:\nTributyltin compounds"
+        },
+        {
+          "hs_code": "3006.70.00",
+          "description": "Gel preparations designed to be used in human or veterinary medicine as a lubricant for parts of the body for surgical operations or physical examinations or as a coupling agent between the body and medical instruments",
+          "distance": 0.3422427177429199,
+          "document": "HS 3006.70.00\nChapter 30\nPharmaceutical goods specified in note 4 to this chapter:\nGel preparations designed to be used in human or veterinary medicine as a lubricant for parts of the body for surgical operations or physical examinations or as a coupling agent between the body and medical instruments"
+        },
+        {
+          "hs_code": "3206.42.00",
+          "description": "Lithopone and other pigments and preparations based on zinc sulfide",
+          "distance": 0.3566414713859558,
+          "document": "HS 3206.42.00\nChapter 32\nOther coloring matter; preparations as specified in note 3 to this chapter, other than those of heading 3203, 3204 or 3205; inorganic products of a kind used as luminophores, whether or not chemically defined: | Other coloring matter and other preparations:\nLithopone and other pigments and preparations based on zinc sulfide"
+        },
+        {
+          "hs_code": "2817.00.00",
+          "description": "Zinc oxide; zinc peroxide",
+          "distance": 0.36631959676742554,
+          "document": "HS 2817.00.00\nChapter 28\n\nZinc oxide; zinc peroxide"
+        },
+        {
+          "hs_code": "3206.20.00",
+          "description": "Pigments and preparations based on chromium compounds",
+          "distance": 0.3569742441177368,
+          "document": "HS 3206.20.00\nChapter 32\nOther coloring matter; preparations as specified in note 3 to this chapter, other than those of heading 3203, 3204 or 3205; inorganic products of a kind used as luminophores, whether or not chemically defined:\nPigments and preparations based on chromium compounds"
+        }
+      ],
+      "precedent_hits": [
+        {
+          "hs_code_ruled": "8306",
+          "ruling_id": "SYN/AAR/2023/00215",
+          "product_description": "Brass dokra figurine for table display, lost-wax cast",
+          "document": "Brass dokra figurine for table display, lost-wax cast\nbrass dokra figurine for table display, lost-wax cast\n8306\nBase metal small statuette / ornament for domestic use → base metal articles."
+        },
+        {
+          "hs_code_ruled": "8306",
+          "ruling_id": "SYN/AAR/2022/00195",
+          "product_description": "Brass dokra figurine for table display, lost-wax cast",
+          "document": "Brass dokra figurine for table display, lost-wax cast\nbrass dokra figurine for table display, lost-wax cast\n8306\nBase metal small statuette / ornament for domestic use → base metal articles."
+        },
+        {
+          "hs_code_ruled": "8306",
+          "ruling_id": "SYN/AAR/2022/00175",
+          "product_description": "Brass dokra figurine for table display, lost-wax cast",
+          "document": "Brass dokra figurine for table display, lost-wax cast\nbrass dokra figurine for table display, lost-wax cast\n8306\nBase metal small statuette / ornament for domestic use → base metal articles."
+        }
+      ]
+    },
+    {
+      "id": "atlas_train_05090",
+      "title": "What is the HTS US Code for five coated fabrics from France?",
+      "tier": "atlas_france_origin",
+      "category": "textile",
+      "india_specificity": null,
+      "expected_hs4": "3921",
+      "got_hs4": "5903",
+      "got_hs_full": "5903.20.30",
+      "match4": false,
+      "confidence": 0.88,
+      "confidence_label": "High confidence — Safe to ship",
+      "identity_step": "Product identified as: five coated fabrics from France",
+      "seconds": 8.25,
+      "error": null,
+      "notes": "ATLAS CBP CROSS ruling, france-origin (FR)",
+      "retrieved_hs_hits": [
+        {
+          "hs_code": "5903.10.18",
+          "description": "Other (229)",
+          "distance": 0.2987414598464966,
+          "document": "HS 5903.10.18\nChapter 59\nTextile fabrics impregnated, coated, covered or laminated with plastics, other than those of heading 5902: | With poly(vinyl chloride): | Of man-made fibers: | Fabrics specified in note 9 to section XI:\nOther (229)"
+        },
+        {
+          "hs_code": "5903.20.30",
+          "description": "Other",
+          "distance": 0.29764825105667114,
+          "document": "HS 5903.20.30\nChapter 59\nTextile fabrics impregnated, coated, covered or laminated with plastics, other than those of heading 5902: | With polyurethane:\nOther"
+        },
+        {
+          "hs_code": "5903.20.15",
+          "description": "Over 60 percent by weight of plastics",
+          "distance": 0.29816514253616333,
+          "document": "HS 5903.20.15\nChapter 59\nTextile fabrics impregnated, coated, covered or laminated with plastics, other than those of heading 5902: | With polyurethane: | Of man-made fibers: | Fabrics specified in note 9 to section XI:\nOver 60 percent by weight of plastics"
+        },
+        {
+          "hs_code": "5903.10.25",
+          "description": "Other (229)",
+          "distance": 0.30829113721847534,
+          "document": "HS 5903.10.25\nChapter 59\nTextile fabrics impregnated, coated, covered or laminated with plastics, other than those of heading 5902: | With poly(vinyl chloride): | Of man-made fibers: | Other:\nOther (229)"
+        },
+        {
+          "hs_code": "5903.20.10",
+          "description": "Of cotton",
+          "distance": 0.3056856393814087,
+          "document": "HS 5903.20.10\nChapter 59\nTextile fabrics impregnated, coated, covered or laminated with plastics, other than those of heading 5902: | With polyurethane:\nOf cotton"
+        },
+        {
+          "hs_code": "5903.90.30",
+          "description": "Other",
+          "distance": 0.3019639253616333,
+          "document": "HS 5903.90.30\nChapter 59\nTextile fabrics impregnated, coated, covered or laminated with plastics, other than those of heading 5902: | Other:\nOther"
+        }
+      ],
+      "precedent_hits": [
+        {
+          "hs_code_ruled": "5007",
+          "ruling_id": "SYN/AAR/2023/00214",
+          "product_description": "Handloom Kanjivaram silk saree with zari border, unstitched",
+          "document": "Handloom Kanjivaram silk saree with zari border, unstitched\nhandloom kanjivaram silk saree with zari border, unstitched\n5007\nSilk woven fabric saree length unstitched classified as silk fabric/not garment."
+        },
+        {
+          "hs_code_ruled": "5007",
+          "ruling_id": "SYN/AAR/2022/00194",
+          "product_description": "Handloom Kanjivaram silk saree with zari border, unstitched",
+          "document": "Handloom Kanjivaram silk saree with zari border, unstitched\nhandloom kanjivaram silk saree with zari border, unstitched\n5007\nSilk woven fabric saree length unstitched classified as silk fabric/not garment."
+        },
+        {
+          "hs_code_ruled": "5007",
+          "ruling_id": "SYN/AAR/2022/00174",
+          "product_description": "Handloom Kanjivaram silk saree with zari border, unstitched",
+          "document": "Handloom Kanjivaram silk saree with zari border, unstitched\nhandloom kanjivaram silk saree with zari border, unstitched\n5007\nSilk woven fabric saree length unstitched classified as silk fabric/not garment."
+        }
+      ]
+    },
+    {
+      "id": "atlas_train_04006",
+      "title": "What is the HTS US Code for an X-ray machine and a Metal Detector from France?",
+      "tier": "atlas_france_origin",
+      "category": "general",
+      "india_specificity": null,
+      "expected_hs4": "9022",
+      "got_hs4": "9022",
+      "got_hs_full": "9022.90.70",
+      "match4": true,
+      "confidence": 0.95,
+      "confidence_label": "High confidence — Safe to ship",
+      "identity_step": "Product identified as: security screening equipment, including an X-ray machine and a Metal Detector",
+      "seconds": 8.89,
+      "error": null,
+      "notes": "ATLAS CBP CROSS ruling, france-origin (FR)",
+      "retrieved_hs_hits": [
+        {
+          "hs_code": "9022.90.70",
+          "description": "Of smoke detectors, ionization type",
+          "distance": 0.3310204744338989,
+          "document": "HS 9022.90.70\nChapter 90\nApparatus based on the use of X-rays or of alpha, beta, gamma or other ionizing radiations, whether or not for medical, surgical, dental or veterinary uses, including radiography or radiotherapy apparatus, X-ray tubes and other X-ray generators, high tension generators, control panels and desks, screens, examination or treatment tables, chairs and the like; parts and accessories thereof: | Other, including parts and accessories: | Other: | Parts and accessories: | Other:\nOf smoke detectors, ionization type"
+        },
+        {
+          "hs_code": "9022.29.40",
+          "description": "Smoke detectors, ionization type",
+          "distance": 0.3353458046913147,
+          "document": "HS 9022.29.40\nChapter 90\nApparatus based on the use of X-rays or of alpha, beta, gamma or other ionizing radiations, whether or not for medical, surgical, dental or veterinary uses, including radiography or radiotherapy apparatus, X-ray tubes and other X-ray generators, high tension generators, control panels and desks, screens, examination or treatment tables, chairs and the like; parts and accessories thereof: | Apparatus based on the use of alpha, beta, gamma or other ionizing radiations, whether or not for medical, surgical, dental or veterinary uses, including radiography or radiotherapy apparatus: | For other uses:\nSmoke detectors, ionization type"
+        },
+        {
+          "hs_code": "9022.19.00",
+          "description": "For other uses",
+          "distance": 0.33869343996047974,
+          "document": "HS 9022.19.00\nChapter 90\nApparatus based on the use of X-rays or of alpha, beta, gamma or other ionizing radiations, whether or not for medical, surgical, dental or veterinary uses, including radiography or radiotherapy apparatus, X-ray tubes and other X-ray generators, high tension generators, control panels and desks, screens, examination or treatment tables, chairs and the like; parts and accessories thereof: | Apparatus based on the use of X-rays, whether or not for medical, surgical, dental or veterinary uses, including radiography or radiotherapy apparatus:\nFor other uses"
+        },
+        {
+          "hs_code": "9030.90.46",
+          "description": "Other",
+          "distance": 0.33486270904541016,
+          "document": "HS 9030.90.46\nChapter 90\nOscilloscopes, spectrum analyzers and other instruments and apparatus for measuring or checking electrical quantities, excluding meters of heading 9028; instruments and apparatus for measuring or detecting alpha, beta, gamma, X-ray, cosmic or other ionizing radiations; parts and accessories thereof:​ | Parts and accessories: | For articles of subheading 9030.10:\nOther"
+        },
+        {
+          "hs_code": "9030.90.66",
+          "description": "Of instruments and apparatus of subheading 9030.40 or 9030.82",
+          "distance": 0.340532124042511,
+          "document": "HS 9030.90.66\nChapter 90\nOscilloscopes, spectrum analyzers and other instruments and apparatus for measuring or checking electrical quantities, excluding meters of heading 9028; instruments and apparatus for measuring or detecting alpha, beta, gamma, X-ray, cosmic or other ionizing radiations; parts and accessories thereof:​ | Parts and accessories: | Other: | Printed circuit assemblies:\nOf instruments and apparatus of subheading 9030.40 or 9030.82"
+        },
+        {
+          "hs_code": "9030.33.38",
+          "description": "Other",
+          "distance": 0.3364737629890442,
+          "document": "HS 9030.33.38\nChapter 90\nOscilloscopes, spectrum analyzers and other instruments and apparatus for measuring or checking electrical quantities, excluding meters of heading 9028; instruments and apparatus for measuring or detecting alpha, beta, gamma, X-ray, cosmic or other ionizing radiations; parts and accessories thereof:​ | Other instruments and apparatus, for measuring or checking voltage, current, resistance or power (other than those for measuring or checking semiconductor wafers or devices): | Other, without a recording device:\nOther"
+        }
+      ],
+      "precedent_hits": [
+        {
+          "hs_code_ruled": "8306",
+          "ruling_id": "SYN/AAR/2022/00205",
+          "product_description": "Brass dokra figurine for table display, lost-wax cast",
+          "document": "Brass dokra figurine for table display, lost-wax cast\nbrass dokra figurine for table display, lost-wax cast\n8306\nBase metal small statuette / ornament for domestic use → base metal articles."
+        },
+        {
+          "hs_code_ruled": "8306",
+          "ruling_id": "SYN/AAR/2022/00195",
+          "product_description": "Brass dokra figurine for table display, lost-wax cast",
+          "document": "Brass dokra figurine for table display, lost-wax cast\nbrass dokra figurine for table display, lost-wax cast\n8306\nBase metal small statuette / ornament for domestic use → base metal articles."
+        },
+        {
+          "hs_code_ruled": "8306",
+          "ruling_id": "SYN/AAR/2022/00185",
+          "product_description": "Brass dokra figurine for table display, lost-wax cast",
+          "document": "Brass dokra figurine for table display, lost-wax cast\nbrass dokra figurine for table display, lost-wax cast\n8306\nBase metal small statuette / ornament for domestic use → base metal articles."
+        }
+      ]
+    },
+    {
+      "id": "atlas_train_13102",
+      "title": "What is the HTS US Code for a used electron microprobe from France?",
+      "tier": "atlas_france_origin",
+      "category": "general",
+      "india_specificity": null,
+      "expected_hs4": "9022",
+      "got_hs4": "9027",
+      "got_hs_full": "9027.90.84",
+      "match4": false,
+      "confidence": 0.95,
+      "confidence_label": "High confidence — Safe to ship",
+      "identity_step": "Product identified as: used analytical instrument for examining the composition of materials at a microscopic level",
+      "seconds": 7.79,
+      "error": null,
+      "notes": "ATLAS CBP CROSS ruling, france-origin (FR)",
+      "retrieved_hs_hits": [
+        {
+          "hs_code": "9031.80.40",
+          "description": "Electron beam microscopes fitted with equipment specifically designed for the handling and transport of semiconductor wafers or reticles",
+          "distance": 0.3130576014518738,
+          "document": "HS 9031.80.40\nChapter 90\nMeasuring or checking instruments, appliances and machines, not specified or included elsewhere in this chapter; profile projectors; parts and accessories thereof: | Other instruments, appliances and machines:\nElectron beam microscopes fitted with equipment specifically designed for the handling and transport of semiconductor wafers or reticles"
+        },
+        {
+          "hs_code": "9027.90.84",
+          "description": "Of instruments and apparatus of subheading 9027.20, 9027.30, 9027.50, 9027.81 or 9027.89",
+          "distance": 0.3390757441520691,
+          "document": "HS 9027.90.84\nChapter 90\nInstruments and apparatus for physical or chemical analysis (for example, polarimeters, refractometers, spectrometers, gas or smoke analysis apparatus); instruments and apparatus for measuring or checking viscosity, porosity, expansion, surface tension or the like; instruments and apparatus for measuring or checking quantities of heat, sound or light (including exposure meters); microtomes; parts and accessories thereof: | Microtomes; parts and accessories: | Parts and accessories: | Other: | Other:\nOf instruments and apparatus of subheading 9027.20, 9027.30, 9027.50, 9027.81 or 9027.89"
+        },
+        {
+          "hs_code": "9027.90.56",
+          "description": "Of instruments and apparatus of subheading 9027.20, 9027.30, 9027.50, 9027.81 or 9027.89",
+          "distance": 0.34139710664749146,
+          "document": "HS 9027.90.56\nChapter 90\nInstruments and apparatus for physical or chemical analysis (for example, polarimeters, refractometers, spectrometers, gas or smoke analysis apparatus); instruments and apparatus for measuring or checking viscosity, porosity, expansion, surface tension or the like; instruments and apparatus for measuring or checking quantities of heat, sound or light (including exposure meters); microtomes; parts and accessories thereof: | Microtomes; parts and accessories: | Parts and accessories: | Of electrical instruments and apparatus: | Other:\nOf instruments and apparatus of subheading 9027.20, 9027.30, 9027.50, 9027.81 or 9027.89"
+        },
+        {
+          "hs_code": "9027.90.64",
+          "description": "Of instruments and apparatus of subheading 9027.20, 9027.30, 9027.50, 9027.81 or 9027.89",
+          "distance": 0.3415660858154297,
+          "document": "HS 9027.90.64\nChapter 90\nInstruments and apparatus for physical or chemical analysis (for example, polarimeters, refractometers, spectrometers, gas or smoke analysis apparatus); instruments and apparatus for measuring or checking viscosity, porosity, expansion, surface tension or the like; instruments and apparatus for measuring or checking quantities of heat, sound or light (including exposure meters); microtomes; parts and accessories thereof: | Microtomes; parts and accessories: | Parts and accessories: | Other: | Of optical instruments and apparatus:\nOf instruments and apparatus of subheading 9027.20, 9027.30, 9027.50, 9027.81 or 9027.89"
+        },
+        {
+          "hs_code": "9027.90.45",
+          "description": "Printed circuit assemblies for the goods of subheading 9027.81 or 9027.89",
+          "distance": 0.32793885469436646,
+          "document": "HS 9027.90.45\nChapter 90\nInstruments and apparatus for physical or chemical analysis (for example, polarimeters, refractometers, spectrometers, gas or smoke analysis apparatus); instruments and apparatus for measuring or checking viscosity, porosity, expansion, surface tension or the like; instruments and apparatus for measuring or checking quantities of heat, sound or light (including exposure meters); microtomes; parts and accessories thereof: | Microtomes; parts and accessories: | Parts and accessories: | Of electrical instruments and apparatus:\nPrinted circuit assemblies for the goods of subheading 9027.81 or 9027.89"
+        },
+        {
+          "hs_code": "7905.00.00",
+          "description": "Zinc plates, sheets, strip and foil",
+          "distance": 0.34110772609710693,
+          "document": "HS 7905.00.00\nChapter 79\n\nZinc plates, sheets, strip and foil"
+        }
+      ],
+      "precedent_hits": [
+        {
+          "hs_code_ruled": "8306",
+          "ruling_id": "SYN/AAR/2022/00185",
+          "product_description": "Brass dokra figurine for table display, lost-wax cast",
+          "document": "Brass dokra figurine for table display, lost-wax cast\nbrass dokra figurine for table display, lost-wax cast\n8306\nBase metal small statuette / ornament for domestic use → base metal articles."
+        },
+        {
+          "hs_code_ruled": "8306",
+          "ruling_id": "SYN/AAR/2022/00165",
+          "product_description": "Brass dokra figurine for table display, lost-wax cast",
+          "document": "Brass dokra figurine for table display, lost-wax cast\nbrass dokra figurine for table display, lost-wax cast\n8306\nBase metal small statuette / ornament for domestic use → base metal articles."
+        },
+        {
+          "hs_code_ruled": "8306",
+          "ruling_id": "SYN/AAR/2021/00145",
+          "product_description": "Brass dokra figurine for table display, lost-wax cast",
+          "document": "Brass dokra figurine for table display, lost-wax cast\nbrass dokra figurine for table display, lost-wax cast\n8306\nBase metal small statuette / ornament for domestic use → base metal articles."
+        }
+      ]
+    },
+    {
+      "id": "atlas_train_13938",
+      "title": "What is the HTS US Code for various polyurethane, isocyanate, and polyester resins from France?",
+      "tier": "atlas_france_origin",
+      "category": "general",
+      "india_specificity": null,
+      "expected_hs4": "3917",
+      "got_hs4": "3909",
+      "got_hs_full": "3909.50.10",
+      "match4": false,
+      "confidence": 0.95,
+      "confidence_label": "High confidence — Safe to ship",
+      "identity_step": "Product identified as: various polyurethane, isocyanate, and polyester resins, chemical compounds used in manufacturing and coating",
+      "seconds": 8.32,
+      "error": null,
+      "notes": "ATLAS CBP CROSS ruling, france-origin (FR)",
+      "retrieved_hs_hits": [
+        {
+          "hs_code": "3909.31.00",
+          "description": "Poly(methylene phenyl isocyanate) (crude MDI, polymeric MDI)",
+          "distance": 0.241313636302948,
+          "document": "HS 3909.31.00\nChapter 39\nAmino-resins, phenolic resins and polyurethanes, in primary forms: | Other amino-resins:\nPoly(methylene phenyl isocyanate) (crude MDI, polymeric MDI)"
+        },
+        {
+          "hs_code": "3909.50.10",
+          "description": "Elastomeric",
+          "distance": 0.2669985890388489,
+          "document": "HS 3909.50.10\nChapter 39\nAmino-resins, phenolic resins and polyurethanes, in primary forms: | Polyurethanes:\nElastomeric"
+        },
+        {
+          "hs_code": "3909.10.00",
+          "description": "Urea resins; thiourea resins",
+          "distance": 0.272782564163208,
+          "document": "HS 3909.10.00\nChapter 39\nAmino-resins, phenolic resins and polyurethanes, in primary forms:\nUrea resins; thiourea resins"
+        },
+        {
+          "hs_code": "3911.90.35",
+          "description": "1,1'-Bis(methylenedi-4,1-phenylene)- 1H-pyrrole-2,5-dione, copolymer with 4,4'-methylenebis(benzeneamine); and Hydrocarbon novolac cyanate ester",
+          "distance": 0.2903144955635071,
+          "document": "HS 3911.90.35\nChapter 39\nPetroleum resins, coumarone-indene resins, polyterpenes, polysulfides, polysulfones and other products specified in note 3 to this chapter, not elsewhere specified or included, in primary forms: | Other: | Other: | Containing monomer units which are aromatic or modified aromatic, or which are obtained, derived or manufactured in whole or in part therefrom: | Thermosetting:\n1,1'-Bis(methylenedi-4,1-phenylene)- 1H-pyrrole-2,5-dione, copolymer with 4,4'-methylenebis(benzeneamine); and Hydrocarbon novolac cyanate ester"
+        },
+        {
+          "hs_code": "3909.20.00",
+          "description": "Melamine resins",
+          "distance": 0.2434583306312561,
+          "document": "HS 3909.20.00\nChapter 39\nAmino-resins, phenolic resins and polyurethanes, in primary forms:\nMelamine resins"
+        },
+        {
+          "hs_code": "3909.50.50",
+          "description": "Other",
+          "distance": 0.250005841255188,
+          "document": "HS 3909.50.50\nChapter 39\nAmino-resins, phenolic resins and polyurethanes, in primary forms: | Polyurethanes:\nOther"
+        }
+      ],
+      "precedent_hits": [
+        {
+          "hs_code_ruled": "5208",
+          "ruling_id": "SYN/AAR/2022/00193",
+          "product_description": "Handwoven pure cotton kurta fabric piece goods, not stitched garment",
+          "document": "Handwoven pure cotton kurta fabric piece goods, not stitched garment\nhandwoven pure cotton kurta fabric piece goods, not stitched garment\n5208\nWoven cotton fabric in piece → Chapter 52, not made-up garment Ch.62."
+        },
+        {
+          "hs_code_ruled": "5208",
+          "ruling_id": "SYN/AAR/2022/00173",
+          "product_description": "Handwoven pure cotton kurta fabric piece goods, not stitched garment",
+          "document": "Handwoven pure cotton kurta fabric piece goods, not stitched garment\nhandwoven pure cotton kurta fabric piece goods, not stitched garment\n5208\nWoven cotton fabric in piece → Chapter 52, not made-up garment Ch.62."
+        },
+        {
+          "hs_code_ruled": "5208",
+          "ruling_id": "SYN/AAR/2022/00163",
+          "product_description": "Handwoven pure cotton kurta fabric piece goods, not stitched garment",
+          "document": "Handwoven pure cotton kurta fabric piece goods, not stitched garment\nhandwoven pure cotton kurta fabric piece goods, not stitched garment\n5208\nWoven cotton fabric in piece → Chapter 52, not made-up garment Ch.62."
+        }
+      ]
+    }
+  ]
+}

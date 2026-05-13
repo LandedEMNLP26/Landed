@@ -1,0 +1,1770 @@
+{
+  "system": "landed",
+  "generated_at": "2026-05-12T03:23:18.824312+00:00",
+  "fixture": "/Users/kartheek/projects/landed/data/eval/atlas_by_country/TH.json",
+  "summary": {
+    "overall": {
+      "correct": 8,
+      "total": 23,
+      "pct": 34.8
+    },
+    "by_tier": {
+      "atlas_thailand_origin": {
+        "correct": 8,
+        "total": 23,
+        "pct": 34.8
+      }
+    },
+    "by_india_specificity": {
+      "unknown": {
+        "correct": 8,
+        "total": 23,
+        "pct": 34.8
+      }
+    },
+    "confidence_calibration": {
+      "high (≥0.85)": {
+        "correct": 8,
+        "total": 23,
+        "pct": 34.8
+      },
+      "medium (0.60-0.84)": {
+        "correct": 0,
+        "total": 0,
+        "pct": null
+      },
+      "low (<0.60)": {
+        "correct": 0,
+        "total": 0,
+        "pct": null
+      }
+    }
+  },
+  "results": [
+    {
+      "id": "atlas_train_11944",
+      "title": "What is the HTS US Code for stainless steel flatware including dinner knives, utility forks, teaspoons, and bouillon spoons from Thailand?",
+      "tier": "atlas_thailand_origin",
+      "category": "food_spice",
+      "india_specificity": null,
+      "expected_hs4": "8215",
+      "got_hs4": "8215",
+      "got_hs_full": "8215.99.30",
+      "match4": true,
+      "confidence": 0.95,
+      "confidence_label": "High confidence — Safe to ship",
+      "identity_step": "Product identified as: stainless steel tableware including dinner knives, utility forks, teaspoons, and bouillon spoons",
+      "seconds": 7.81,
+      "error": null,
+      "notes": "ATLAS CBP CROSS ruling, thailand-origin (TH)",
+      "retrieved_hs_hits": [
+        {
+          "hs_code": "8215.99.30",
+          "description": "Spoons valued under 25¢ each",
+          "distance": 0.2585458755493164,
+          "document": "HS 8215.99.30\nChapter 82\nSpoons, forks, ladles, skimmers, cake-servers, fish-knives, butter-knives, sugar tongs and similar kitchen or tableware; and base metal parts thereof: | Other: | Other: | Spoons and ladles: | With stainless steel handles:\nSpoons valued under 25¢ each"
+        },
+        {
+          "hs_code": "8215.99.01",
+          "description": "Valued under 25¢ each, not over 25.9 cm in overall length",
+          "distance": 0.2549583911895752,
+          "document": "HS 8215.99.01\nChapter 82\nSpoons, forks, ladles, skimmers, cake-servers, fish-knives, butter-knives, sugar tongs and similar kitchen or tableware; and base metal parts thereof: | Other: | Other: | Forks: | With stainless steel handles: | With handles containing nickel or containing over 10 percent by weight of manganese:\nValued under 25¢ each, not over 25.9 cm in overall length"
+        },
+        {
+          "hs_code": "8215.99.05",
+          "description": "Other",
+          "distance": 0.25853443145751953,
+          "document": "HS 8215.99.05\nChapter 82\nSpoons, forks, ladles, skimmers, cake-servers, fish-knives, butter-knives, sugar tongs and similar kitchen or tableware; and base metal parts thereof: | Other: | Other: | Forks: | With stainless steel handles: | With handles containing nickel or containing over 10 percent by weight of manganese:\nOther"
+        },
+        {
+          "hs_code": "8215.99.10",
+          "description": "Valued under 25¢ each",
+          "distance": 0.24662476778030396,
+          "document": "HS 8215.99.10\nChapter 82\nSpoons, forks, ladles, skimmers, cake-servers, fish-knives, butter-knives, sugar tongs and similar kitchen or tableware; and base metal parts thereof: | Other: | Other: | Forks: | With stainless steel handles: | Other:\nValued under 25¢ each"
+        },
+        {
+          "hs_code": "8215.99.35",
+          "description": "Other",
+          "distance": 0.25620192289352417,
+          "document": "HS 8215.99.35\nChapter 82\nSpoons, forks, ladles, skimmers, cake-servers, fish-knives, butter-knives, sugar tongs and similar kitchen or tableware; and base metal parts thereof: | Other: | Other: | Spoons and ladles: | With stainless steel handles:\nOther"
+        },
+        {
+          "hs_code": "8215.99.15",
+          "description": "Other",
+          "distance": 0.24521011114120483,
+          "document": "HS 8215.99.15\nChapter 82\nSpoons, forks, ladles, skimmers, cake-servers, fish-knives, butter-knives, sugar tongs and similar kitchen or tableware; and base metal parts thereof: | Other: | Other: | Forks: | With stainless steel handles: | Other:\nOther"
+        }
+      ],
+      "precedent_hits": [
+        {
+          "hs_code_ruled": "7117",
+          "ruling_id": "SYN/AAR/2023/00216",
+          "product_description": "Lac bangles set fashion jewellery non-precious metal",
+          "document": "Lac bangles set fashion jewellery non-precious metal\nlac bangles set fashion jewellery non-precious metal\n7117\nImitation jewellery of lac/resin, not precious metal Ch.71 fine jewellery."
+        },
+        {
+          "hs_code_ruled": "7117",
+          "ruling_id": "SYN/AAR/2022/00176",
+          "product_description": "Lac bangles set fashion jewellery non-precious metal",
+          "document": "Lac bangles set fashion jewellery non-precious metal\nlac bangles set fashion jewellery non-precious metal\n7117\nImitation jewellery of lac/resin, not precious metal Ch.71 fine jewellery."
+        },
+        {
+          "hs_code_ruled": "7117",
+          "ruling_id": "SYN/AAR/2022/00166",
+          "product_description": "Lac bangles set fashion jewellery non-precious metal",
+          "document": "Lac bangles set fashion jewellery non-precious metal\nlac bangles set fashion jewellery non-precious metal\n7117\nImitation jewellery of lac/resin, not precious metal Ch.71 fine jewellery."
+        }
+      ]
+    },
+    {
+      "id": "atlas_train_12595",
+      "title": "What is the HTS US Code for woven textile fabric coated with cellular plastic from Thailand?",
+      "tier": "atlas_thailand_origin",
+      "category": "textile",
+      "india_specificity": null,
+      "expected_hs4": "3921",
+      "got_hs4": "5903",
+      "got_hs_full": "5903.20.15",
+      "match4": false,
+      "confidence": 0.95,
+      "confidence_label": "High confidence — Safe to ship",
+      "identity_step": "Product identified as: woven textile fabric coated with cellular plastic",
+      "seconds": 8.15,
+      "error": null,
+      "notes": "ATLAS CBP CROSS ruling, thailand-origin (TH)",
+      "retrieved_hs_hits": [
+        {
+          "hs_code": "5903.20.15",
+          "description": "Over 60 percent by weight of plastics",
+          "distance": 0.25889265537261963,
+          "document": "HS 5903.20.15\nChapter 59\nTextile fabrics impregnated, coated, covered or laminated with plastics, other than those of heading 5902: | With polyurethane: | Of man-made fibers: | Fabrics specified in note 9 to section XI:\nOver 60 percent by weight of plastics"
+        },
+        {
+          "hs_code": "5903.10.15",
+          "description": "Over 60 percent by weight of plastics",
+          "distance": 0.2573015093803406,
+          "document": "HS 5903.10.15\nChapter 59\nTextile fabrics impregnated, coated, covered or laminated with plastics, other than those of heading 5902: | With poly(vinyl chloride): | Of man-made fibers: | Fabrics specified in note 9 to section XI:\nOver 60 percent by weight of plastics"
+        },
+        {
+          "hs_code": "5903.90.15",
+          "description": "Over 60 percent by weight of plastics",
+          "distance": 0.26316511631011963,
+          "document": "HS 5903.90.15\nChapter 59\nTextile fabrics impregnated, coated, covered or laminated with plastics, other than those of heading 5902: | Other: | Of man-made fibers: | Fabrics specified in note 9 to section XI:\nOver 60 percent by weight of plastics"
+        },
+        {
+          "hs_code": "5903.20.20",
+          "description": "Over 70 percent by weight of rubber or plastics",
+          "distance": 0.26418596506118774,
+          "document": "HS 5903.20.20\nChapter 59\nTextile fabrics impregnated, coated, covered or laminated with plastics, other than those of heading 5902: | With polyurethane: | Of man-made fibers: | Other:\nOver 70 percent by weight of rubber or plastics"
+        },
+        {
+          "hs_code": "5903.20.18",
+          "description": "Other (229)",
+          "distance": 0.2579842805862427,
+          "document": "HS 5903.20.18\nChapter 59\nTextile fabrics impregnated, coated, covered or laminated with plastics, other than those of heading 5902: | With polyurethane: | Of man-made fibers: | Fabrics specified in note 9 to section XI:\nOther (229)"
+        },
+        {
+          "hs_code": "5903.10.20",
+          "description": "Over 70 percent by weight of rubber or plastics",
+          "distance": 0.26074475049972534,
+          "document": "HS 5903.10.20\nChapter 59\nTextile fabrics impregnated, coated, covered or laminated with plastics, other than those of heading 5902: | With poly(vinyl chloride): | Of man-made fibers: | Other:\nOver 70 percent by weight of rubber or plastics"
+        }
+      ],
+      "precedent_hits": [
+        {
+          "hs_code_ruled": "5208",
+          "ruling_id": "SYN/AAR/2022/00203",
+          "product_description": "Handwoven pure cotton kurta fabric piece goods, not stitched garment",
+          "document": "Handwoven pure cotton kurta fabric piece goods, not stitched garment\nhandwoven pure cotton kurta fabric piece goods, not stitched garment\n5208\nWoven cotton fabric in piece → Chapter 52, not made-up garment Ch.62."
+        },
+        {
+          "hs_code_ruled": "5208",
+          "ruling_id": "SYN/AAR/2022/00193",
+          "product_description": "Handwoven pure cotton kurta fabric piece goods, not stitched garment",
+          "document": "Handwoven pure cotton kurta fabric piece goods, not stitched garment\nhandwoven pure cotton kurta fabric piece goods, not stitched garment\n5208\nWoven cotton fabric in piece → Chapter 52, not made-up garment Ch.62."
+        },
+        {
+          "hs_code_ruled": "5208",
+          "ruling_id": "SYN/AAR/2022/00183",
+          "product_description": "Handwoven pure cotton kurta fabric piece goods, not stitched garment",
+          "document": "Handwoven pure cotton kurta fabric piece goods, not stitched garment\nhandwoven pure cotton kurta fabric piece goods, not stitched garment\n5208\nWoven cotton fabric in piece → Chapter 52, not made-up garment Ch.62."
+        }
+      ]
+    },
+    {
+      "id": "atlas_train_05241",
+      "title": "What is the HTS US Code for mens knit tank tops made of 100% cotton from Thailand?",
+      "tier": "atlas_thailand_origin",
+      "category": "textile",
+      "india_specificity": null,
+      "expected_hs4": "6110",
+      "got_hs4": "6109",
+      "got_hs_full": "6109.10.00",
+      "match4": false,
+      "confidence": 0.95,
+      "confidence_label": "High confidence — Safe to ship",
+      "identity_step": "Product identified as: men's short-sleeved knit tops made of 100% cotton",
+      "seconds": 8.87,
+      "error": null,
+      "notes": "ATLAS CBP CROSS ruling, thailand-origin (TH)",
+      "retrieved_hs_hits": [
+        {
+          "hs_code": "6109.90.10",
+          "description": "Of man-made fibers",
+          "distance": 0.28587716817855835,
+          "document": "HS 6109.90.10\nChapter 61\nT-shirts, singlets, tank tops and similar garments, knitted or crocheted: | Of other textile materials:\nOf man-made fibers\nNote 1: Chapter 61 is knitted or crocheted garments and clothing accessories — Chapter 62 is similar articles of woven fabric.\nNote 2: Garments of 61.03 include suits, ensembles, jackets, trousers of knitted fabric; 61.04 women/girls equivalent.\nNote 3: T-shirts, vests 61.09; jerseys/pullovers 61.10; swimwear 61.12; hosiery 61.15–61.17.\nNote 4: Accessories knitted (shawl, scarf in some cases) can be 61.17 or heading for specific article depending on dimensions and finish.\nExclusion: Woven garments Chapter 62\nExclusion: Fabric in pieces unstitched — fabric Chapter 50–60 by fibre\nExclusion: Surgical/medical garments sometimes 62.10/61.10 depending on fabric and use\nKey: 61 = knitted/crocheted; 62 = woven — thread/yarn count not determinative; construction is\nKey: 6105/6106 shirt/blouse knitted vs 6205/6206 woven"
+        },
+        {
+          "hs_code": "6109.10.00",
+          "description": "Of cotton",
+          "distance": 0.2974448800086975,
+          "document": "HS 6109.10.00\nChapter 61\nT-shirts, singlets, tank tops and similar garments, knitted or crocheted:\nOf cotton\nNote 1: Chapter 61 is knitted or crocheted garments and clothing accessories — Chapter 62 is similar articles of woven fabric.\nNote 2: Garments of 61.03 include suits, ensembles, jackets, trousers of knitted fabric; 61.04 women/girls equivalent.\nNote 3: T-shirts, vests 61.09; jerseys/pullovers 61.10; swimwear 61.12; hosiery 61.15–61.17.\nNote 4: Accessories knitted (shawl, scarf in some cases) can be 61.17 or heading for specific article depending on dimensions and finish.\nExclusion: Woven garments Chapter 62\nExclusion: Fabric in pieces unstitched — fabric Chapter 50–60 by fibre\nExclusion: Surgical/medical garments sometimes 62.10/61.10 depending on fabric and use\nKey: 61 = knitted/crocheted; 62 = woven — thread/yarn count not determinative; construction is\nKey: 6105/6106 shirt/blouse knitted vs 6205/6206 woven"
+        },
+        {
+          "hs_code": "6109.90.15",
+          "description": "Of wool, with long sleeves",
+          "distance": 0.2990410327911377,
+          "document": "HS 6109.90.15\nChapter 61\nT-shirts, singlets, tank tops and similar garments, knitted or crocheted: | Of other textile materials:\nOf wool, with long sleeves\nNote 1: Chapter 61 is knitted or crocheted garments and clothing accessories — Chapter 62 is similar articles of woven fabric.\nNote 2: Garments of 61.03 include suits, ensembles, jackets, trousers of knitted fabric; 61.04 women/girls equivalent.\nNote 3: T-shirts, vests 61.09; jerseys/pullovers 61.10; swimwear 61.12; hosiery 61.15–61.17.\nNote 4: Accessories knitted (shawl, scarf in some cases) can be 61.17 or heading for specific article depending on dimensions and finish.\nExclusion: Woven garments Chapter 62\nExclusion: Fabric in pieces unstitched — fabric Chapter 50–60 by fibre\nExclusion: Surgical/medical garments sometimes 62.10/61.10 depending on fabric and use\nKey: 61 = knitted/crocheted; 62 = woven — thread/yarn count not determinative; construction is\nKey: 6105/6106 shirt/blouse knitted vs 6205/6206 woven"
+        },
+        {
+          "hs_code": "6109.90.80",
+          "description": "Other",
+          "distance": 0.30024683475494385,
+          "document": "HS 6109.90.80\nChapter 61\nT-shirts, singlets, tank tops and similar garments, knitted or crocheted: | Of other textile materials:\nOther\nNote 1: Chapter 61 is knitted or crocheted garments and clothing accessories — Chapter 62 is similar articles of woven fabric.\nNote 2: Garments of 61.03 include suits, ensembles, jackets, trousers of knitted fabric; 61.04 women/girls equivalent.\nNote 3: T-shirts, vests 61.09; jerseys/pullovers 61.10; swimwear 61.12; hosiery 61.15–61.17.\nNote 4: Accessories knitted (shawl, scarf in some cases) can be 61.17 or heading for specific article depending on dimensions and finish.\nExclusion: Woven garments Chapter 62\nExclusion: Fabric in pieces unstitched — fabric Chapter 50–60 by fibre\nExclusion: Surgical/medical garments sometimes 62.10/61.10 depending on fabric and use\nKey: 61 = knitted/crocheted; 62 = woven — thread/yarn count not determinative; construction is\nKey: 6105/6106 shirt/blouse knitted vs 6205/6206 woven"
+        },
+        {
+          "hs_code": "6105.20.10",
+          "description": "Containing 23 percent or more by weight of wool or fine animal hair (438)",
+          "distance": 0.3043137192726135,
+          "document": "HS 6105.20.10\nChapter 61\nMen's or boys' shirts, knitted or crocheted: | Of man-made fibers:\nContaining 23 percent or more by weight of wool or fine animal hair (438)\nNote 1: Chapter 61 is knitted or crocheted garments and clothing accessories — Chapter 62 is similar articles of woven fabric.\nNote 2: Garments of 61.03 include suits, ensembles, jackets, trousers of knitted fabric; 61.04 women/girls equivalent.\nNote 3: T-shirts, vests 61.09; jerseys/pullovers 61.10; swimwear 61.12; hosiery 61.15–61.17.\nNote 4: Accessories knitted (shawl, scarf in some cases) can be 61.17 or heading for specific article depending on dimensions and finish.\nExclusion: Woven garments Chapter 62\nExclusion: Fabric in pieces unstitched — fabric Chapter 50–60 by fibre\nExclusion: Surgical/medical garments sometimes 62.10/61.10 depending on fabric and use\nKey: 61 = knitted/crocheted; 62 = woven — thread/yarn count not determinative; construction is\nKey: 6105/6106 shirt/blouse knitted vs 6205/6206 woven"
+        },
+        {
+          "hs_code": "6105.10",
+          "description": "Of cotton",
+          "distance": 0.3022758960723877,
+          "document": "HS 6105.10 heading 6105\nChapter 61 Articles of apparel, knitted\nMen's shirts, knitted\nOf cotton\nNote 1: Chapter 61 is knitted or crocheted garments and clothing accessories — Chapter 62 is similar articles of woven fabric.\nNote 2: Garments of 61.03 include suits, ensembles, jackets, trousers of knitted fabric; 61.04 women/girls equivalent.\nNote 3: T-shirts, vests 61.09; jerseys/pullovers 61.10; swimwear 61.12; hosiery 61.15–61.17.\nNote 4: Accessories knitted (shawl, scarf in some cases) can be 61.17 or heading for specific article depending on dimensions and finish.\nExclusion: Woven garments Chapter 62\nExclusion: Fabric in pieces unstitched — fabric Chapter 50–60 by fibre\nExclusion: Surgical/medical garments sometimes 62.10/61.10 depending on fabric and use\nKey: 61 = knitted/crocheted; 62 = woven — thread/yarn count not determinative; construction is\nKey: 6105/6106 shirt/blouse knitted vs 6205/6206 woven T-shirts polos Knitted men's upper body.\nIndian products: Organic cotton knit polo; Winter wool blend tee rare"
+        }
+      ],
+      "precedent_hits": [
+        {
+          "hs_code_ruled": "5208",
+          "ruling_id": "SYN/AAR/2023/00213",
+          "product_description": "Handwoven pure cotton kurta fabric piece goods, not stitched garment",
+          "document": "Handwoven pure cotton kurta fabric piece goods, not stitched garment\nhandwoven pure cotton kurta fabric piece goods, not stitched garment\n5208\nWoven cotton fabric in piece → Chapter 52, not made-up garment Ch.62."
+        },
+        {
+          "hs_code_ruled": "5208",
+          "ruling_id": "SYN/AAR/2022/00203",
+          "product_description": "Handwoven pure cotton kurta fabric piece goods, not stitched garment",
+          "document": "Handwoven pure cotton kurta fabric piece goods, not stitched garment\nhandwoven pure cotton kurta fabric piece goods, not stitched garment\n5208\nWoven cotton fabric in piece → Chapter 52, not made-up garment Ch.62."
+        },
+        {
+          "hs_code_ruled": "5208",
+          "ruling_id": "SYN/AAR/2022/00193",
+          "product_description": "Handwoven pure cotton kurta fabric piece goods, not stitched garment",
+          "document": "Handwoven pure cotton kurta fabric piece goods, not stitched garment\nhandwoven pure cotton kurta fabric piece goods, not stitched garment\n5208\nWoven cotton fabric in piece → Chapter 52, not made-up garment Ch.62."
+        }
+      ]
+    },
+    {
+      "id": "atlas_train_14520",
+      "title": "What is the HTS US Code for black steel threaded and coupled pipe and galvanized plain end pipe from Thailand?",
+      "tier": "atlas_thailand_origin",
+      "category": "general",
+      "india_specificity": null,
+      "expected_hs4": "7306",
+      "got_hs4": "7305",
+      "got_hs_full": "7305.20.60",
+      "match4": false,
+      "confidence": 0.95,
+      "confidence_label": "High confidence — Safe to ship",
+      "identity_step": "Product identified as: black steel threaded and coupled pipe and galvanized plain end pipe, a type of metal piping used for plumbing and industrial applications",
+      "seconds": 8.38,
+      "error": null,
+      "notes": "ATLAS CBP CROSS ruling, thailand-origin (TH)",
+      "retrieved_hs_hits": [
+        {
+          "hs_code": "7305.20.20",
+          "description": "Threaded or coupled",
+          "distance": 0.29721832275390625,
+          "document": "HS 7305.20.20\nChapter 73\nOther tubes and pipes (for example, welded, riveted or similarly closed), having circular cross sections, the external diameter of which exceeds 406.4 mm, of iron or steel: | Casing of a kind used in drilling for oil or gas: | Of iron or nonalloy steel:\nThreaded or coupled"
+        },
+        {
+          "hs_code": "7305.20.60",
+          "description": "Threaded or coupled",
+          "distance": 0.3018035292625427,
+          "document": "HS 7305.20.60\nChapter 73\nOther tubes and pipes (for example, welded, riveted or similarly closed), having circular cross sections, the external diameter of which exceeds 406.4 mm, of iron or steel: | Casing of a kind used in drilling for oil or gas: | Of alloy steel:\nThreaded or coupled"
+        },
+        {
+          "hs_code": "7304.24.30",
+          "description": "Threaded or coupled",
+          "distance": 0.291795015335083,
+          "document": "HS 7304.24.30\nChapter 73\nTubes, pipes and hollow profiles, seamless, of iron (other than cast iron) or steel: | Casing, tubing and drill pipe, of a kind used in drilling for oil or gas: | Other, of stainless steel: | Casing:\nThreaded or coupled"
+        },
+        {
+          "hs_code": "7304.29.31",
+          "description": "Threaded or coupled",
+          "distance": 0.2939097285270691,
+          "document": "HS 7304.29.31\nChapter 73\nTubes, pipes and hollow profiles, seamless, of iron (other than cast iron) or steel: | Casing, tubing and drill pipe, of a kind used in drilling for oil or gas: | Other: | Casing: | Of other alloy steel:\nThreaded or coupled"
+        },
+        {
+          "hs_code": "7304.29.10",
+          "description": "Threaded or coupled",
+          "distance": 0.2946828007698059,
+          "document": "HS 7304.29.10\nChapter 73\nTubes, pipes and hollow profiles, seamless, of iron (other than cast iron) or steel: | Casing, tubing and drill pipe, of a kind used in drilling for oil or gas: | Other: | Casing: | Of iron or nonalloy steel:\nThreaded or coupled"
+        },
+        {
+          "hs_code": "7306.29.10",
+          "description": "Threaded or coupled",
+          "distance": 0.29583966732025146,
+          "document": "HS 7306.29.10\nChapter 73\nOther tubes, pipes and hollow profiles (for example, open seamed or welded, riveted or similarly closed), of iron or steel: | Casing and tubing of a kind used in drilling for oil or gas: | Other: | Casing: | Of iron or nonalloy steel:\nThreaded or coupled"
+        }
+      ],
+      "precedent_hits": [
+        {
+          "hs_code_ruled": "8306",
+          "ruling_id": "SYN/AAR/2023/00215",
+          "product_description": "Brass dokra figurine for table display, lost-wax cast",
+          "document": "Brass dokra figurine for table display, lost-wax cast\nbrass dokra figurine for table display, lost-wax cast\n8306\nBase metal small statuette / ornament for domestic use → base metal articles."
+        },
+        {
+          "hs_code_ruled": "8306",
+          "ruling_id": "SYN/AAR/2022/00205",
+          "product_description": "Brass dokra figurine for table display, lost-wax cast",
+          "document": "Brass dokra figurine for table display, lost-wax cast\nbrass dokra figurine for table display, lost-wax cast\n8306\nBase metal small statuette / ornament for domestic use → base metal articles."
+        },
+        {
+          "hs_code_ruled": "8306",
+          "ruling_id": "SYN/AAR/2022/00195",
+          "product_description": "Brass dokra figurine for table display, lost-wax cast",
+          "document": "Brass dokra figurine for table display, lost-wax cast\nbrass dokra figurine for table display, lost-wax cast\n8306\nBase metal small statuette / ornament for domestic use → base metal articles."
+        }
+      ]
+    },
+    {
+      "id": "atlas_train_11572",
+      "title": "What is the HTS US Code for girls garments, specifically a swing style pullover and a blouse, made from cotton and imported from Thailand?",
+      "tier": "atlas_thailand_origin",
+      "category": "textile",
+      "india_specificity": null,
+      "expected_hs4": "6112",
+      "got_hs4": "6206",
+      "got_hs_full": "6206.30.30",
+      "match4": false,
+      "confidence": 0.95,
+      "confidence_label": "High confidence — Safe to ship",
+      "identity_step": "Product identified as: a girls' swing style pullover and a blouse made from cotton",
+      "seconds": 9.18,
+      "error": null,
+      "notes": "ATLAS CBP CROSS ruling, thailand-origin (TH)",
+      "retrieved_hs_hits": [
+        {
+          "hs_code": "6206.30.10",
+          "description": "Certified hand-loomed and folklore products (341)",
+          "distance": 0.23919272422790527,
+          "document": "HS 6206.30.10\nChapter 62\nWomen's or girls' blouses, shirts and shirt-blouses: | Of cotton:\nCertified hand-loomed and folklore products (341)\nNote 1: This Chapter does not cover worn clothing (63.09) or textile articles 63.01–63.07 unless made up as garments.\nNote 2: Headings 62.01–62.08 cover woven men’s/women’s garments; 62.10 special garments (aprons, overalls, etc.).\nNote 3: Garment vs fabric: unstitched saree length is fabric (Ch.50–60), not 62; stitched or entered as garment may differ — generally unstitched textile for apparel use = fabric heading.\nNote 4: Bed linen, table linen 63.02–63.03 — not 62 unless worn as garment.\nExclusion: Knitted garments Chapter 61\nExclusion: Babies' certain goods per heading text\nExclusion: Seat covers for vehicles may be 62.11 or 63 depending\nKey: 62 woven clothing vs 61 knitted\nKey: 6205 men’s shirts vs 6206 women’s blouses — gender and cut"
+        },
+        {
+          "hs_code": "6106.20.20",
+          "description": "Other",
+          "distance": 0.2633512020111084,
+          "document": "HS 6106.20.20\nChapter 61\nWomen's or girls' blouses and shirts, knitted or crocheted: | Of man-made fibers:\nOther\nNote 1: Chapter 61 is knitted or crocheted garments and clothing accessories — Chapter 62 is similar articles of woven fabric.\nNote 2: Garments of 61.03 include suits, ensembles, jackets, trousers of knitted fabric; 61.04 women/girls equivalent.\nNote 3: T-shirts, vests 61.09; jerseys/pullovers 61.10; swimwear 61.12; hosiery 61.15–61.17.\nNote 4: Accessories knitted (shawl, scarf in some cases) can be 61.17 or heading for specific article depending on dimensions and finish.\nExclusion: Woven garments Chapter 62\nExclusion: Fabric in pieces unstitched — fabric Chapter 50–60 by fibre\nExclusion: Surgical/medical garments sometimes 62.10/61.10 depending on fabric and use\nKey: 61 = knitted/crocheted; 62 = woven — thread/yarn count not determinative; construction is\nKey: 6105/6106 shirt/blouse knitted vs 6205/6206 woven"
+        },
+        {
+          "hs_code": "6206.30.30",
+          "description": "Other",
+          "distance": 0.2411002516746521,
+          "document": "HS 6206.30.30\nChapter 62\nWomen's or girls' blouses, shirts and shirt-blouses: | Of cotton: | Other:\nOther\nNote 1: This Chapter does not cover worn clothing (63.09) or textile articles 63.01–63.07 unless made up as garments.\nNote 2: Headings 62.01–62.08 cover woven men’s/women’s garments; 62.10 special garments (aprons, overalls, etc.).\nNote 3: Garment vs fabric: unstitched saree length is fabric (Ch.50–60), not 62; stitched or entered as garment may differ — generally unstitched textile for apparel use = fabric heading.\nNote 4: Bed linen, table linen 63.02–63.03 — not 62 unless worn as garment.\nExclusion: Knitted garments Chapter 61\nExclusion: Babies' certain goods per heading text\nExclusion: Seat covers for vehicles may be 62.11 or 63 depending\nKey: 62 woven clothing vs 61 knitted\nKey: 6205 men’s shirts vs 6206 women’s blouses — gender and cut"
+        },
+        {
+          "hs_code": "6209.20.20",
+          "description": "Blouses and shirts, except those imported as parts of sets (239)",
+          "distance": 0.2585074305534363,
+          "document": "HS 6209.20.20\nChapter 62\nBabies' garments and clothing accessories: | Of cotton:\nBlouses and shirts, except those imported as parts of sets (239)\nNote 1: This Chapter does not cover worn clothing (63.09) or textile articles 63.01–63.07 unless made up as garments.\nNote 2: Headings 62.01–62.08 cover woven men’s/women’s garments; 62.10 special garments (aprons, overalls, etc.).\nNote 3: Garment vs fabric: unstitched saree length is fabric (Ch.50–60), not 62; stitched or entered as garment may differ — generally unstitched textile for apparel use = fabric heading.\nNote 4: Bed linen, table linen 63.02–63.03 — not 62 unless worn as garment.\nExclusion: Knitted garments Chapter 61\nExclusion: Babies' certain goods per heading text\nExclusion: Seat covers for vehicles may be 62.11 or 63 depending\nKey: 62 woven clothing vs 61 knitted\nKey: 6205 men’s shirts vs 6206 women’s blouses — gender and cut"
+        },
+        {
+          "hs_code": "6206.40.25",
+          "description": "Containing 36 percent or more by weight of wool or fine animal hair",
+          "distance": 0.24543029069900513,
+          "document": "HS 6206.40.25\nChapter 62\nWomen's or girls' blouses, shirts and shirt-blouses: | Of man-made fibers: | Other:\nContaining 36 percent or more by weight of wool or fine animal hair\nNote 1: This Chapter does not cover worn clothing (63.09) or textile articles 63.01–63.07 unless made up as garments.\nNote 2: Headings 62.01–62.08 cover woven men’s/women’s garments; 62.10 special garments (aprons, overalls, etc.).\nNote 3: Garment vs fabric: unstitched saree length is fabric (Ch.50–60), not 62; stitched or entered as garment may differ — generally unstitched textile for apparel use = fabric heading.\nNote 4: Bed linen, table linen 63.02–63.03 — not 62 unless worn as garment.\nExclusion: Knitted garments Chapter 61\nExclusion: Babies' certain goods per heading text\nExclusion: Seat covers for vehicles may be 62.11 or 63 depending\nKey: 62 woven clothing vs 61 knitted\nKey: 6205 men’s shirts vs 6206 women’s blouses — gender and cut"
+        },
+        {
+          "hs_code": "6206.30.20",
+          "description": "Containing 36 percent or more by weight of flax fibers (341)",
+          "distance": 0.23691785335540771,
+          "document": "HS 6206.30.20\nChapter 62\nWomen's or girls' blouses, shirts and shirt-blouses: | Of cotton: | Other:\nContaining 36 percent or more by weight of flax fibers (341)\nNote 1: This Chapter does not cover worn clothing (63.09) or textile articles 63.01–63.07 unless made up as garments.\nNote 2: Headings 62.01–62.08 cover woven men’s/women’s garments; 62.10 special garments (aprons, overalls, etc.).\nNote 3: Garment vs fabric: unstitched saree length is fabric (Ch.50–60), not 62; stitched or entered as garment may differ — generally unstitched textile for apparel use = fabric heading.\nNote 4: Bed linen, table linen 63.02–63.03 — not 62 unless worn as garment.\nExclusion: Knitted garments Chapter 61\nExclusion: Babies' certain goods per heading text\nExclusion: Seat covers for vehicles may be 62.11 or 63 depending\nKey: 62 woven clothing vs 61 knitted\nKey: 6205 men’s shirts vs 6206 women’s blouses — gender and cut"
+        }
+      ],
+      "precedent_hits": [
+        {
+          "hs_code_ruled": "5007",
+          "ruling_id": "SYN/AAR/2023/00214",
+          "product_description": "Handloom Kanjivaram silk saree with zari border, unstitched",
+          "document": "Handloom Kanjivaram silk saree with zari border, unstitched\nhandloom kanjivaram silk saree with zari border, unstitched\n5007\nSilk woven fabric saree length unstitched classified as silk fabric/not garment."
+        },
+        {
+          "hs_code_ruled": "5007",
+          "ruling_id": "SYN/AAR/2022/00194",
+          "product_description": "Handloom Kanjivaram silk saree with zari border, unstitched",
+          "document": "Handloom Kanjivaram silk saree with zari border, unstitched\nhandloom kanjivaram silk saree with zari border, unstitched\n5007\nSilk woven fabric saree length unstitched classified as silk fabric/not garment."
+        },
+        {
+          "hs_code_ruled": "5007",
+          "ruling_id": "SYN/AAR/2022/00174",
+          "product_description": "Handloom Kanjivaram silk saree with zari border, unstitched",
+          "document": "Handloom Kanjivaram silk saree with zari border, unstitched\nhandloom kanjivaram silk saree with zari border, unstitched\n5007\nSilk woven fabric saree length unstitched classified as silk fabric/not garment."
+        }
+      ]
+    },
+    {
+      "id": "atlas_train_03757",
+      "title": "What is the HTS US Code for a jersey t-shirt and a pair of briefs for boys made of 100% cotton from Thailand?",
+      "tier": "atlas_thailand_origin",
+      "category": "textile",
+      "india_specificity": null,
+      "expected_hs4": "6107",
+      "got_hs4": "6107",
+      "got_hs_full": "6107.11.00",
+      "match4": true,
+      "confidence": 0.95,
+      "confidence_label": "High confidence — Safe to ship",
+      "identity_step": "Product identified as: a casual, everyday t-shirt and a pair of undergarments for boys made of 100% cotton",
+      "seconds": 8.87,
+      "error": null,
+      "notes": "ATLAS CBP CROSS ruling, thailand-origin (TH)",
+      "retrieved_hs_hits": [
+        {
+          "hs_code": "6107.11.00",
+          "description": "Of cotton",
+          "distance": 0.28406649827957153,
+          "document": "HS 6107.11.00\nChapter 61\nMen's or boys' underpants, briefs, nightshirts, pajamas, bathrobes, dressing gowns and similar articles, knitted or crocheted: | Underpants and briefs:\nOf cotton\nNote 1: Chapter 61 is knitted or crocheted garments and clothing accessories — Chapter 62 is similar articles of woven fabric.\nNote 2: Garments of 61.03 include suits, ensembles, jackets, trousers of knitted fabric; 61.04 women/girls equivalent.\nNote 3: T-shirts, vests 61.09; jerseys/pullovers 61.10; swimwear 61.12; hosiery 61.15–61.17.\nNote 4: Accessories knitted (shawl, scarf in some cases) can be 61.17 or heading for specific article depending on dimensions and finish.\nExclusion: Woven garments Chapter 62\nExclusion: Fabric in pieces unstitched — fabric Chapter 50–60 by fibre\nExclusion: Surgical/medical garments sometimes 62.10/61.10 depending on fabric and use\nKey: 61 = knitted/crocheted; 62 = woven — thread/yarn count not determinative; construction is\nKey: 6105/6106 shirt/blouse knitted vs 6205/6206 woven"
+        },
+        {
+          "hs_code": "6107.19.90",
+          "description": "Other (852)",
+          "distance": 0.2852838635444641,
+          "document": "HS 6107.19.90\nChapter 61\nMen's or boys' underpants, briefs, nightshirts, pajamas, bathrobes, dressing gowns and similar articles, knitted or crocheted: | Underpants and briefs: | Of other textile materials:\nOther (852)\nNote 1: Chapter 61 is knitted or crocheted garments and clothing accessories — Chapter 62 is similar articles of woven fabric.\nNote 2: Garments of 61.03 include suits, ensembles, jackets, trousers of knitted fabric; 61.04 women/girls equivalent.\nNote 3: T-shirts, vests 61.09; jerseys/pullovers 61.10; swimwear 61.12; hosiery 61.15–61.17.\nNote 4: Accessories knitted (shawl, scarf in some cases) can be 61.17 or heading for specific article depending on dimensions and finish.\nExclusion: Woven garments Chapter 62\nExclusion: Fabric in pieces unstitched — fabric Chapter 50–60 by fibre\nExclusion: Surgical/medical garments sometimes 62.10/61.10 depending on fabric and use\nKey: 61 = knitted/crocheted; 62 = woven — thread/yarn count not determinative; construction is\nKey: 6105/6106 shirt/blouse knitted vs 6205/6206 woven"
+        },
+        {
+          "hs_code": "6107.12.00",
+          "description": "Of man-made fibers",
+          "distance": 0.2821909785270691,
+          "document": "HS 6107.12.00\nChapter 61\nMen's or boys' underpants, briefs, nightshirts, pajamas, bathrobes, dressing gowns and similar articles, knitted or crocheted: | Underpants and briefs:\nOf man-made fibers\nNote 1: Chapter 61 is knitted or crocheted garments and clothing accessories — Chapter 62 is similar articles of woven fabric.\nNote 2: Garments of 61.03 include suits, ensembles, jackets, trousers of knitted fabric; 61.04 women/girls equivalent.\nNote 3: T-shirts, vests 61.09; jerseys/pullovers 61.10; swimwear 61.12; hosiery 61.15–61.17.\nNote 4: Accessories knitted (shawl, scarf in some cases) can be 61.17 or heading for specific article depending on dimensions and finish.\nExclusion: Woven garments Chapter 62\nExclusion: Fabric in pieces unstitched — fabric Chapter 50–60 by fibre\nExclusion: Surgical/medical garments sometimes 62.10/61.10 depending on fabric and use\nKey: 61 = knitted/crocheted; 62 = woven — thread/yarn count not determinative; construction is\nKey: 6105/6106 shirt/blouse knitted vs 6205/6206 woven"
+        },
+        {
+          "hs_code": "6107.21.00",
+          "description": "Of cotton",
+          "distance": 0.2899046540260315,
+          "document": "HS 6107.21.00\nChapter 61\nMen's or boys' underpants, briefs, nightshirts, pajamas, bathrobes, dressing gowns and similar articles, knitted or crocheted: | Nightshirts and pajamas:\nOf cotton\nNote 1: Chapter 61 is knitted or crocheted garments and clothing accessories — Chapter 62 is similar articles of woven fabric.\nNote 2: Garments of 61.03 include suits, ensembles, jackets, trousers of knitted fabric; 61.04 women/girls equivalent.\nNote 3: T-shirts, vests 61.09; jerseys/pullovers 61.10; swimwear 61.12; hosiery 61.15–61.17.\nNote 4: Accessories knitted (shawl, scarf in some cases) can be 61.17 or heading for specific article depending on dimensions and finish.\nExclusion: Woven garments Chapter 62\nExclusion: Fabric in pieces unstitched — fabric Chapter 50–60 by fibre\nExclusion: Surgical/medical garments sometimes 62.10/61.10 depending on fabric and use\nKey: 61 = knitted/crocheted; 62 = woven — thread/yarn count not determinative; construction is\nKey: 6105/6106 shirt/blouse knitted vs 6205/6206 woven"
+        },
+        {
+          "hs_code": "6107.22.00",
+          "description": "Of man-made fibers",
+          "distance": 0.2891923785209656,
+          "document": "HS 6107.22.00\nChapter 61\nMen's or boys' underpants, briefs, nightshirts, pajamas, bathrobes, dressing gowns and similar articles, knitted or crocheted: | Nightshirts and pajamas:\nOf man-made fibers\nNote 1: Chapter 61 is knitted or crocheted garments and clothing accessories — Chapter 62 is similar articles of woven fabric.\nNote 2: Garments of 61.03 include suits, ensembles, jackets, trousers of knitted fabric; 61.04 women/girls equivalent.\nNote 3: T-shirts, vests 61.09; jerseys/pullovers 61.10; swimwear 61.12; hosiery 61.15–61.17.\nNote 4: Accessories knitted (shawl, scarf in some cases) can be 61.17 or heading for specific article depending on dimensions and finish.\nExclusion: Woven garments Chapter 62\nExclusion: Fabric in pieces unstitched — fabric Chapter 50–60 by fibre\nExclusion: Surgical/medical garments sometimes 62.10/61.10 depending on fabric and use\nKey: 61 = knitted/crocheted; 62 = woven — thread/yarn count not determinative; construction is\nKey: 6105/6106 shirt/blouse knitted vs 6205/6206 woven"
+        },
+        {
+          "hs_code": "6107.19.10",
+          "description": "Containing 70 percent or more by weight of silk or silk waste (752)",
+          "distance": 0.2874159812927246,
+          "document": "HS 6107.19.10\nChapter 61\nMen's or boys' underpants, briefs, nightshirts, pajamas, bathrobes, dressing gowns and similar articles, knitted or crocheted: | Underpants and briefs: | Of other textile materials:\nContaining 70 percent or more by weight of silk or silk waste (752)\nNote 1: Chapter 61 is knitted or crocheted garments and clothing accessories — Chapter 62 is similar articles of woven fabric.\nNote 2: Garments of 61.03 include suits, ensembles, jackets, trousers of knitted fabric; 61.04 women/girls equivalent.\nNote 3: T-shirts, vests 61.09; jerseys/pullovers 61.10; swimwear 61.12; hosiery 61.15–61.17.\nNote 4: Accessories knitted (shawl, scarf in some cases) can be 61.17 or heading for specific article depending on dimensions and finish.\nExclusion: Woven garments Chapter 62\nExclusion: Fabric in pieces unstitched — fabric Chapter 50–60 by fibre\nExclusion: Surgical/medical garments sometimes 62.10/61.10 depending on fabric and use\nKey: 61 = knitted/crocheted; 62 = woven — thread/yarn count not determinative; construction is\nKey: 6105/6106 shirt/blouse knitted vs 6205/6206 woven"
+        }
+      ],
+      "precedent_hits": [
+        {
+          "hs_code_ruled": "5208",
+          "ruling_id": "SYN/AAR/2023/00213",
+          "product_description": "Handwoven pure cotton kurta fabric piece goods, not stitched garment",
+          "document": "Handwoven pure cotton kurta fabric piece goods, not stitched garment\nhandwoven pure cotton kurta fabric piece goods, not stitched garment\n5208\nWoven cotton fabric in piece → Chapter 52, not made-up garment Ch.62."
+        },
+        {
+          "hs_code_ruled": "5208",
+          "ruling_id": "SYN/AAR/2022/00193",
+          "product_description": "Handwoven pure cotton kurta fabric piece goods, not stitched garment",
+          "document": "Handwoven pure cotton kurta fabric piece goods, not stitched garment\nhandwoven pure cotton kurta fabric piece goods, not stitched garment\n5208\nWoven cotton fabric in piece → Chapter 52, not made-up garment Ch.62."
+        },
+        {
+          "hs_code_ruled": "5208",
+          "ruling_id": "SYN/AAR/2022/00183",
+          "product_description": "Handwoven pure cotton kurta fabric piece goods, not stitched garment",
+          "document": "Handwoven pure cotton kurta fabric piece goods, not stitched garment\nhandwoven pure cotton kurta fabric piece goods, not stitched garment\n5208\nWoven cotton fabric in piece → Chapter 52, not made-up garment Ch.62."
+        }
+      ]
+    },
+    {
+      "id": "atlas_train_05252",
+      "title": "What is the HTS US Code for boys knit garments from Thailand, specifically a sweater-like cardigan and pants made from cotton and polyester?",
+      "tier": "atlas_thailand_origin",
+      "category": "textile",
+      "india_specificity": null,
+      "expected_hs4": "6111",
+      "got_hs4": "6203",
+      "got_hs_full": "6203.39.10",
+      "match4": false,
+      "confidence": 0.95,
+      "confidence_label": "High confidence — Safe to ship",
+      "identity_step": "Product identified as: boys' knit sweater-like cardigan and pants made from cotton and polyester",
+      "seconds": 9.14,
+      "error": null,
+      "notes": "ATLAS CBP CROSS ruling, thailand-origin (TH)",
+      "retrieved_hs_hits": [
+        {
+          "hs_code": "6103.39.10",
+          "description": "Of artificial fibers (633)",
+          "distance": 0.28252744674682617,
+          "document": "HS 6103.39.10\nChapter 61\nMen's or boys' suits, ensembles, suit-type jackets, blazers, trousers, bib and brace overalls, breeches and shorts (other than swimwear), knitted or crocheted: | Suit-type jackets and blazers: | Of other textile materials:\nOf artificial fibers (633)\nNote 1: Chapter 61 is knitted or crocheted garments and clothing accessories — Chapter 62 is similar articles of woven fabric.\nNote 2: Garments of 61.03 include suits, ensembles, jackets, trousers of knitted fabric; 61.04 women/girls equivalent.\nNote 3: T-shirts, vests 61.09; jerseys/pullovers 61.10; swimwear 61.12; hosiery 61.15–61.17.\nNote 4: Accessories knitted (shawl, scarf in some cases) can be 61.17 or heading for specific article depending on dimensions and finish.\nExclusion: Woven garments Chapter 62\nExclusion: Fabric in pieces unstitched — fabric Chapter 50–60 by fibre\nExclusion: Surgical/medical garments sometimes 62.10/61.10 depending on fabric and use\nKey: 61 = knitted/crocheted; 62 = woven — thread/yarn count not determinative; construction is\nKey: 6105/6106 shirt/blouse knitted vs 6205/6206 woven"
+        },
+        {
+          "hs_code": "6203.31.50",
+          "description": "Of worsted wool fabric, made of wool yarn having an average fiber diameter of 18.5 microns or less",
+          "distance": 0.2806055545806885,
+          "document": "HS 6203.31.50\nChapter 62\nMen's or boys' suits, ensembles, suit-type jackets, blazers, trousers, bib and brace overalls,   breeches and shorts (other than swimwear): | Suit-type jackets and blazers: | Of wool or fine animal hair:\nOf worsted wool fabric, made of wool yarn having an average fiber diameter of 18.5 microns or less\nNote 1: This Chapter does not cover worn clothing (63.09) or textile articles 63.01–63.07 unless made up as garments.\nNote 2: Headings 62.01–62.08 cover woven men’s/women’s garments; 62.10 special garments (aprons, overalls, etc.).\nNote 3: Garment vs fabric: unstitched saree length is fabric (Ch.50–60), not 62; stitched or entered as garment may differ — generally unstitched textile for apparel use = fabric heading.\nNote 4: Bed linen, table linen 63.02–63.03 — not 62 unless worn as garment.\nExclusion: Knitted garments Chapter 61\nExclusion: Babies' certain goods per heading text\nExclusion: Seat covers for vehicles may be 62.11 or 63 depending\nKey: 62 woven clothing vs 61 knitted\nKey: 6205 men’s shirts vs 6206 women’s blouses — gender and cut"
+        },
+        {
+          "hs_code": "6207.29.10",
+          "description": "Containing 70 percent or more by weight of silk or silk waste (751)",
+          "distance": 0.2898244261741638,
+          "document": "HS 6207.29.10\nChapter 62\nMen's or boys' singlets and other undershirts, underpants, briefs, nightshirts, pajamas, bathrobes,   dressing gowns and similar articles: | Nightshirts and pajamas: | Of other textile materials:\nContaining 70 percent or more by weight of silk or silk waste (751)\nNote 1: This Chapter does not cover worn clothing (63.09) or textile articles 63.01–63.07 unless made up as garments.\nNote 2: Headings 62.01–62.08 cover woven men’s/women’s garments; 62.10 special garments (aprons, overalls, etc.).\nNote 3: Garment vs fabric: unstitched saree length is fabric (Ch.50–60), not 62; stitched or entered as garment may differ — generally unstitched textile for apparel use = fabric heading.\nNote 4: Bed linen, table linen 63.02–63.03 — not 62 unless worn as garment.\nExclusion: Knitted garments Chapter 61\nExclusion: Babies' certain goods per heading text\nExclusion: Seat covers for vehicles may be 62.11 or 63 depending\nKey: 62 woven clothing vs 61 knitted\nKey: 6205 men’s shirts vs 6206 women’s blouses — gender and cut"
+        },
+        {
+          "hs_code": "6203.32.10",
+          "description": "Containing 36 percent or more by weight of flax fibers (333)",
+          "distance": 0.28736209869384766,
+          "document": "HS 6203.32.10\nChapter 62\nMen's or boys' suits, ensembles, suit-type jackets, blazers, trousers, bib and brace overalls,   breeches and shorts (other than swimwear): | Suit-type jackets and blazers: | Of cotton:\nContaining 36 percent or more by weight of flax fibers (333)\nNote 1: This Chapter does not cover worn clothing (63.09) or textile articles 63.01–63.07 unless made up as garments.\nNote 2: Headings 62.01–62.08 cover woven men’s/women’s garments; 62.10 special garments (aprons, overalls, etc.).\nNote 3: Garment vs fabric: unstitched saree length is fabric (Ch.50–60), not 62; stitched or entered as garment may differ — generally unstitched textile for apparel use = fabric heading.\nNote 4: Bed linen, table linen 63.02–63.03 — not 62 unless worn as garment.\nExclusion: Knitted garments Chapter 61\nExclusion: Babies' certain goods per heading text\nExclusion: Seat covers for vehicles may be 62.11 or 63 depending\nKey: 62 woven clothing vs 61 knitted\nKey: 6205 men’s shirts vs 6206 women’s blouses — gender and cut"
+        },
+        {
+          "hs_code": "6210.40.15",
+          "description": "Having an outer surface impregnated, coated, cover or laminated with rubber or plastics material which completely obscures the underlying fabric",
+          "distance": 0.2907599210739136,
+          "document": "HS 6210.40.15\nChapter 62\nGarments, made up of fabrics of heading 5602, 5603, 5903, 5906 or 5907: | Other men's or boys' garments: | Recreational performance outerwear: | Of man-made fibers:\nHaving an outer surface impregnated, coated, cover or laminated with rubber or plastics material which completely obscures the underlying fabric\nNote 1: This Chapter does not cover worn clothing (63.09) or textile articles 63.01–63.07 unless made up as garments.\nNote 2: Headings 62.01–62.08 cover woven men’s/women’s garments; 62.10 special garments (aprons, overalls, etc.).\nNote 3: Garment vs fabric: unstitched saree length is fabric (Ch.50–60), not 62; stitched or entered as garment may differ — generally unstitched textile for apparel use = fabric heading.\nNote 4: Bed linen, table linen 63.02–63.03 — not 62 unless worn as garment.\nExclusion: Knitted garments Chapter 61\nExclusion: Babies' certain goods per heading text\nExclusion: Seat covers for vehicles may be 62.11 or 63 depending\nKey: 62 woven clothing vs 61 knitted\nKey: 6205 men’s shirts vs 6206 women’s blouses — gender and cut"
+        },
+        {
+          "hs_code": "6203.39.50",
+          "description": "Containing 70 percent or more by weight of silk or silk waste (733)",
+          "distance": 0.285020649433136,
+          "document": "HS 6203.39.50\nChapter 62\nMen's or boys' suits, ensembles, suit-type jackets, blazers, trousers, bib and brace overalls,   breeches and shorts (other than swimwear): | Suit-type jackets and blazers: | Of other textile materials:\nContaining 70 percent or more by weight of silk or silk waste (733)\nNote 1: This Chapter does not cover worn clothing (63.09) or textile articles 63.01–63.07 unless made up as garments.\nNote 2: Headings 62.01–62.08 cover woven men’s/women’s garments; 62.10 special garments (aprons, overalls, etc.).\nNote 3: Garment vs fabric: unstitched saree length is fabric (Ch.50–60), not 62; stitched or entered as garment may differ — generally unstitched textile for apparel use = fabric heading.\nNote 4: Bed linen, table linen 63.02–63.03 — not 62 unless worn as garment.\nExclusion: Knitted garments Chapter 61\nExclusion: Babies' certain goods per heading text\nExclusion: Seat covers for vehicles may be 62.11 or 63 depending\nKey: 62 woven clothing vs 61 knitted\nKey: 6205 men’s shirts vs 6206 women’s blouses — gender and cut"
+        }
+      ],
+      "precedent_hits": [
+        {
+          "hs_code_ruled": "5208",
+          "ruling_id": "SYN/AAR/2023/00213",
+          "product_description": "Handwoven pure cotton kurta fabric piece goods, not stitched garment",
+          "document": "Handwoven pure cotton kurta fabric piece goods, not stitched garment\nhandwoven pure cotton kurta fabric piece goods, not stitched garment\n5208\nWoven cotton fabric in piece → Chapter 52, not made-up garment Ch.62."
+        },
+        {
+          "hs_code_ruled": "5208",
+          "ruling_id": "SYN/AAR/2022/00203",
+          "product_description": "Handwoven pure cotton kurta fabric piece goods, not stitched garment",
+          "document": "Handwoven pure cotton kurta fabric piece goods, not stitched garment\nhandwoven pure cotton kurta fabric piece goods, not stitched garment\n5208\nWoven cotton fabric in piece → Chapter 52, not made-up garment Ch.62."
+        },
+        {
+          "hs_code_ruled": "5208",
+          "ruling_id": "SYN/AAR/2022/00193",
+          "product_description": "Handwoven pure cotton kurta fabric piece goods, not stitched garment",
+          "document": "Handwoven pure cotton kurta fabric piece goods, not stitched garment\nhandwoven pure cotton kurta fabric piece goods, not stitched garment\n5208\nWoven cotton fabric in piece → Chapter 52, not made-up garment Ch.62."
+        }
+      ]
+    },
+    {
+      "id": "atlas_train_02052",
+      "title": "What is the HTS US Code for an infant's footed stretchsuit, vest, undershirt, creeper, and cap from Thailand?",
+      "tier": "atlas_thailand_origin",
+      "category": "textile",
+      "india_specificity": null,
+      "expected_hs4": "6111",
+      "got_hs4": "6209",
+      "got_hs_full": "6209.90.20",
+      "match4": false,
+      "confidence": 0.95,
+      "confidence_label": "High confidence — Safe to ship",
+      "identity_step": "Product identified as: a one-piece garment for infants, consisting of a footed stretchsuit, vest, undershirt, creeper, and cap, likely made from a stretchy synthetic or cotton material, used for casual wear or sleepwear",
+      "seconds": 9.23,
+      "error": null,
+      "notes": "ATLAS CBP CROSS ruling, thailand-origin (TH)",
+      "retrieved_hs_hits": [
+        {
+          "hs_code": "6208.29.90",
+          "description": "Other",
+          "distance": 0.25299161672592163,
+          "document": "HS 6208.29.90\nChapter 62\nWomen's or girls' singlets and other undershirts, slips, petticoats, briefs, panties, nightdresses,   pajamas, negligees, bathrobes, dressing gowns and similar articles: | Nightdresses and pajamas: | Of other textile materials:\nOther\nNote 1: This Chapter does not cover worn clothing (63.09) or textile articles 63.01–63.07 unless made up as garments.\nNote 2: Headings 62.01–62.08 cover woven men’s/women’s garments; 62.10 special garments (aprons, overalls, etc.).\nNote 3: Garment vs fabric: unstitched saree length is fabric (Ch.50–60), not 62; stitched or entered as garment may differ — generally unstitched textile for apparel use = fabric heading.\nNote 4: Bed linen, table linen 63.02–63.03 — not 62 unless worn as garment.\nExclusion: Knitted garments Chapter 61\nExclusion: Babies' certain goods per heading text\nExclusion: Seat covers for vehicles may be 62.11 or 63 depending\nKey: 62 woven clothing vs 61 knitted\nKey: 6205 men’s shirts vs 6206 women’s blouses — gender and cut"
+        },
+        {
+          "hs_code": "6203.43.65",
+          "description": "Certified hand-loomed and folklore products (647)",
+          "distance": 0.2518068552017212,
+          "document": "HS 6203.43.65\nChapter 62\nMen's or boys' suits, ensembles, suit-type jackets, blazers, trousers, bib and brace overalls,   breeches and shorts (other than swimwear): | Trousers, bib and brace overalls, breeches and shorts: | Of synthetic fibers: | Other: | Other: | Other:\nCertified hand-loomed and folklore products (647)\nNote 1: This Chapter does not cover worn clothing (63.09) or textile articles 63.01–63.07 unless made up as garments.\nNote 2: Headings 62.01–62.08 cover woven men’s/women’s garments; 62.10 special garments (aprons, overalls, etc.).\nNote 3: Garment vs fabric: unstitched saree length is fabric (Ch.50–60), not 62; stitched or entered as garment may differ — generally unstitched textile for apparel use = fabric heading.\nNote 4: Bed linen, table linen 63.02–63.03 — not 62 unless worn as garment.\nExclusion: Knitted garments Chapter 61\nExclusion: Babies' certain goods per heading text\nExclusion: Seat covers for vehicles may be 62.11 or 63 depending\nKey: 62 woven clothing vs 61 knitted\nKey: 6205 men’s shirts vs 6206 women’s blouses — gender and cut"
+        },
+        {
+          "hs_code": "6209.30.20",
+          "description": "Trousers, breeches and shorts, except those imported as parts of sets (239)",
+          "distance": 0.23764389753341675,
+          "document": "HS 6209.30.20\nChapter 62\nBabies' garments and clothing accessories: | Of synthetic fibers:\nTrousers, breeches and shorts, except those imported as parts of sets (239)\nNote 1: This Chapter does not cover worn clothing (63.09) or textile articles 63.01–63.07 unless made up as garments.\nNote 2: Headings 62.01–62.08 cover woven men’s/women’s garments; 62.10 special garments (aprons, overalls, etc.).\nNote 3: Garment vs fabric: unstitched saree length is fabric (Ch.50–60), not 62; stitched or entered as garment may differ — generally unstitched textile for apparel use = fabric heading.\nNote 4: Bed linen, table linen 63.02–63.03 — not 62 unless worn as garment.\nExclusion: Knitted garments Chapter 61\nExclusion: Babies' certain goods per heading text\nExclusion: Seat covers for vehicles may be 62.11 or 63 depending\nKey: 62 woven clothing vs 61 knitted\nKey: 6205 men’s shirts vs 6206 women’s blouses — gender and cut"
+        },
+        {
+          "hs_code": "6203.49.35",
+          "description": "Certified hand-loomed and folklore products",
+          "distance": 0.25365346670150757,
+          "document": "HS 6203.49.35\nChapter 62\nMen's or boys' suits, ensembles, suit-type jackets, blazers, trousers, bib and brace overalls,   breeches and shorts (other than swimwear): | Trousers, bib and brace overalls, breeches and shorts: | Of other textile materials: | Other: | Of artificial fibers: | Trousers, breeches and shorts:\nCertified hand-loomed and folklore products\nNote 1: This Chapter does not cover worn clothing (63.09) or textile articles 63.01–63.07 unless made up as garments.\nNote 2: Headings 62.01–62.08 cover woven men’s/women’s garments; 62.10 special garments (aprons, overalls, etc.).\nNote 3: Garment vs fabric: unstitched saree length is fabric (Ch.50–60), not 62; stitched or entered as garment may differ — generally unstitched textile for apparel use = fabric heading.\nNote 4: Bed linen, table linen 63.02–63.03 — not 62 unless worn as garment.\nExclusion: Knitted garments Chapter 61\nExclusion: Babies' certain goods per heading text\nExclusion: Seat covers for vehicles may be 62.11 or 63 depending\nKey: 62 woven clothing vs 61 knitted\nKey: 6205 men’s shirts vs 6206 women’s blouses — gender and cut"
+        },
+        {
+          "hs_code": "6209.90.20",
+          "description": "Trousers, breeches and shorts, except those imported as parts of sets (239)",
+          "distance": 0.23053669929504395,
+          "document": "HS 6209.90.20\nChapter 62\nBabies' garments and clothing accessories: | Of other textile materials: | Of artificial fibers:\nTrousers, breeches and shorts, except those imported as parts of sets (239)\nNote 1: This Chapter does not cover worn clothing (63.09) or textile articles 63.01–63.07 unless made up as garments.\nNote 2: Headings 62.01–62.08 cover woven men’s/women’s garments; 62.10 special garments (aprons, overalls, etc.).\nNote 3: Garment vs fabric: unstitched saree length is fabric (Ch.50–60), not 62; stitched or entered as garment may differ — generally unstitched textile for apparel use = fabric heading.\nNote 4: Bed linen, table linen 63.02–63.03 — not 62 unless worn as garment.\nExclusion: Knitted garments Chapter 61\nExclusion: Babies' certain goods per heading text\nExclusion: Seat covers for vehicles may be 62.11 or 63 depending\nKey: 62 woven clothing vs 61 knitted\nKey: 6205 men’s shirts vs 6206 women’s blouses — gender and cut"
+        },
+        {
+          "hs_code": "6209.20.30",
+          "description": "Trousers, breeches and shorts, except those imported as parts of sets (239)",
+          "distance": 0.24258512258529663,
+          "document": "HS 6209.20.30\nChapter 62\nBabies' garments and clothing accessories: | Of cotton: | Other:\nTrousers, breeches and shorts, except those imported as parts of sets (239)\nNote 1: This Chapter does not cover worn clothing (63.09) or textile articles 63.01–63.07 unless made up as garments.\nNote 2: Headings 62.01–62.08 cover woven men’s/women’s garments; 62.10 special garments (aprons, overalls, etc.).\nNote 3: Garment vs fabric: unstitched saree length is fabric (Ch.50–60), not 62; stitched or entered as garment may differ — generally unstitched textile for apparel use = fabric heading.\nNote 4: Bed linen, table linen 63.02–63.03 — not 62 unless worn as garment.\nExclusion: Knitted garments Chapter 61\nExclusion: Babies' certain goods per heading text\nExclusion: Seat covers for vehicles may be 62.11 or 63 depending\nKey: 62 woven clothing vs 61 knitted\nKey: 6205 men’s shirts vs 6206 women’s blouses — gender and cut"
+        }
+      ],
+      "precedent_hits": [
+        {
+          "hs_code_ruled": "5007",
+          "ruling_id": "SYN/AAR/2023/00214",
+          "product_description": "Handloom Kanjivaram silk saree with zari border, unstitched",
+          "document": "Handloom Kanjivaram silk saree with zari border, unstitched\nhandloom kanjivaram silk saree with zari border, unstitched\n5007\nSilk woven fabric saree length unstitched classified as silk fabric/not garment."
+        },
+        {
+          "hs_code_ruled": "5007",
+          "ruling_id": "SYN/AAR/2021/00154",
+          "product_description": "Handloom Kanjivaram silk saree with zari border, unstitched",
+          "document": "Handloom Kanjivaram silk saree with zari border, unstitched\nhandloom kanjivaram silk saree with zari border, unstitched\n5007\nSilk woven fabric saree length unstitched classified as silk fabric/not garment."
+        },
+        {
+          "hs_code_ruled": "5007",
+          "ruling_id": "SYN/AAR/2021/00134",
+          "product_description": "Handloom Kanjivaram silk saree with zari border, unstitched",
+          "document": "Handloom Kanjivaram silk saree with zari border, unstitched\nhandloom kanjivaram silk saree with zari border, unstitched\n5007\nSilk woven fabric saree length unstitched classified as silk fabric/not garment."
+        }
+      ]
+    },
+    {
+      "id": "atlas_train_14468",
+      "title": "What is the HTS US Code for circular welded black carbon steel pipes from Thailand?",
+      "tier": "atlas_thailand_origin",
+      "category": "general",
+      "india_specificity": null,
+      "expected_hs4": "7306",
+      "got_hs4": "7305",
+      "got_hs_full": "7305.31.40",
+      "match4": false,
+      "confidence": 0.95,
+      "confidence_label": "High confidence — Safe to ship",
+      "identity_step": "Product identified as: circular welded black carbon steel pipes",
+      "seconds": 8.13,
+      "error": null,
+      "notes": "ATLAS CBP CROSS ruling, thailand-origin (TH)",
+      "retrieved_hs_hits": [
+        {
+          "hs_code": "7305.31.40",
+          "description": "Of iron or nonalloy steel",
+          "distance": 0.3291957974433899,
+          "document": "HS 7305.31.40\nChapter 73\nOther tubes and pipes (for example, welded, riveted or similarly closed), having circular cross sections, the external diameter of which exceeds 406.4 mm, of iron or steel: | Other, welded: | Longitudinally welded: | Other:\nOf iron or nonalloy steel"
+        },
+        {
+          "hs_code": "7305.12.10",
+          "description": "Of iron or nonalloy steel",
+          "distance": 0.3191332221031189,
+          "document": "HS 7305.12.10\nChapter 73\nOther tubes and pipes (for example, welded, riveted or similarly closed), having circular cross sections, the external diameter of which exceeds 406.4 mm, of iron or steel: | Line pipe of a kind used for oil or gas pipelines: | Other, longitudinally welded:\nOf iron or nonalloy steel"
+        },
+        {
+          "hs_code": "7305.11.10",
+          "description": "Of iron or nonalloy steel",
+          "distance": 0.3142769932746887,
+          "document": "HS 7305.11.10\nChapter 73\nOther tubes and pipes (for example, welded, riveted or similarly closed), having circular cross sections, the external diameter of which exceeds 406.4 mm, of iron or steel: | Line pipe of a kind used for oil or gas pipelines: | Longitudinally submerged arc welded:\nOf iron or nonalloy steel"
+        },
+        {
+          "hs_code": "7305.11.50",
+          "description": "Of alloy steel",
+          "distance": 0.3216583728790283,
+          "document": "HS 7305.11.50\nChapter 73\nOther tubes and pipes (for example, welded, riveted or similarly closed), having circular cross sections, the external diameter of which exceeds 406.4 mm, of iron or steel: | Line pipe of a kind used for oil or gas pipelines: | Longitudinally submerged arc welded:\nOf alloy steel"
+        },
+        {
+          "hs_code": "7305.90.10",
+          "description": "Of iron or nonalloy steel",
+          "distance": 0.32926732301712036,
+          "document": "HS 7305.90.10\nChapter 73\nOther tubes and pipes (for example, welded, riveted or similarly closed), having circular cross sections, the external diameter of which exceeds 406.4 mm, of iron or steel: | Other:\nOf iron or nonalloy steel"
+        },
+        {
+          "hs_code": "7305.12.50",
+          "description": "Of alloy steel",
+          "distance": 0.3265867233276367,
+          "document": "HS 7305.12.50\nChapter 73\nOther tubes and pipes (for example, welded, riveted or similarly closed), having circular cross sections, the external diameter of which exceeds 406.4 mm, of iron or steel: | Line pipe of a kind used for oil or gas pipelines: | Other, longitudinally welded:\nOf alloy steel"
+        }
+      ],
+      "precedent_hits": [
+        {
+          "hs_code_ruled": "8306",
+          "ruling_id": "SYN/AAR/2022/00185",
+          "product_description": "Brass dokra figurine for table display, lost-wax cast",
+          "document": "Brass dokra figurine for table display, lost-wax cast\nbrass dokra figurine for table display, lost-wax cast\n8306\nBase metal small statuette / ornament for domestic use → base metal articles."
+        },
+        {
+          "hs_code_ruled": "8306",
+          "ruling_id": "SYN/AAR/2021/00155",
+          "product_description": "Brass dokra figurine for table display, lost-wax cast",
+          "document": "Brass dokra figurine for table display, lost-wax cast\nbrass dokra figurine for table display, lost-wax cast\n8306\nBase metal small statuette / ornament for domestic use → base metal articles."
+        },
+        {
+          "hs_code_ruled": "8306",
+          "ruling_id": "SYN/AAR/2021/00145",
+          "product_description": "Brass dokra figurine for table display, lost-wax cast",
+          "document": "Brass dokra figurine for table display, lost-wax cast\nbrass dokra figurine for table display, lost-wax cast\n8306\nBase metal small statuette / ornament for domestic use → base metal articles."
+        }
+      ]
+    },
+    {
+      "id": "atlas_train_13677",
+      "title": "What is the HTS US Code for a Round Noggin Vest for infants wear from Thailand?",
+      "tier": "atlas_thailand_origin",
+      "category": "general",
+      "india_specificity": null,
+      "expected_hs4": "6111",
+      "got_hs4": "6209",
+      "got_hs_full": "6209.20.10",
+      "match4": false,
+      "confidence": 0.95,
+      "confidence_label": "High confidence — Safe to ship",
+      "identity_step": "Product identified as: round protective vest for infants, likely made of foam or plastic, used for safety and protection",
+      "seconds": 9.34,
+      "error": null,
+      "notes": "ATLAS CBP CROSS ruling, thailand-origin (TH)",
+      "retrieved_hs_hits": [
+        {
+          "hs_code": "6209.20.10",
+          "description": "Dresses (239)",
+          "distance": 0.3210113048553467,
+          "document": "HS 6209.20.10\nChapter 62\nBabies' garments and clothing accessories: | Of cotton:\nDresses (239)\nNote 1: This Chapter does not cover worn clothing (63.09) or textile articles 63.01–63.07 unless made up as garments.\nNote 2: Headings 62.01–62.08 cover woven men’s/women’s garments; 62.10 special garments (aprons, overalls, etc.).\nNote 3: Garment vs fabric: unstitched saree length is fabric (Ch.50–60), not 62; stitched or entered as garment may differ — generally unstitched textile for apparel use = fabric heading.\nNote 4: Bed linen, table linen 63.02–63.03 — not 62 unless worn as garment.\nExclusion: Knitted garments Chapter 61\nExclusion: Babies' certain goods per heading text\nExclusion: Seat covers for vehicles may be 62.11 or 63 depending\nKey: 62 woven clothing vs 61 knitted\nKey: 6205 men’s shirts vs 6206 women’s blouses — gender and cut"
+        },
+        {
+          "hs_code": "6209.20.50",
+          "description": "Other",
+          "distance": 0.3189207911491394,
+          "document": "HS 6209.20.50\nChapter 62\nBabies' garments and clothing accessories: | Of cotton: | Other:\nOther\nNote 1: This Chapter does not cover worn clothing (63.09) or textile articles 63.01–63.07 unless made up as garments.\nNote 2: Headings 62.01–62.08 cover woven men’s/women’s garments; 62.10 special garments (aprons, overalls, etc.).\nNote 3: Garment vs fabric: unstitched saree length is fabric (Ch.50–60), not 62; stitched or entered as garment may differ — generally unstitched textile for apparel use = fabric heading.\nNote 4: Bed linen, table linen 63.02–63.03 — not 62 unless worn as garment.\nExclusion: Knitted garments Chapter 61\nExclusion: Babies' certain goods per heading text\nExclusion: Seat covers for vehicles may be 62.11 or 63 depending\nKey: 62 woven clothing vs 61 knitted\nKey: 6205 men’s shirts vs 6206 women’s blouses — gender and cut"
+        },
+        {
+          "hs_code": "6209.90.90",
+          "description": "Other (839)",
+          "distance": 0.31566452980041504,
+          "document": "HS 6209.90.90\nChapter 62\nBabies' garments and clothing accessories: | Of other textile materials:\nOther (839)\nNote 1: This Chapter does not cover worn clothing (63.09) or textile articles 63.01–63.07 unless made up as garments.\nNote 2: Headings 62.01–62.08 cover woven men’s/women’s garments; 62.10 special garments (aprons, overalls, etc.).\nNote 3: Garment vs fabric: unstitched saree length is fabric (Ch.50–60), not 62; stitched or entered as garment may differ — generally unstitched textile for apparel use = fabric heading.\nNote 4: Bed linen, table linen 63.02–63.03 — not 62 unless worn as garment.\nExclusion: Knitted garments Chapter 61\nExclusion: Babies' certain goods per heading text\nExclusion: Seat covers for vehicles may be 62.11 or 63 depending\nKey: 62 woven clothing vs 61 knitted\nKey: 6205 men’s shirts vs 6206 women’s blouses — gender and cut"
+        },
+        {
+          "hs_code": "6209.90.10",
+          "description": "Blouses and shirts, except those imported as parts of sets (239)",
+          "distance": 0.3111615777015686,
+          "document": "HS 6209.90.10\nChapter 62\nBabies' garments and clothing accessories: | Of other textile materials: | Of artificial fibers:\nBlouses and shirts, except those imported as parts of sets (239)\nNote 1: This Chapter does not cover worn clothing (63.09) or textile articles 63.01–63.07 unless made up as garments.\nNote 2: Headings 62.01–62.08 cover woven men’s/women’s garments; 62.10 special garments (aprons, overalls, etc.).\nNote 3: Garment vs fabric: unstitched saree length is fabric (Ch.50–60), not 62; stitched or entered as garment may differ — generally unstitched textile for apparel use = fabric heading.\nNote 4: Bed linen, table linen 63.02–63.03 — not 62 unless worn as garment.\nExclusion: Knitted garments Chapter 61\nExclusion: Babies' certain goods per heading text\nExclusion: Seat covers for vehicles may be 62.11 or 63 depending\nKey: 62 woven clothing vs 61 knitted\nKey: 6205 men’s shirts vs 6206 women’s blouses — gender and cut"
+        },
+        {
+          "hs_code": "6209.90.20",
+          "description": "Trousers, breeches and shorts, except those imported as parts of sets (239)",
+          "distance": 0.3068637251853943,
+          "document": "HS 6209.90.20\nChapter 62\nBabies' garments and clothing accessories: | Of other textile materials: | Of artificial fibers:\nTrousers, breeches and shorts, except those imported as parts of sets (239)\nNote 1: This Chapter does not cover worn clothing (63.09) or textile articles 63.01–63.07 unless made up as garments.\nNote 2: Headings 62.01–62.08 cover woven men’s/women’s garments; 62.10 special garments (aprons, overalls, etc.).\nNote 3: Garment vs fabric: unstitched saree length is fabric (Ch.50–60), not 62; stitched or entered as garment may differ — generally unstitched textile for apparel use = fabric heading.\nNote 4: Bed linen, table linen 63.02–63.03 — not 62 unless worn as garment.\nExclusion: Knitted garments Chapter 61\nExclusion: Babies' certain goods per heading text\nExclusion: Seat covers for vehicles may be 62.11 or 63 depending\nKey: 62 woven clothing vs 61 knitted\nKey: 6205 men’s shirts vs 6206 women’s blouses — gender and cut"
+        },
+        {
+          "hs_code": "6209.30.20",
+          "description": "Trousers, breeches and shorts, except those imported as parts of sets (239)",
+          "distance": 0.30524808168411255,
+          "document": "HS 6209.30.20\nChapter 62\nBabies' garments and clothing accessories: | Of synthetic fibers:\nTrousers, breeches and shorts, except those imported as parts of sets (239)\nNote 1: This Chapter does not cover worn clothing (63.09) or textile articles 63.01–63.07 unless made up as garments.\nNote 2: Headings 62.01–62.08 cover woven men’s/women’s garments; 62.10 special garments (aprons, overalls, etc.).\nNote 3: Garment vs fabric: unstitched saree length is fabric (Ch.50–60), not 62; stitched or entered as garment may differ — generally unstitched textile for apparel use = fabric heading.\nNote 4: Bed linen, table linen 63.02–63.03 — not 62 unless worn as garment.\nExclusion: Knitted garments Chapter 61\nExclusion: Babies' certain goods per heading text\nExclusion: Seat covers for vehicles may be 62.11 or 63 depending\nKey: 62 woven clothing vs 61 knitted\nKey: 6205 men’s shirts vs 6206 women’s blouses — gender and cut"
+        }
+      ],
+      "precedent_hits": [
+        {
+          "hs_code_ruled": "5007",
+          "ruling_id": "SYN/AAR/2022/00204",
+          "product_description": "Handloom Kanjivaram silk saree with zari border, unstitched",
+          "document": "Handloom Kanjivaram silk saree with zari border, unstitched\nhandloom kanjivaram silk saree with zari border, unstitched\n5007\nSilk woven fabric saree length unstitched classified as silk fabric/not garment."
+        },
+        {
+          "hs_code_ruled": "5007",
+          "ruling_id": "SYN/AAR/2022/00194",
+          "product_description": "Handloom Kanjivaram silk saree with zari border, unstitched",
+          "document": "Handloom Kanjivaram silk saree with zari border, unstitched\nhandloom kanjivaram silk saree with zari border, unstitched\n5007\nSilk woven fabric saree length unstitched classified as silk fabric/not garment."
+        },
+        {
+          "hs_code_ruled": "5007",
+          "ruling_id": "SYN/AAR/2022/00184",
+          "product_description": "Handloom Kanjivaram silk saree with zari border, unstitched",
+          "document": "Handloom Kanjivaram silk saree with zari border, unstitched\nhandloom kanjivaram silk saree with zari border, unstitched\n5007\nSilk woven fabric saree length unstitched classified as silk fabric/not garment."
+        }
+      ]
+    },
+    {
+      "id": "atlas_validation_00070",
+      "title": "What is the HTS US Code for five grades of acrylonitrile-butadiene-styrene (ABS) resin in pellet form from Thailand?",
+      "tier": "atlas_thailand_origin",
+      "category": "general",
+      "india_specificity": null,
+      "expected_hs4": "3903",
+      "got_hs4": "3903",
+      "got_hs_full": "3903.30.00",
+      "match4": true,
+      "confidence": 0.95,
+      "confidence_label": "High confidence — Safe to ship",
+      "identity_step": "Product identified as: acrylonitrile-butadiene-styrene (ABS) resin in pellet form, a type of plastic",
+      "seconds": 8.48,
+      "error": null,
+      "notes": "ATLAS CBP CROSS ruling, thailand-origin (TH)",
+      "retrieved_hs_hits": [
+        {
+          "hs_code": "3903.30.00",
+          "description": "Acrylonitrile-butadiene-styrene (ABS) copolymers",
+          "distance": 0.18326038122177124,
+          "document": "HS 3903.30.00\nChapter 39\nPolymers of styrene, in primary forms:\nAcrylonitrile-butadiene-styrene (ABS) copolymers"
+        },
+        {
+          "hs_code": "3903.90.10",
+          "description": "Methyl methacrylate-butadiene-styrene (MBS) copolymers",
+          "distance": 0.27740418910980225,
+          "document": "HS 3903.90.10\nChapter 39\nPolymers of styrene, in primary forms: | Other:\nMethyl methacrylate-butadiene-styrene (MBS) copolymers"
+        },
+        {
+          "hs_code": "3903.20.00",
+          "description": "Styrene-acrylonitrile (SAN) copolymers",
+          "distance": 0.2530737519264221,
+          "document": "HS 3903.20.00\nChapter 39\nPolymers of styrene, in primary forms:\nStyrene-acrylonitrile (SAN) copolymers"
+        },
+        {
+          "hs_code": "3906.10.00",
+          "description": "Poly(methyl methacrylate)",
+          "distance": 0.2992473840713501,
+          "document": "HS 3906.10.00\nChapter 39\nAcrylic polymers in primary forms:\nPoly(methyl methacrylate)"
+        },
+        {
+          "hs_code": "3911.90.15",
+          "description": "Poly(nitrilomethanetetraarylnitrilo- [2,4,6-tris-(1-methyethyl)-1,3- phenylene]]-2,6-bis(1-methylethyl)- phenyl]-ω-[[[2,6-bis(1-methylethyl)- phenyl]amino]methylene]amino carbodiimide or 2,4-diisocyanate-1,3,5-tris(1-methyl- ethyl) homopolymer with polyethylene",
+          "distance": 0.3062216639518738,
+          "document": "HS 3911.90.15\nChapter 39\nPetroleum resins, coumarone-indene resins, polyterpenes, polysulfides, polysulfones and other products specified in note 3 to this chapter, not elsewhere specified or included, in primary forms: | Other: | Other: | Containing monomer units which are aromatic or modified aromatic, or which are obtained, derived or manufactured in whole or in part therefrom: | Thermoplastic:\nPoly(nitrilomethanetetraarylnitrilo- [2,4,6-tris-(1-methyethyl)-1,3- phenylene]]-2,6-bis(1-methylethyl)- phenyl]-ω-[[[2,6-bis(1-methylethyl)- phenyl]amino]methylene]amino carbodiimide or 2,4-diisocyanate-1,3,5-tris(1-methyl- ethyl) homopolymer with polyethylene"
+        },
+        {
+          "hs_code": "3906.90.10",
+          "description": "Elastomeric",
+          "distance": 0.2979867458343506,
+          "document": "HS 3906.90.10\nChapter 39\nAcrylic polymers in primary forms: | Other:\nElastomeric"
+        }
+      ],
+      "precedent_hits": [
+        {
+          "hs_code_ruled": "8306",
+          "ruling_id": "SYN/AAR/2022/00205",
+          "product_description": "Brass dokra figurine for table display, lost-wax cast",
+          "document": "Brass dokra figurine for table display, lost-wax cast\nbrass dokra figurine for table display, lost-wax cast\n8306\nBase metal small statuette / ornament for domestic use → base metal articles."
+        },
+        {
+          "hs_code_ruled": "8306",
+          "ruling_id": "SYN/AAR/2022/00185",
+          "product_description": "Brass dokra figurine for table display, lost-wax cast",
+          "document": "Brass dokra figurine for table display, lost-wax cast\nbrass dokra figurine for table display, lost-wax cast\n8306\nBase metal small statuette / ornament for domestic use → base metal articles."
+        },
+        {
+          "hs_code_ruled": "8306",
+          "ruling_id": "SYN/AAR/2022/00175",
+          "product_description": "Brass dokra figurine for table display, lost-wax cast",
+          "document": "Brass dokra figurine for table display, lost-wax cast\nbrass dokra figurine for table display, lost-wax cast\n8306\nBase metal small statuette / ornament for domestic use → base metal articles."
+        }
+      ]
+    },
+    {
+      "id": "atlas_train_01087",
+      "title": "What is the HTS US Code for girls swimwear sets with sarongs and skirts made of 86% polyester and 14% spandex from Thailand?",
+      "tier": "atlas_thailand_origin",
+      "category": "general",
+      "india_specificity": null,
+      "expected_hs4": "6112",
+      "got_hs4": "6204",
+      "got_hs_full": "6204.43.40",
+      "match4": false,
+      "confidence": 0.95,
+      "confidence_label": "High confidence — Safe to ship",
+      "identity_step": "Product identified as: girls swimwear sets with sarongs and skirts made of 86% polyester and 14% spandex",
+      "seconds": 8.15,
+      "error": null,
+      "notes": "ATLAS CBP CROSS ruling, thailand-origin (TH)",
+      "retrieved_hs_hits": [
+        {
+          "hs_code": "6204.53.10",
+          "description": "Certified hand-loomed products and folklore products (642)",
+          "distance": 0.2649012804031372,
+          "document": "HS 6204.53.10\nChapter 62\nWomen's or girls' suits, ensembles, suit-type jackets, blazers, dresses, skirts, divided skirts,   trousers, bib and brace overalls, breeches and shorts (other than swimwear): | Skirts and divided skirts: | Of synthetic fibers:\nCertified hand-loomed products and folklore products (642)\nNote 1: This Chapter does not cover worn clothing (63.09) or textile articles 63.01–63.07 unless made up as garments.\nNote 2: Headings 62.01–62.08 cover woven men’s/women’s garments; 62.10 special garments (aprons, overalls, etc.).\nNote 3: Garment vs fabric: unstitched saree length is fabric (Ch.50–60), not 62; stitched or entered as garment may differ — generally unstitched textile for apparel use = fabric heading.\nNote 4: Bed linen, table linen 63.02–63.03 — not 62 unless worn as garment.\nExclusion: Knitted garments Chapter 61\nExclusion: Babies' certain goods per heading text\nExclusion: Seat covers for vehicles may be 62.11 or 63 depending\nKey: 62 woven clothing vs 61 knitted\nKey: 6205 men’s shirts vs 6206 women’s blouses — gender and cut"
+        },
+        {
+          "hs_code": "6204.53.20",
+          "description": "Containing 36 percent or more by weight of wool or fine animal hair",
+          "distance": 0.2607988715171814,
+          "document": "HS 6204.53.20\nChapter 62\nWomen's or girls' suits, ensembles, suit-type jackets, blazers, dresses, skirts, divided skirts,   trousers, bib and brace overalls, breeches and shorts (other than swimwear): | Skirts and divided skirts: | Of synthetic fibers: | Other:\nContaining 36 percent or more by weight of wool or fine animal hair\nNote 1: This Chapter does not cover worn clothing (63.09) or textile articles 63.01–63.07 unless made up as garments.\nNote 2: Headings 62.01–62.08 cover woven men’s/women’s garments; 62.10 special garments (aprons, overalls, etc.).\nNote 3: Garment vs fabric: unstitched saree length is fabric (Ch.50–60), not 62; stitched or entered as garment may differ — generally unstitched textile for apparel use = fabric heading.\nNote 4: Bed linen, table linen 63.02–63.03 — not 62 unless worn as garment.\nExclusion: Knitted garments Chapter 61\nExclusion: Babies' certain goods per heading text\nExclusion: Seat covers for vehicles may be 62.11 or 63 depending\nKey: 62 woven clothing vs 61 knitted\nKey: 6205 men’s shirts vs 6206 women’s blouses — gender and cut"
+        },
+        {
+          "hs_code": "6204.59.20",
+          "description": "Containing 36 percent or more by weight of wool or fine animal hair",
+          "distance": 0.2647480368614197,
+          "document": "HS 6204.59.20\nChapter 62\nWomen's or girls' suits, ensembles, suit-type jackets, blazers, dresses, skirts, divided skirts,   trousers, bib and brace overalls, breeches and shorts (other than swimwear): | Skirts and divided skirts: | Of other textile materials: | Of artificial fibers: | Other:\nContaining 36 percent or more by weight of wool or fine animal hair\nNote 1: This Chapter does not cover worn clothing (63.09) or textile articles 63.01–63.07 unless made up as garments.\nNote 2: Headings 62.01–62.08 cover woven men’s/women’s garments; 62.10 special garments (aprons, overalls, etc.).\nNote 3: Garment vs fabric: unstitched saree length is fabric (Ch.50–60), not 62; stitched or entered as garment may differ — generally unstitched textile for apparel use = fabric heading.\nNote 4: Bed linen, table linen 63.02–63.03 — not 62 unless worn as garment.\nExclusion: Knitted garments Chapter 61\nExclusion: Babies' certain goods per heading text\nExclusion: Seat covers for vehicles may be 62.11 or 63 depending\nKey: 62 woven clothing vs 61 knitted\nKey: 6205 men’s shirts vs 6206 women’s blouses — gender and cut"
+        },
+        {
+          "hs_code": "6204.51.00",
+          "description": "Of wool or fine animal hair",
+          "distance": 0.2636362314224243,
+          "document": "HS 6204.51.00\nChapter 62\nWomen's or girls' suits, ensembles, suit-type jackets, blazers, dresses, skirts, divided skirts,   trousers, bib and brace overalls, breeches and shorts (other than swimwear): | Skirts and divided skirts:\nOf wool or fine animal hair\nNote 1: This Chapter does not cover worn clothing (63.09) or textile articles 63.01–63.07 unless made up as garments.\nNote 2: Headings 62.01–62.08 cover woven men’s/women’s garments; 62.10 special garments (aprons, overalls, etc.).\nNote 3: Garment vs fabric: unstitched saree length is fabric (Ch.50–60), not 62; stitched or entered as garment may differ — generally unstitched textile for apparel use = fabric heading.\nNote 4: Bed linen, table linen 63.02–63.03 — not 62 unless worn as garment.\nExclusion: Knitted garments Chapter 61\nExclusion: Babies' certain goods per heading text\nExclusion: Seat covers for vehicles may be 62.11 or 63 depending\nKey: 62 woven clothing vs 61 knitted\nKey: 6205 men’s shirts vs 6206 women’s blouses — gender and cut"
+        },
+        {
+          "hs_code": "6204.43.40",
+          "description": "Other",
+          "distance": 0.2651773691177368,
+          "document": "HS 6204.43.40\nChapter 62\nWomen's or girls' suits, ensembles, suit-type jackets, blazers, dresses, skirts, divided skirts,   trousers, bib and brace overalls, breeches and shorts (other than swimwear): | Dresses: | Of synthetic fibers: | Other:\nOther\nNote 1: This Chapter does not cover worn clothing (63.09) or textile articles 63.01–63.07 unless made up as garments.\nNote 2: Headings 62.01–62.08 cover woven men’s/women’s garments; 62.10 special garments (aprons, overalls, etc.).\nNote 3: Garment vs fabric: unstitched saree length is fabric (Ch.50–60), not 62; stitched or entered as garment may differ — generally unstitched textile for apparel use = fabric heading.\nNote 4: Bed linen, table linen 63.02–63.03 — not 62 unless worn as garment.\nExclusion: Knitted garments Chapter 61\nExclusion: Babies' certain goods per heading text\nExclusion: Seat covers for vehicles may be 62.11 or 63 depending\nKey: 62 woven clothing vs 61 knitted\nKey: 6205 men’s shirts vs 6206 women’s blouses — gender and cut"
+        },
+        {
+          "hs_code": "6204.59.40",
+          "description": "Other",
+          "distance": 0.26473647356033325,
+          "document": "HS 6204.59.40\nChapter 62\nWomen's or girls' suits, ensembles, suit-type jackets, blazers, dresses, skirts, divided skirts,   trousers, bib and brace overalls, breeches and shorts (other than swimwear): | Skirts and divided skirts: | Of other textile materials:\nOther\nNote 1: This Chapter does not cover worn clothing (63.09) or textile articles 63.01–63.07 unless made up as garments.\nNote 2: Headings 62.01–62.08 cover woven men’s/women’s garments; 62.10 special garments (aprons, overalls, etc.).\nNote 3: Garment vs fabric: unstitched saree length is fabric (Ch.50–60), not 62; stitched or entered as garment may differ — generally unstitched textile for apparel use = fabric heading.\nNote 4: Bed linen, table linen 63.02–63.03 — not 62 unless worn as garment.\nExclusion: Knitted garments Chapter 61\nExclusion: Babies' certain goods per heading text\nExclusion: Seat covers for vehicles may be 62.11 or 63 depending\nKey: 62 woven clothing vs 61 knitted\nKey: 6205 men’s shirts vs 6206 women’s blouses — gender and cut"
+        }
+      ],
+      "precedent_hits": [
+        {
+          "hs_code_ruled": "5007",
+          "ruling_id": "SYN/AAR/2022/00194",
+          "product_description": "Handloom Kanjivaram silk saree with zari border, unstitched",
+          "document": "Handloom Kanjivaram silk saree with zari border, unstitched\nhandloom kanjivaram silk saree with zari border, unstitched\n5007\nSilk woven fabric saree length unstitched classified as silk fabric/not garment."
+        },
+        {
+          "hs_code_ruled": "5007",
+          "ruling_id": "SYN/AAR/2022/00174",
+          "product_description": "Handloom Kanjivaram silk saree with zari border, unstitched",
+          "document": "Handloom Kanjivaram silk saree with zari border, unstitched\nhandloom kanjivaram silk saree with zari border, unstitched\n5007\nSilk woven fabric saree length unstitched classified as silk fabric/not garment."
+        },
+        {
+          "hs_code_ruled": "5007",
+          "ruling_id": "SYN/AAR/2021/00154",
+          "product_description": "Handloom Kanjivaram silk saree with zari border, unstitched",
+          "document": "Handloom Kanjivaram silk saree with zari border, unstitched\nhandloom kanjivaram silk saree with zari border, unstitched\n5007\nSilk woven fabric saree length unstitched classified as silk fabric/not garment."
+        }
+      ]
+    },
+    {
+      "id": "atlas_train_16165",
+      "title": "What is the HTS US Code for an infant's footed stretchsuit, vest, undershirt, creeper, and cap from Thailand?",
+      "tier": "atlas_thailand_origin",
+      "category": "textile",
+      "india_specificity": null,
+      "expected_hs4": "6111",
+      "got_hs4": "6209",
+      "got_hs_full": "6209.30.20",
+      "match4": false,
+      "confidence": 0.95,
+      "confidence_label": "High confidence — Safe to ship",
+      "identity_step": "Product identified as: baby clothing set consisting of a footed stretchsuit, vest, undershirt, creeper, and cap",
+      "seconds": 8.74,
+      "error": null,
+      "notes": "ATLAS CBP CROSS ruling, thailand-origin (TH)",
+      "retrieved_hs_hits": [
+        {
+          "hs_code": "6203.43.65",
+          "description": "Certified hand-loomed and folklore products (647)",
+          "distance": 0.2720186114311218,
+          "document": "HS 6203.43.65\nChapter 62\nMen's or boys' suits, ensembles, suit-type jackets, blazers, trousers, bib and brace overalls,   breeches and shorts (other than swimwear): | Trousers, bib and brace overalls, breeches and shorts: | Of synthetic fibers: | Other: | Other: | Other:\nCertified hand-loomed and folklore products (647)\nNote 1: This Chapter does not cover worn clothing (63.09) or textile articles 63.01–63.07 unless made up as garments.\nNote 2: Headings 62.01–62.08 cover woven men’s/women’s garments; 62.10 special garments (aprons, overalls, etc.).\nNote 3: Garment vs fabric: unstitched saree length is fabric (Ch.50–60), not 62; stitched or entered as garment may differ — generally unstitched textile for apparel use = fabric heading.\nNote 4: Bed linen, table linen 63.02–63.03 — not 62 unless worn as garment.\nExclusion: Knitted garments Chapter 61\nExclusion: Babies' certain goods per heading text\nExclusion: Seat covers for vehicles may be 62.11 or 63 depending\nKey: 62 woven clothing vs 61 knitted\nKey: 6205 men’s shirts vs 6206 women’s blouses — gender and cut"
+        },
+        {
+          "hs_code": "6209.30.20",
+          "description": "Trousers, breeches and shorts, except those imported as parts of sets (239)",
+          "distance": 0.2587488293647766,
+          "document": "HS 6209.30.20\nChapter 62\nBabies' garments and clothing accessories: | Of synthetic fibers:\nTrousers, breeches and shorts, except those imported as parts of sets (239)\nNote 1: This Chapter does not cover worn clothing (63.09) or textile articles 63.01–63.07 unless made up as garments.\nNote 2: Headings 62.01–62.08 cover woven men’s/women’s garments; 62.10 special garments (aprons, overalls, etc.).\nNote 3: Garment vs fabric: unstitched saree length is fabric (Ch.50–60), not 62; stitched or entered as garment may differ — generally unstitched textile for apparel use = fabric heading.\nNote 4: Bed linen, table linen 63.02–63.03 — not 62 unless worn as garment.\nExclusion: Knitted garments Chapter 61\nExclusion: Babies' certain goods per heading text\nExclusion: Seat covers for vehicles may be 62.11 or 63 depending\nKey: 62 woven clothing vs 61 knitted\nKey: 6205 men’s shirts vs 6206 women’s blouses — gender and cut"
+        },
+        {
+          "hs_code": "6209.90.20",
+          "description": "Trousers, breeches and shorts, except those imported as parts of sets (239)",
+          "distance": 0.25746655464172363,
+          "document": "HS 6209.90.20\nChapter 62\nBabies' garments and clothing accessories: | Of other textile materials: | Of artificial fibers:\nTrousers, breeches and shorts, except those imported as parts of sets (239)\nNote 1: This Chapter does not cover worn clothing (63.09) or textile articles 63.01–63.07 unless made up as garments.\nNote 2: Headings 62.01–62.08 cover woven men’s/women’s garments; 62.10 special garments (aprons, overalls, etc.).\nNote 3: Garment vs fabric: unstitched saree length is fabric (Ch.50–60), not 62; stitched or entered as garment may differ — generally unstitched textile for apparel use = fabric heading.\nNote 4: Bed linen, table linen 63.02–63.03 — not 62 unless worn as garment.\nExclusion: Knitted garments Chapter 61\nExclusion: Babies' certain goods per heading text\nExclusion: Seat covers for vehicles may be 62.11 or 63 depending\nKey: 62 woven clothing vs 61 knitted\nKey: 6205 men’s shirts vs 6206 women’s blouses — gender and cut"
+        },
+        {
+          "hs_code": "6209.20.30",
+          "description": "Trousers, breeches and shorts, except those imported as parts of sets (239)",
+          "distance": 0.26395225524902344,
+          "document": "HS 6209.20.30\nChapter 62\nBabies' garments and clothing accessories: | Of cotton: | Other:\nTrousers, breeches and shorts, except those imported as parts of sets (239)\nNote 1: This Chapter does not cover worn clothing (63.09) or textile articles 63.01–63.07 unless made up as garments.\nNote 2: Headings 62.01–62.08 cover woven men’s/women’s garments; 62.10 special garments (aprons, overalls, etc.).\nNote 3: Garment vs fabric: unstitched saree length is fabric (Ch.50–60), not 62; stitched or entered as garment may differ — generally unstitched textile for apparel use = fabric heading.\nNote 4: Bed linen, table linen 63.02–63.03 — not 62 unless worn as garment.\nExclusion: Knitted garments Chapter 61\nExclusion: Babies' certain goods per heading text\nExclusion: Seat covers for vehicles may be 62.11 or 63 depending\nKey: 62 woven clothing vs 61 knitted\nKey: 6205 men’s shirts vs 6206 women’s blouses — gender and cut"
+        },
+        {
+          "hs_code": "6209.90.05",
+          "description": "Of wool or fine animal hair (439)",
+          "distance": 0.2653396725654602,
+          "document": "HS 6209.90.05\nChapter 62\nBabies' garments and clothing accessories: | Of other textile materials:\nOf wool or fine animal hair (439)\nNote 1: This Chapter does not cover worn clothing (63.09) or textile articles 63.01–63.07 unless made up as garments.\nNote 2: Headings 62.01–62.08 cover woven men’s/women’s garments; 62.10 special garments (aprons, overalls, etc.).\nNote 3: Garment vs fabric: unstitched saree length is fabric (Ch.50–60), not 62; stitched or entered as garment may differ — generally unstitched textile for apparel use = fabric heading.\nNote 4: Bed linen, table linen 63.02–63.03 — not 62 unless worn as garment.\nExclusion: Knitted garments Chapter 61\nExclusion: Babies' certain goods per heading text\nExclusion: Seat covers for vehicles may be 62.11 or 63 depending\nKey: 62 woven clothing vs 61 knitted\nKey: 6205 men’s shirts vs 6206 women’s blouses — gender and cut"
+        },
+        {
+          "hs_code": "6209.20.20",
+          "description": "Blouses and shirts, except those imported as parts of sets (239)",
+          "distance": 0.2598966360092163,
+          "document": "HS 6209.20.20\nChapter 62\nBabies' garments and clothing accessories: | Of cotton:\nBlouses and shirts, except those imported as parts of sets (239)\nNote 1: This Chapter does not cover worn clothing (63.09) or textile articles 63.01–63.07 unless made up as garments.\nNote 2: Headings 62.01–62.08 cover woven men’s/women’s garments; 62.10 special garments (aprons, overalls, etc.).\nNote 3: Garment vs fabric: unstitched saree length is fabric (Ch.50–60), not 62; stitched or entered as garment may differ — generally unstitched textile for apparel use = fabric heading.\nNote 4: Bed linen, table linen 63.02–63.03 — not 62 unless worn as garment.\nExclusion: Knitted garments Chapter 61\nExclusion: Babies' certain goods per heading text\nExclusion: Seat covers for vehicles may be 62.11 or 63 depending\nKey: 62 woven clothing vs 61 knitted\nKey: 6205 men’s shirts vs 6206 women’s blouses — gender and cut"
+        }
+      ],
+      "precedent_hits": [
+        {
+          "hs_code_ruled": "5007",
+          "ruling_id": "SYN/AAR/2023/00214",
+          "product_description": "Handloom Kanjivaram silk saree with zari border, unstitched",
+          "document": "Handloom Kanjivaram silk saree with zari border, unstitched\nhandloom kanjivaram silk saree with zari border, unstitched\n5007\nSilk woven fabric saree length unstitched classified as silk fabric/not garment."
+        },
+        {
+          "hs_code_ruled": "5007",
+          "ruling_id": "SYN/AAR/2021/00154",
+          "product_description": "Handloom Kanjivaram silk saree with zari border, unstitched",
+          "document": "Handloom Kanjivaram silk saree with zari border, unstitched\nhandloom kanjivaram silk saree with zari border, unstitched\n5007\nSilk woven fabric saree length unstitched classified as silk fabric/not garment."
+        },
+        {
+          "hs_code_ruled": "5007",
+          "ruling_id": "SYN/AAR/2021/00134",
+          "product_description": "Handloom Kanjivaram silk saree with zari border, unstitched",
+          "document": "Handloom Kanjivaram silk saree with zari border, unstitched\nhandloom kanjivaram silk saree with zari border, unstitched\n5007\nSilk woven fabric saree length unstitched classified as silk fabric/not garment."
+        }
+      ]
+    },
+    {
+      "id": "atlas_train_12684",
+      "title": "What is the HTS US Code for ABS Resin (Acrylonitrile Butadiene Styrene), in pellet form, from Thailand?",
+      "tier": "atlas_thailand_origin",
+      "category": "general",
+      "india_specificity": null,
+      "expected_hs4": "3903",
+      "got_hs4": "3903",
+      "got_hs_full": "3903.30.00",
+      "match4": true,
+      "confidence": 0.95,
+      "confidence_label": "High confidence — Safe to ship",
+      "identity_step": "Product identified as: Acrylonitrile Butadiene Styrene (ABS) resin, a type of thermoplastic polymer in pellet form, used in manufacturing various products such as consumer goods, automotive parts, and electronic components.",
+      "seconds": 8.46,
+      "error": null,
+      "notes": "ATLAS CBP CROSS ruling, thailand-origin (TH)",
+      "retrieved_hs_hits": [
+        {
+          "hs_code": "3903.30.00",
+          "description": "Acrylonitrile-butadiene-styrene (ABS) copolymers",
+          "distance": 0.15876203775405884,
+          "document": "HS 3903.30.00\nChapter 39\nPolymers of styrene, in primary forms:\nAcrylonitrile-butadiene-styrene (ABS) copolymers"
+        },
+        {
+          "hs_code": "3903.90.10",
+          "description": "Methyl methacrylate-butadiene-styrene (MBS) copolymers",
+          "distance": 0.2781110405921936,
+          "document": "HS 3903.90.10\nChapter 39\nPolymers of styrene, in primary forms: | Other:\nMethyl methacrylate-butadiene-styrene (MBS) copolymers"
+        },
+        {
+          "hs_code": "4002.11.00",
+          "description": "Latex",
+          "distance": 0.3005244731903076,
+          "document": "HS 4002.11.00\nChapter 40\nSynthetic rubber and factice derived from oils, in primary forms or in plates, sheets or strip; mixtures of any product of heading 4001 with any product of this heading, in primary forms or in plates, sheets or strip: | Styrene-butadiene rubber (SBR); carboxylated styrene-butadiene rubber (XSBR):\nLatex"
+        },
+        {
+          "hs_code": "3903.20.00",
+          "description": "Styrene-acrylonitrile (SAN) copolymers",
+          "distance": 0.2542535662651062,
+          "document": "HS 3903.20.00\nChapter 39\nPolymers of styrene, in primary forms:\nStyrene-acrylonitrile (SAN) copolymers"
+        },
+        {
+          "hs_code": "4002.19.00",
+          "description": "Other",
+          "distance": 0.30689936876296997,
+          "document": "HS 4002.19.00\nChapter 40\nSynthetic rubber and factice derived from oils, in primary forms or in plates, sheets or strip; mixtures of any product of heading 4001 with any product of this heading, in primary forms or in plates, sheets or strip: | Styrene-butadiene rubber (SBR); carboxylated styrene-butadiene rubber (XSBR):\nOther"
+        },
+        {
+          "hs_code": "4002.51.00",
+          "description": "Latex",
+          "distance": 0.2972463369369507,
+          "document": "HS 4002.51.00\nChapter 40\nSynthetic rubber and factice derived from oils, in primary forms or in plates, sheets or strip; mixtures of any product of heading 4001 with any product of this heading, in primary forms or in plates, sheets or strip: | Acrylonitrile-butadiene rubber (NBR):\nLatex"
+        }
+      ],
+      "precedent_hits": [
+        {
+          "hs_code_ruled": "1211.90",
+          "ruling_id": "SYN/AAR/2023/00222",
+          "product_description": "neem datun — neem twig used as natural toothbrush; raw or minimally processed branch of Azadirachta indica for traditional Indian oral hygiene. IMPORTANT: This ruling applies ONLY to raw unprocessed neem twigs used as toothbrushes (datun). It does NOT apply to manufactured products made from neem wood such as combs, utensils, or furniture.",
+          "document": "neem datun — neem twig used as natural toothbrush; raw or minimally processed branch of Azadirachta indica for traditional Indian oral hygiene\nneem datun twig natural toothbrush azadirachta indica oral hygiene\nIMPORTANT: This ruling applies ONLY to raw unprocessed neem twigs used as toothbrushes (datun). It does NOT apply to manufactured products made from neem wood such as combs, utensils, or furniture.\nnot_applicable_to: neem wood comb, neem wood products, manufactured neem goods\n1211.90\nRaw plant material with medicinal/pharmaceutical use. Heading 1211 covers plants and parts used primarily in pharmacy, perfumery, insecticide, etc. Not a manufactured dental product (3306 requires processing/formulation).\nnot_applicable_to: neem wood comb, neem wood products, manufactured neem goods"
+        },
+        {
+          "hs_code_ruled": "5208",
+          "ruling_id": "SYN/AAR/2022/00203",
+          "product_description": "Handwoven pure cotton kurta fabric piece goods, not stitched garment",
+          "document": "Handwoven pure cotton kurta fabric piece goods, not stitched garment\nhandwoven pure cotton kurta fabric piece goods, not stitched garment\n5208\nWoven cotton fabric in piece → Chapter 52, not made-up garment Ch.62."
+        },
+        {
+          "hs_code_ruled": "5208",
+          "ruling_id": "SYN/AAR/2022/00193",
+          "product_description": "Handwoven pure cotton kurta fabric piece goods, not stitched garment",
+          "document": "Handwoven pure cotton kurta fabric piece goods, not stitched garment\nhandwoven pure cotton kurta fabric piece goods, not stitched garment\n5208\nWoven cotton fabric in piece → Chapter 52, not made-up garment Ch.62."
+        }
+      ]
+    },
+    {
+      "id": "atlas_train_17539",
+      "title": "What is the HTS US Code for tapioca maltodextrin products including DE10, DE16, and tapioca syrup solids from Thailand?",
+      "tier": "atlas_thailand_origin",
+      "category": "general",
+      "india_specificity": null,
+      "expected_hs4": "3505",
+      "got_hs4": "1903",
+      "got_hs_full": "1903.00.40",
+      "match4": false,
+      "confidence": 0.95,
+      "confidence_label": "High confidence — Safe to ship",
+      "identity_step": "Product identified as: tapioca-based food ingredient, used as a thickening agent and sweetener in various food products",
+      "seconds": 8.8,
+      "error": null,
+      "notes": "ATLAS CBP CROSS ruling, thailand-origin (TH)",
+      "retrieved_hs_hits": [
+        {
+          "hs_code": "1903.00.20",
+          "description": "Of arrowroot, cassava or sago",
+          "distance": 0.31286507844924927,
+          "document": "HS 1903.00.20\nChapter 19\nTapioca and substitutes therefor prepared from starch, in the form of flakes, grains, pearls, siftings or in similar forms:\nOf arrowroot, cassava or sago"
+        },
+        {
+          "hs_code": "1903.00.40",
+          "description": "Other",
+          "distance": 0.32178598642349243,
+          "document": "HS 1903.00.40\nChapter 19\nTapioca and substitutes therefor prepared from starch, in the form of flakes, grains, pearls, siftings or in similar forms:\nOther"
+        },
+        {
+          "hs_code": "1901.10.36",
+          "description": "Other",
+          "distance": 0.3191734552383423,
+          "document": "HS 1901.10.36\nChapter 19\nMalt extract; food preparations of flour, groats, meal, starch or malt extract, not containing cocoa or containing less than 40 percent by weight of cocoa calculated on a totally defatted basis, not elsewhere specified or included; food preparations of goods of headings 0401 to 0404, not containing cocoa or containing less than 5 percent by weight of cocoa calculated on a totally defatted basis, not elsewhere specified or included: | Preparations suitable for infants or young children, put up for retail sale: | Preparations suitable for infants, put up for retail sale: | Other: | Other: | Infant formula containing oligosaccharides:\nOther"
+        },
+        {
+          "hs_code": "1901.10.16",
+          "description": "Other",
+          "distance": 0.3167385458946228,
+          "document": "HS 1901.10.16\nChapter 19\nMalt extract; food preparations of flour, groats, meal, starch or malt extract, not containing cocoa or containing less than 40 percent by weight of cocoa calculated on a totally defatted basis, not elsewhere specified or included; food preparations of goods of headings 0401 to 0404, not containing cocoa or containing less than 5 percent by weight of cocoa calculated on a totally defatted basis, not elsewhere specified or included: | Preparations suitable for infants or young children, put up for retail sale: | Preparations suitable for infants, put up for retail sale: | Containing over 10 percent by weight of milk solids: | Other: | Infant formula containing oligosaccharides:\nOther"
+        },
+        {
+          "hs_code": "1901.10.44",
+          "description": "Other",
+          "distance": 0.3262653946876526,
+          "document": "HS 1901.10.44\nChapter 19\nMalt extract; food preparations of flour, groats, meal, starch or malt extract, not containing cocoa or containing less than 40 percent by weight of cocoa calculated on a totally defatted basis, not elsewhere specified or included; food preparations of goods of headings 0401 to 0404, not containing cocoa or containing less than 5 percent by weight of cocoa calculated on a totally defatted basis, not elsewhere specified or included: | Preparations suitable for infants or young children, put up for retail sale: | Preparations suitable for infants, put up for retail sale: | Other: | Other: | Other: | Dairy products described in additional U.S. note 1 to chapter 4:\nOther"
+        },
+        {
+          "hs_code": "1901.10.33",
+          "description": "Described in additional U.S. note 2 to this chapter and entered pursuant to its provisions",
+          "distance": 0.31254011392593384,
+          "document": "HS 1901.10.33\nChapter 19\nMalt extract; food preparations of flour, groats, meal, starch or malt extract, not containing cocoa or containing less than 40 percent by weight of cocoa calculated on a totally defatted basis, not elsewhere specified or included; food preparations of goods of headings 0401 to 0404, not containing cocoa or containing less than 5 percent by weight of cocoa calculated on a totally defatted basis, not elsewhere specified or included: | Preparations suitable for infants or young children, put up for retail sale: | Preparations suitable for infants, put up for retail sale: | Other: | Other: | Infant formula containing oligosaccharides:\nDescribed in additional U.S. note 2 to this chapter and entered pursuant to its provisions"
+        }
+      ],
+      "precedent_hits": [
+        {
+          "hs_code_ruled": "1211.90",
+          "ruling_id": "SYN/AAR/2023/00222",
+          "product_description": "neem datun — neem twig used as natural toothbrush; raw or minimally processed branch of Azadirachta indica for traditional Indian oral hygiene. IMPORTANT: This ruling applies ONLY to raw unprocessed neem twigs used as toothbrushes (datun). It does NOT apply to manufactured products made from neem wood such as combs, utensils, or furniture.",
+          "document": "neem datun — neem twig used as natural toothbrush; raw or minimally processed branch of Azadirachta indica for traditional Indian oral hygiene\nneem datun twig natural toothbrush azadirachta indica oral hygiene\nIMPORTANT: This ruling applies ONLY to raw unprocessed neem twigs used as toothbrushes (datun). It does NOT apply to manufactured products made from neem wood such as combs, utensils, or furniture.\nnot_applicable_to: neem wood comb, neem wood products, manufactured neem goods\n1211.90\nRaw plant material with medicinal/pharmaceutical use. Heading 1211 covers plants and parts used primarily in pharmacy, perfumery, insecticide, etc. Not a manufactured dental product (3306 requires processing/formulation).\nnot_applicable_to: neem wood comb, neem wood products, manufactured neem goods"
+        },
+        {
+          "hs_code_ruled": "8306",
+          "ruling_id": "SYN/AAR/2023/00215",
+          "product_description": "Brass dokra figurine for table display, lost-wax cast",
+          "document": "Brass dokra figurine for table display, lost-wax cast\nbrass dokra figurine for table display, lost-wax cast\n8306\nBase metal small statuette / ornament for domestic use → base metal articles."
+        },
+        {
+          "hs_code_ruled": "8306",
+          "ruling_id": "SYN/AAR/2022/00205",
+          "product_description": "Brass dokra figurine for table display, lost-wax cast",
+          "document": "Brass dokra figurine for table display, lost-wax cast\nbrass dokra figurine for table display, lost-wax cast\n8306\nBase metal small statuette / ornament for domestic use → base metal articles."
+        }
+      ]
+    },
+    {
+      "id": "atlas_train_10375",
+      "title": "What is the HTS US Code for stainless steel flatware including dinner knives, utility forks, teaspoons, and bouillon spoons from Thailand?",
+      "tier": "atlas_thailand_origin",
+      "category": "food_spice",
+      "india_specificity": null,
+      "expected_hs4": "8215",
+      "got_hs4": "8215",
+      "got_hs_full": "8215.99.30",
+      "match4": true,
+      "confidence": 0.95,
+      "confidence_label": "High confidence — Safe to ship",
+      "identity_step": "Product identified as: stainless steel tableware including dinner knives, utility forks, teaspoons, and bouillon spoons",
+      "seconds": 8.96,
+      "error": null,
+      "notes": "ATLAS CBP CROSS ruling, thailand-origin (TH)",
+      "retrieved_hs_hits": [
+        {
+          "hs_code": "8215.99.30",
+          "description": "Spoons valued under 25¢ each",
+          "distance": 0.2585458755493164,
+          "document": "HS 8215.99.30\nChapter 82\nSpoons, forks, ladles, skimmers, cake-servers, fish-knives, butter-knives, sugar tongs and similar kitchen or tableware; and base metal parts thereof: | Other: | Other: | Spoons and ladles: | With stainless steel handles:\nSpoons valued under 25¢ each"
+        },
+        {
+          "hs_code": "8215.99.01",
+          "description": "Valued under 25¢ each, not over 25.9 cm in overall length",
+          "distance": 0.2549583911895752,
+          "document": "HS 8215.99.01\nChapter 82\nSpoons, forks, ladles, skimmers, cake-servers, fish-knives, butter-knives, sugar tongs and similar kitchen or tableware; and base metal parts thereof: | Other: | Other: | Forks: | With stainless steel handles: | With handles containing nickel or containing over 10 percent by weight of manganese:\nValued under 25¢ each, not over 25.9 cm in overall length"
+        },
+        {
+          "hs_code": "8215.99.05",
+          "description": "Other",
+          "distance": 0.25853443145751953,
+          "document": "HS 8215.99.05\nChapter 82\nSpoons, forks, ladles, skimmers, cake-servers, fish-knives, butter-knives, sugar tongs and similar kitchen or tableware; and base metal parts thereof: | Other: | Other: | Forks: | With stainless steel handles: | With handles containing nickel or containing over 10 percent by weight of manganese:\nOther"
+        },
+        {
+          "hs_code": "8215.99.10",
+          "description": "Valued under 25¢ each",
+          "distance": 0.24662476778030396,
+          "document": "HS 8215.99.10\nChapter 82\nSpoons, forks, ladles, skimmers, cake-servers, fish-knives, butter-knives, sugar tongs and similar kitchen or tableware; and base metal parts thereof: | Other: | Other: | Forks: | With stainless steel handles: | Other:\nValued under 25¢ each"
+        },
+        {
+          "hs_code": "8215.99.35",
+          "description": "Other",
+          "distance": 0.25620192289352417,
+          "document": "HS 8215.99.35\nChapter 82\nSpoons, forks, ladles, skimmers, cake-servers, fish-knives, butter-knives, sugar tongs and similar kitchen or tableware; and base metal parts thereof: | Other: | Other: | Spoons and ladles: | With stainless steel handles:\nOther"
+        },
+        {
+          "hs_code": "8215.99.15",
+          "description": "Other",
+          "distance": 0.24521011114120483,
+          "document": "HS 8215.99.15\nChapter 82\nSpoons, forks, ladles, skimmers, cake-servers, fish-knives, butter-knives, sugar tongs and similar kitchen or tableware; and base metal parts thereof: | Other: | Other: | Forks: | With stainless steel handles: | Other:\nOther"
+        }
+      ],
+      "precedent_hits": [
+        {
+          "hs_code_ruled": "7117",
+          "ruling_id": "SYN/AAR/2023/00216",
+          "product_description": "Lac bangles set fashion jewellery non-precious metal",
+          "document": "Lac bangles set fashion jewellery non-precious metal\nlac bangles set fashion jewellery non-precious metal\n7117\nImitation jewellery of lac/resin, not precious metal Ch.71 fine jewellery."
+        },
+        {
+          "hs_code_ruled": "7117",
+          "ruling_id": "SYN/AAR/2022/00176",
+          "product_description": "Lac bangles set fashion jewellery non-precious metal",
+          "document": "Lac bangles set fashion jewellery non-precious metal\nlac bangles set fashion jewellery non-precious metal\n7117\nImitation jewellery of lac/resin, not precious metal Ch.71 fine jewellery."
+        },
+        {
+          "hs_code_ruled": "7117",
+          "ruling_id": "SYN/AAR/2022/00166",
+          "product_description": "Lac bangles set fashion jewellery non-precious metal",
+          "document": "Lac bangles set fashion jewellery non-precious metal\nlac bangles set fashion jewellery non-precious metal\n7117\nImitation jewellery of lac/resin, not precious metal Ch.71 fine jewellery."
+        }
+      ]
+    },
+    {
+      "id": "atlas_train_15716",
+      "title": "What is the HTS US Code for polypropylene strapping with a buckle attached, imported from Thailand?",
+      "tier": "atlas_thailand_origin",
+      "category": "general",
+      "india_specificity": null,
+      "expected_hs4": "3926",
+      "got_hs4": "5607",
+      "got_hs_full": "5607.41.10",
+      "match4": false,
+      "confidence": 0.95,
+      "confidence_label": "High confidence — Safe to ship",
+      "identity_step": "Product identified as: polypropylene strapping with a buckle attached, a type of plastic packaging material",
+      "seconds": 8.54,
+      "error": null,
+      "notes": "ATLAS CBP CROSS ruling, thailand-origin (TH)",
+      "retrieved_hs_hits": [
+        {
+          "hs_code": "5501.40.00",
+          "description": "Of polypropylene",
+          "distance": 0.2933170199394226,
+          "document": "HS 5501.40.00\nChapter 55\nSynthetic filament tow:\nOf polypropylene"
+        },
+        {
+          "hs_code": "5503.40.00",
+          "description": "Of polypropylene",
+          "distance": 0.3159373998641968,
+          "document": "HS 5503.40.00\nChapter 55\nSynthetic staple fibers, not carded, combed or otherwise processed for spinning:\nOf polypropylene"
+        },
+        {
+          "hs_code": "5607.41.30",
+          "description": "Other (201)",
+          "distance": 0.3173940181732178,
+          "document": "HS 5607.41.30\nChapter 56\nTwine, cordage, ropes and cables, whether or not plaited or braided and whether or not impregnated, coated, covered or sheathed with rubber or plastics: | Of polyethylene or polypropylene: | Binder or baler twine:\nOther (201)"
+        },
+        {
+          "hs_code": "8308.90.60",
+          "description": "Buckles and buckle clasps, and parts thereof",
+          "distance": 0.29772841930389404,
+          "document": "HS 8308.90.60\nChapter 83\nClasps, frames with clasps, buckles, buckle-clasps, hooks, eyes, eyelets and the like, of base metal, of a kind used for clothing or clothing accessories, footwear, jewelry, wrist watches, books, awnings, leather goods, travel goods or saddlery or for other made up articles; tubular or bifurcated rivets, of base metal; beads and spangles, of base metal: | Other, including parts:\nBuckles and buckle clasps, and parts thereof\nNote 1: Miscellaneous articles of base metal — office/stationery 83.05, bells/gongs 83.06, fittings 83.02, etc.\nNote 2: 83.06 statuettes and ornamental articles of base metal (not toys 95).\nNote 3: Clasps, frames, base metal parts 83.08.\nNote 4: Flexible tubing 83.07; armoured tubing may differ.\nExclusion: Chapter 82 hand tools\nExclusion: Chapter 94 furniture of base metal\nExclusion: Coins/medals specific headings\nKey: 8306 ornamental vs 7323 iron/steel household\nKey: 8306 vs 8301 locks — function"
+        },
+        {
+          "hs_code": "5607.41.10",
+          "description": "Of wide nonfibrillated strip",
+          "distance": 0.3075103163719177,
+          "document": "HS 5607.41.10\nChapter 56\nTwine, cordage, ropes and cables, whether or not plaited or braided and whether or not impregnated, coated, covered or sheathed with rubber or plastics: | Of polyethylene or polypropylene: | Binder or baler twine:\nOf wide nonfibrillated strip"
+        },
+        {
+          "hs_code": "5607.49.30",
+          "description": "Other (669)",
+          "distance": 0.3093941807746887,
+          "document": "HS 5607.49.30\nChapter 56\nTwine, cordage, ropes and cables, whether or not plaited or braided and whether or not impregnated, coated, covered or sheathed with rubber or plastics: | Of polyethylene or polypropylene: | Other:\nOther (669)"
+        }
+      ],
+      "precedent_hits": [
+        {
+          "hs_code_ruled": "5208",
+          "ruling_id": "SYN/AAR/2023/00213",
+          "product_description": "Handwoven pure cotton kurta fabric piece goods, not stitched garment",
+          "document": "Handwoven pure cotton kurta fabric piece goods, not stitched garment\nhandwoven pure cotton kurta fabric piece goods, not stitched garment\n5208\nWoven cotton fabric in piece → Chapter 52, not made-up garment Ch.62."
+        },
+        {
+          "hs_code_ruled": "5208",
+          "ruling_id": "SYN/AAR/2022/00163",
+          "product_description": "Handwoven pure cotton kurta fabric piece goods, not stitched garment",
+          "document": "Handwoven pure cotton kurta fabric piece goods, not stitched garment\nhandwoven pure cotton kurta fabric piece goods, not stitched garment\n5208\nWoven cotton fabric in piece → Chapter 52, not made-up garment Ch.62."
+        },
+        {
+          "hs_code_ruled": "5208",
+          "ruling_id": "SYN/AAR/2021/00133",
+          "product_description": "Handwoven pure cotton kurta fabric piece goods, not stitched garment",
+          "document": "Handwoven pure cotton kurta fabric piece goods, not stitched garment\nhandwoven pure cotton kurta fabric piece goods, not stitched garment\n5208\nWoven cotton fabric in piece → Chapter 52, not made-up garment Ch.62."
+        }
+      ]
+    },
+    {
+      "id": "atlas_train_11962",
+      "title": "What is the HTS US Code for black steel threaded and coupled pipe and galvanized plain end pipe from Thailand?",
+      "tier": "atlas_thailand_origin",
+      "category": "general",
+      "india_specificity": null,
+      "expected_hs4": "7306",
+      "got_hs4": "7305",
+      "got_hs_full": "7305.20.60",
+      "match4": false,
+      "confidence": 0.95,
+      "confidence_label": "High confidence — Safe to ship",
+      "identity_step": "Product identified as: black steel threaded and coupled pipe and galvanized plain end pipe, a type of metal piping used for plumbing and industrial applications",
+      "seconds": 8.46,
+      "error": null,
+      "notes": "ATLAS CBP CROSS ruling, thailand-origin (TH)",
+      "retrieved_hs_hits": [
+        {
+          "hs_code": "7305.20.20",
+          "description": "Threaded or coupled",
+          "distance": 0.293063223361969,
+          "document": "HS 7305.20.20\nChapter 73\nOther tubes and pipes (for example, welded, riveted or similarly closed), having circular cross sections, the external diameter of which exceeds 406.4 mm, of iron or steel: | Casing of a kind used in drilling for oil or gas: | Of iron or nonalloy steel:\nThreaded or coupled"
+        },
+        {
+          "hs_code": "7305.20.60",
+          "description": "Threaded or coupled",
+          "distance": 0.2970781922340393,
+          "document": "HS 7305.20.60\nChapter 73\nOther tubes and pipes (for example, welded, riveted or similarly closed), having circular cross sections, the external diameter of which exceeds 406.4 mm, of iron or steel: | Casing of a kind used in drilling for oil or gas: | Of alloy steel:\nThreaded or coupled"
+        },
+        {
+          "hs_code": "7304.24.30",
+          "description": "Threaded or coupled",
+          "distance": 0.2849908471107483,
+          "document": "HS 7304.24.30\nChapter 73\nTubes, pipes and hollow profiles, seamless, of iron (other than cast iron) or steel: | Casing, tubing and drill pipe, of a kind used in drilling for oil or gas: | Other, of stainless steel: | Casing:\nThreaded or coupled"
+        },
+        {
+          "hs_code": "7304.29.31",
+          "description": "Threaded or coupled",
+          "distance": 0.28566956520080566,
+          "document": "HS 7304.29.31\nChapter 73\nTubes, pipes and hollow profiles, seamless, of iron (other than cast iron) or steel: | Casing, tubing and drill pipe, of a kind used in drilling for oil or gas: | Other: | Casing: | Of other alloy steel:\nThreaded or coupled"
+        },
+        {
+          "hs_code": "7304.29.10",
+          "description": "Threaded or coupled",
+          "distance": 0.2869771718978882,
+          "document": "HS 7304.29.10\nChapter 73\nTubes, pipes and hollow profiles, seamless, of iron (other than cast iron) or steel: | Casing, tubing and drill pipe, of a kind used in drilling for oil or gas: | Other: | Casing: | Of iron or nonalloy steel:\nThreaded or coupled"
+        },
+        {
+          "hs_code": "7306.29.10",
+          "description": "Threaded or coupled",
+          "distance": 0.2878023386001587,
+          "document": "HS 7306.29.10\nChapter 73\nOther tubes, pipes and hollow profiles (for example, open seamed or welded, riveted or similarly closed), of iron or steel: | Casing and tubing of a kind used in drilling for oil or gas: | Other: | Casing: | Of iron or nonalloy steel:\nThreaded or coupled"
+        }
+      ],
+      "precedent_hits": [
+        {
+          "hs_code_ruled": "8306",
+          "ruling_id": "SYN/AAR/2023/00215",
+          "product_description": "Brass dokra figurine for table display, lost-wax cast",
+          "document": "Brass dokra figurine for table display, lost-wax cast\nbrass dokra figurine for table display, lost-wax cast\n8306\nBase metal small statuette / ornament for domestic use → base metal articles."
+        },
+        {
+          "hs_code_ruled": "8306",
+          "ruling_id": "SYN/AAR/2022/00205",
+          "product_description": "Brass dokra figurine for table display, lost-wax cast",
+          "document": "Brass dokra figurine for table display, lost-wax cast\nbrass dokra figurine for table display, lost-wax cast\n8306\nBase metal small statuette / ornament for domestic use → base metal articles."
+        },
+        {
+          "hs_code_ruled": "8306",
+          "ruling_id": "SYN/AAR/2022/00185",
+          "product_description": "Brass dokra figurine for table display, lost-wax cast",
+          "document": "Brass dokra figurine for table display, lost-wax cast\nbrass dokra figurine for table display, lost-wax cast\n8306\nBase metal small statuette / ornament for domestic use → base metal articles."
+        }
+      ]
+    },
+    {
+      "id": "atlas_train_04223",
+      "title": "What is the HTS US Code for women's cotton knit boxer style shorts from Thailand?",
+      "tier": "atlas_thailand_origin",
+      "category": "textile",
+      "india_specificity": null,
+      "expected_hs4": "6108",
+      "got_hs4": "6204",
+      "got_hs_full": "6204.62.70",
+      "match4": false,
+      "confidence": 0.95,
+      "confidence_label": "High confidence — Safe to ship",
+      "identity_step": "Product identified as: women's cotton knit shorts",
+      "seconds": 8.42,
+      "error": null,
+      "notes": "ATLAS CBP CROSS ruling, thailand-origin (TH)",
+      "retrieved_hs_hits": [
+        {
+          "hs_code": "6204.62.70",
+          "description": "Certified hand-loomed and folklore products (348)",
+          "distance": 0.31070059537887573,
+          "document": "HS 6204.62.70\nChapter 62\nWomen's or girls' suits, ensembles, suit-type jackets, blazers, dresses, skirts, divided skirts,   trousers, bib and brace overalls, breeches and shorts (other than swimwear): | Trousers, bib and brace overalls, breeches and shorts: | Of cotton: | Other: | Other: | Other:\nCertified hand-loomed and folklore products (348)\nNote 1: This Chapter does not cover worn clothing (63.09) or textile articles 63.01–63.07 unless made up as garments.\nNote 2: Headings 62.01–62.08 cover woven men’s/women’s garments; 62.10 special garments (aprons, overalls, etc.).\nNote 3: Garment vs fabric: unstitched saree length is fabric (Ch.50–60), not 62; stitched or entered as garment may differ — generally unstitched textile for apparel use = fabric heading.\nNote 4: Bed linen, table linen 63.02–63.03 — not 62 unless worn as garment.\nExclusion: Knitted garments Chapter 61\nExclusion: Babies' certain goods per heading text\nExclusion: Seat covers for vehicles may be 62.11 or 63 depending\nKey: 62 woven clothing vs 61 knitted\nKey: 6205 men’s shirts vs 6206 women’s blouses — gender and cut"
+        },
+        {
+          "hs_code": "6204.52.10",
+          "description": "Certified hand-loomed and folklore products (342)",
+          "distance": 0.3154926300048828,
+          "document": "HS 6204.52.10\nChapter 62\nWomen's or girls' suits, ensembles, suit-type jackets, blazers, dresses, skirts, divided skirts,   trousers, bib and brace overalls, breeches and shorts (other than swimwear): | Skirts and divided skirts: | Of cotton:\nCertified hand-loomed and folklore products (342)\nNote 1: This Chapter does not cover worn clothing (63.09) or textile articles 63.01–63.07 unless made up as garments.\nNote 2: Headings 62.01–62.08 cover woven men’s/women’s garments; 62.10 special garments (aprons, overalls, etc.).\nNote 3: Garment vs fabric: unstitched saree length is fabric (Ch.50–60), not 62; stitched or entered as garment may differ — generally unstitched textile for apparel use = fabric heading.\nNote 4: Bed linen, table linen 63.02–63.03 — not 62 unless worn as garment.\nExclusion: Knitted garments Chapter 61\nExclusion: Babies' certain goods per heading text\nExclusion: Seat covers for vehicles may be 62.11 or 63 depending\nKey: 62 woven clothing vs 61 knitted\nKey: 6205 men’s shirts vs 6206 women’s blouses — gender and cut"
+        },
+        {
+          "hs_code": "6204.22.10",
+          "description": "Judo, karate and other oriental martial arts uniforms (359)",
+          "distance": 0.3089336156845093,
+          "document": "HS 6204.22.10\nChapter 62\nWomen's or girls' suits, ensembles, suit-type jackets, blazers, dresses, skirts, divided skirts,   trousers, bib and brace overalls, breeches and shorts (other than swimwear): | Ensembles: | Of cotton:\nJudo, karate and other oriental martial arts uniforms (359)\nNote 1: This Chapter does not cover worn clothing (63.09) or textile articles 63.01–63.07 unless made up as garments.\nNote 2: Headings 62.01–62.08 cover woven men’s/women’s garments; 62.10 special garments (aprons, overalls, etc.).\nNote 3: Garment vs fabric: unstitched saree length is fabric (Ch.50–60), not 62; stitched or entered as garment may differ — generally unstitched textile for apparel use = fabric heading.\nNote 4: Bed linen, table linen 63.02–63.03 — not 62 unless worn as garment.\nExclusion: Knitted garments Chapter 61\nExclusion: Babies' certain goods per heading text\nExclusion: Seat covers for vehicles may be 62.11 or 63 depending\nKey: 62 woven clothing vs 61 knitted\nKey: 6205 men’s shirts vs 6206 women’s blouses — gender and cut"
+        },
+        {
+          "hs_code": "6204.69.28",
+          "description": "Other",
+          "distance": 0.3114479184150696,
+          "document": "HS 6204.69.28\nChapter 62\nWomen's or girls' suits, ensembles, suit-type jackets, blazers, dresses, skirts, divided skirts,   trousers, bib and brace overalls, breeches and shorts (other than swimwear): | Trousers, bib and brace overalls, breeches and shorts: | Of other textile materials: | Other: | Of artificial fibers: | Trousers, breeches and shorts:\nOther\nNote 1: This Chapter does not cover worn clothing (63.09) or textile articles 63.01–63.07 unless made up as garments.\nNote 2: Headings 62.01–62.08 cover woven men’s/women’s garments; 62.10 special garments (aprons, overalls, etc.).\nNote 3: Garment vs fabric: unstitched saree length is fabric (Ch.50–60), not 62; stitched or entered as garment may differ — generally unstitched textile for apparel use = fabric heading.\nNote 4: Bed linen, table linen 63.02–63.03 — not 62 unless worn as garment.\nExclusion: Knitted garments Chapter 61\nExclusion: Babies' certain goods per heading text\nExclusion: Seat covers for vehicles may be 62.11 or 63 depending\nKey: 62 woven clothing vs 61 knitted\nKey: 6205 men’s shirts vs 6206 women’s blouses — gender and cut"
+        },
+        {
+          "hs_code": "6204.63.65",
+          "description": "Certified hand-loomed and folklore products (648)",
+          "distance": 0.3157731294631958,
+          "document": "HS 6204.63.65\nChapter 62\nWomen's or girls' suits, ensembles, suit-type jackets, blazers, dresses, skirts, divided skirts,   trousers, bib and brace overalls, breeches and shorts (other than swimwear): | Trousers, bib and brace overalls, breeches and shorts: | Of synthetic fibers: | Other: | Other:\nCertified hand-loomed and folklore products (648)\nNote 1: This Chapter does not cover worn clothing (63.09) or textile articles 63.01–63.07 unless made up as garments.\nNote 2: Headings 62.01–62.08 cover woven men’s/women’s garments; 62.10 special garments (aprons, overalls, etc.).\nNote 3: Garment vs fabric: unstitched saree length is fabric (Ch.50–60), not 62; stitched or entered as garment may differ — generally unstitched textile for apparel use = fabric heading.\nNote 4: Bed linen, table linen 63.02–63.03 — not 62 unless worn as garment.\nExclusion: Knitted garments Chapter 61\nExclusion: Babies' certain goods per heading text\nExclusion: Seat covers for vehicles may be 62.11 or 63 depending\nKey: 62 woven clothing vs 61 knitted\nKey: 6205 men’s shirts vs 6206 women’s blouses — gender and cut"
+        },
+        {
+          "hs_code": "6204.63.90",
+          "description": "Other",
+          "distance": 0.3147716522216797,
+          "document": "HS 6204.63.90\nChapter 62\nWomen's or girls' suits, ensembles, suit-type jackets, blazers, dresses, skirts, divided skirts,   trousers, bib and brace overalls, breeches and shorts (other than swimwear): | Trousers, bib and brace overalls, breeches and shorts: | Of synthetic fibers: | Other: | Other: | Other: | Other:\nOther\nNote 1: This Chapter does not cover worn clothing (63.09) or textile articles 63.01–63.07 unless made up as garments.\nNote 2: Headings 62.01–62.08 cover woven men’s/women’s garments; 62.10 special garments (aprons, overalls, etc.).\nNote 3: Garment vs fabric: unstitched saree length is fabric (Ch.50–60), not 62; stitched or entered as garment may differ — generally unstitched textile for apparel use = fabric heading.\nNote 4: Bed linen, table linen 63.02–63.03 — not 62 unless worn as garment.\nExclusion: Knitted garments Chapter 61\nExclusion: Babies' certain goods per heading text\nExclusion: Seat covers for vehicles may be 62.11 or 63 depending\nKey: 62 woven clothing vs 61 knitted\nKey: 6205 men’s shirts vs 6206 women’s blouses — gender and cut"
+        }
+      ],
+      "precedent_hits": [
+        {
+          "hs_code_ruled": "5208",
+          "ruling_id": "SYN/AAR/2023/00213",
+          "product_description": "Handwoven pure cotton kurta fabric piece goods, not stitched garment",
+          "document": "Handwoven pure cotton kurta fabric piece goods, not stitched garment\nhandwoven pure cotton kurta fabric piece goods, not stitched garment\n5208\nWoven cotton fabric in piece → Chapter 52, not made-up garment Ch.62."
+        },
+        {
+          "hs_code_ruled": "5208",
+          "ruling_id": "SYN/AAR/2022/00203",
+          "product_description": "Handwoven pure cotton kurta fabric piece goods, not stitched garment",
+          "document": "Handwoven pure cotton kurta fabric piece goods, not stitched garment\nhandwoven pure cotton kurta fabric piece goods, not stitched garment\n5208\nWoven cotton fabric in piece → Chapter 52, not made-up garment Ch.62."
+        },
+        {
+          "hs_code_ruled": "5208",
+          "ruling_id": "SYN/AAR/2022/00163",
+          "product_description": "Handwoven pure cotton kurta fabric piece goods, not stitched garment",
+          "document": "Handwoven pure cotton kurta fabric piece goods, not stitched garment\nhandwoven pure cotton kurta fabric piece goods, not stitched garment\n5208\nWoven cotton fabric in piece → Chapter 52, not made-up garment Ch.62."
+        }
+      ]
+    },
+    {
+      "id": "atlas_train_14511",
+      "title": "What is the HTS US Code for ABS Resin (Acrylonitrile Butadiene Styrene), in pellet form, from Thailand?",
+      "tier": "atlas_thailand_origin",
+      "category": "general",
+      "india_specificity": null,
+      "expected_hs4": "3903",
+      "got_hs4": "3903",
+      "got_hs_full": "3903.30.00",
+      "match4": true,
+      "confidence": 0.95,
+      "confidence_label": "High confidence — Safe to ship",
+      "identity_step": "Product identified as: thermoplastic resin used in injection molding, made from a mixture of acrylonitrile, butadiene, and styrene, in pellet form",
+      "seconds": 8.75,
+      "error": null,
+      "notes": "ATLAS CBP CROSS ruling, thailand-origin (TH)",
+      "retrieved_hs_hits": [
+        {
+          "hs_code": "3903.30.00",
+          "description": "Acrylonitrile-butadiene-styrene (ABS) copolymers",
+          "distance": 0.1896040439605713,
+          "document": "HS 3903.30.00\nChapter 39\nPolymers of styrene, in primary forms:\nAcrylonitrile-butadiene-styrene (ABS) copolymers"
+        },
+        {
+          "hs_code": "3903.90.10",
+          "description": "Methyl methacrylate-butadiene-styrene (MBS) copolymers",
+          "distance": 0.2865353226661682,
+          "document": "HS 3903.90.10\nChapter 39\nPolymers of styrene, in primary forms: | Other:\nMethyl methacrylate-butadiene-styrene (MBS) copolymers"
+        },
+        {
+          "hs_code": "3903.20.00",
+          "description": "Styrene-acrylonitrile (SAN) copolymers",
+          "distance": 0.25818192958831787,
+          "document": "HS 3903.20.00\nChapter 39\nPolymers of styrene, in primary forms:\nStyrene-acrylonitrile (SAN) copolymers"
+        },
+        {
+          "hs_code": "3911.90.35",
+          "description": "1,1'-Bis(methylenedi-4,1-phenylene)- 1H-pyrrole-2,5-dione, copolymer with 4,4'-methylenebis(benzeneamine); and Hydrocarbon novolac cyanate ester",
+          "distance": 0.29061049222946167,
+          "document": "HS 3911.90.35\nChapter 39\nPetroleum resins, coumarone-indene resins, polyterpenes, polysulfides, polysulfones and other products specified in note 3 to this chapter, not elsewhere specified or included, in primary forms: | Other: | Other: | Containing monomer units which are aromatic or modified aromatic, or which are obtained, derived or manufactured in whole or in part therefrom: | Thermosetting:\n1,1'-Bis(methylenedi-4,1-phenylene)- 1H-pyrrole-2,5-dione, copolymer with 4,4'-methylenebis(benzeneamine); and Hydrocarbon novolac cyanate ester"
+        },
+        {
+          "hs_code": "3911.90.15",
+          "description": "Poly(nitrilomethanetetraarylnitrilo- [2,4,6-tris-(1-methyethyl)-1,3- phenylene]]-2,6-bis(1-methylethyl)- phenyl]-ω-[[[2,6-bis(1-methylethyl)- phenyl]amino]methylene]amino carbodiimide or 2,4-diisocyanate-1,3,5-tris(1-methyl- ethyl) homopolymer with polyethylene",
+          "distance": 0.28226327896118164,
+          "document": "HS 3911.90.15\nChapter 39\nPetroleum resins, coumarone-indene resins, polyterpenes, polysulfides, polysulfones and other products specified in note 3 to this chapter, not elsewhere specified or included, in primary forms: | Other: | Other: | Containing monomer units which are aromatic or modified aromatic, or which are obtained, derived or manufactured in whole or in part therefrom: | Thermoplastic:\nPoly(nitrilomethanetetraarylnitrilo- [2,4,6-tris-(1-methyethyl)-1,3- phenylene]]-2,6-bis(1-methylethyl)- phenyl]-ω-[[[2,6-bis(1-methylethyl)- phenyl]amino]methylene]amino carbodiimide or 2,4-diisocyanate-1,3,5-tris(1-methyl- ethyl) homopolymer with polyethylene"
+        },
+        {
+          "hs_code": "3906.10.00",
+          "description": "Poly(methyl methacrylate)",
+          "distance": 0.2970096468925476,
+          "document": "HS 3906.10.00\nChapter 39\nAcrylic polymers in primary forms:\nPoly(methyl methacrylate)"
+        }
+      ],
+      "precedent_hits": [
+        {
+          "hs_code_ruled": "1211.90",
+          "ruling_id": "SYN/AAR/2023/00222",
+          "product_description": "neem datun — neem twig used as natural toothbrush; raw or minimally processed branch of Azadirachta indica for traditional Indian oral hygiene. IMPORTANT: This ruling applies ONLY to raw unprocessed neem twigs used as toothbrushes (datun). It does NOT apply to manufactured products made from neem wood such as combs, utensils, or furniture.",
+          "document": "neem datun — neem twig used as natural toothbrush; raw or minimally processed branch of Azadirachta indica for traditional Indian oral hygiene\nneem datun twig natural toothbrush azadirachta indica oral hygiene\nIMPORTANT: This ruling applies ONLY to raw unprocessed neem twigs used as toothbrushes (datun). It does NOT apply to manufactured products made from neem wood such as combs, utensils, or furniture.\nnot_applicable_to: neem wood comb, neem wood products, manufactured neem goods\n1211.90\nRaw plant material with medicinal/pharmaceutical use. Heading 1211 covers plants and parts used primarily in pharmacy, perfumery, insecticide, etc. Not a manufactured dental product (3306 requires processing/formulation).\nnot_applicable_to: neem wood comb, neem wood products, manufactured neem goods"
+        },
+        {
+          "hs_code_ruled": "5208",
+          "ruling_id": "SYN/AAR/2022/00203",
+          "product_description": "Handwoven pure cotton kurta fabric piece goods, not stitched garment",
+          "document": "Handwoven pure cotton kurta fabric piece goods, not stitched garment\nhandwoven pure cotton kurta fabric piece goods, not stitched garment\n5208\nWoven cotton fabric in piece → Chapter 52, not made-up garment Ch.62."
+        },
+        {
+          "hs_code_ruled": "5208",
+          "ruling_id": "SYN/AAR/2022/00193",
+          "product_description": "Handwoven pure cotton kurta fabric piece goods, not stitched garment",
+          "document": "Handwoven pure cotton kurta fabric piece goods, not stitched garment\nhandwoven pure cotton kurta fabric piece goods, not stitched garment\n5208\nWoven cotton fabric in piece → Chapter 52, not made-up garment Ch.62."
+        }
+      ]
+    },
+    {
+      "id": "atlas_train_15667",
+      "title": "What is the HTS US Code for Bromelain (CAS-9001-00-7) from Thailand?",
+      "tier": "atlas_thailand_origin",
+      "category": "general",
+      "india_specificity": null,
+      "expected_hs4": "3507",
+      "got_hs4": "2106",
+      "got_hs_full": "2106.90.44",
+      "match4": false,
+      "confidence": 0.95,
+      "confidence_label": "High confidence — Safe to ship",
+      "identity_step": "Product identified as: Bromelain, a mixture of proteolytic enzymes extracted from pineapple plant stems, used as a food additive and dietary supplement",
+      "seconds": 8.14,
+      "error": null,
+      "notes": "ATLAS CBP CROSS ruling, thailand-origin (TH)",
+      "retrieved_hs_hits": [
+        {
+          "hs_code": "1106.30.20",
+          "description": "Banana and plantain",
+          "distance": 0.31745582818984985,
+          "document": "HS 1106.30.20\nChapter 11\nFlour, meal and powder of the dried leguminous vegetables of heading 0713, of sago or of roots or tubers of heading 0714 or of the products of chapter 8: | Of the products of chapter 8:\nBanana and plantain"
+        },
+        {
+          "hs_code": "0810.90.46",
+          "description": "Other",
+          "distance": 0.32475292682647705,
+          "document": "HS 0810.90.46\nChapter 08\nOther fruit, fresh: | Other:\nOther"
+        },
+        {
+          "hs_code": "2106.10.00",
+          "description": "Protein concentrates and textured protein substances",
+          "distance": 0.32142019271850586,
+          "document": "HS 2106.10.00\nChapter 21\nFood preparations not elsewhere specified or included:\nProtein concentrates and textured protein substances"
+        },
+        {
+          "hs_code": "3507.10.00",
+          "description": "Rennet and concentrates thereof",
+          "distance": 0.31616151332855225,
+          "document": "HS 3507.10.00\nChapter 35\nEnzymes; prepared enzymes not elsewhere specified or included:\nRennet and concentrates thereof"
+        },
+        {
+          "hs_code": "2106.90.44",
+          "description": "Described in additional U.S. note 5 to chapter 17 andentered pursuant to its provisions",
+          "distance": 0.3256847858428955,
+          "document": "HS 2106.90.44\nChapter 21\nFood preparations not elsewhere specified or included: | Other: | Syrups derived from cane or beet sugar, containing added coloring but not added flavoring matter:\nDescribed in additional U.S. note 5 to chapter 17 andentered pursuant to its provisions"
+        },
+        {
+          "hs_code": "1404.90.90",
+          "description": "Other",
+          "distance": 0.31192463636398315,
+          "document": "HS 1404.90.90\nChapter 14\nVegetable products not elsewhere specified or included: | Other:\nOther"
+        }
+      ],
+      "precedent_hits": [
+        {
+          "hs_code_ruled": "0902.10",
+          "ruling_id": "SYN/AAR/2022/00201",
+          "product_description": "Darjeeling first flush green tea loose leaf, Camellia sinensis, retail pack",
+          "document": "Darjeeling first flush green tea loose leaf, Camellia sinensis, retail pack\ndarjeeling first flush green tea loose leaf, camellia sinensis, retail pack\n0902.10\nProduct is green tea (not fermented) of Camellia sinensis in small retail packing → 0902."
+        },
+        {
+          "hs_code_ruled": "0902.10",
+          "ruling_id": "SYN/AAR/2022/00191",
+          "product_description": "Darjeeling first flush green tea loose leaf, Camellia sinensis, retail pack",
+          "document": "Darjeeling first flush green tea loose leaf, Camellia sinensis, retail pack\ndarjeeling first flush green tea loose leaf, camellia sinensis, retail pack\n0902.10\nProduct is green tea (not fermented) of Camellia sinensis in small retail packing → 0902."
+        },
+        {
+          "hs_code_ruled": "0902.10",
+          "ruling_id": "SYN/AAR/2022/00181",
+          "product_description": "Darjeeling first flush green tea loose leaf, Camellia sinensis, retail pack",
+          "document": "Darjeeling first flush green tea loose leaf, Camellia sinensis, retail pack\ndarjeeling first flush green tea loose leaf, camellia sinensis, retail pack\n0902.10\nProduct is green tea (not fermented) of Camellia sinensis in small retail packing → 0902."
+        }
+      ]
+    },
+    {
+      "id": "atlas_train_15316",
+      "title": "What is the HTS US Code for seating components from Thailand?",
+      "tier": "atlas_thailand_origin",
+      "category": "general",
+      "india_specificity": null,
+      "expected_hs4": "9401",
+      "got_hs4": "9401",
+      "got_hs_full": "9401.80.20",
+      "match4": true,
+      "confidence": 0.95,
+      "confidence_label": "High confidence — Safe to ship",
+      "identity_step": "Product identified as: seating components, likely automotive or furniture parts, made from various materials such as plastic, metal, or fabric, used for comfort and support in vehicles or furniture",
+      "seconds": 8.93,
+      "error": null,
+      "notes": "ATLAS CBP CROSS ruling, thailand-origin (TH)",
+      "retrieved_hs_hits": [
+        {
+          "hs_code": "9401.80.20",
+          "description": "Of reinforced or laminated plastics",
+          "distance": 0.2629760503768921,
+          "document": "HS 9401.80.20\nChapter 94\nSeats (other than those of heading 9402), whether or not convertible into beds, and parts thereof: | Other seats: | Of rubber or plastics:\nOf reinforced or laminated plastics\nNote 1: Furniture; bedding/mattresses; lamps; prefabricated buildings — 94.01 seats, 94.03 other furniture, 94.05 lighting.\nNote 2: Furniture for office/medical/school specified subheadings.\nNote 3: Parts of general use Note 2 to Section XV may affect clasps; furniture parts 94.06.\nNote 4: Jewelry box of wood is 44.20 (wood article) not 9403 unless constructed as furniture — small decorative caskets typically 44.20.\nExclusion: Toy furniture 95.03\nExclusion: Camping equip 42/63 depending\nExclusion: Antiques 97.06 if >100 years\nKey: 9403 furniture vs 4420 wooden boxes/caskets\nKey: Seat parts vs complete seat 94.01"
+        },
+        {
+          "hs_code": "9401.20.00",
+          "description": "Seats of a kind used for motor vehicles",
+          "distance": 0.262162983417511,
+          "document": "HS 9401.20.00\nChapter 94\nSeats (other than those of heading 9402), whether or not convertible into beds, and parts thereof:\nSeats of a kind used for motor vehicles\nNote 1: Furniture; bedding/mattresses; lamps; prefabricated buildings — 94.01 seats, 94.03 other furniture, 94.05 lighting.\nNote 2: Furniture for office/medical/school specified subheadings.\nNote 3: Parts of general use Note 2 to Section XV may affect clasps; furniture parts 94.06.\nNote 4: Jewelry box of wood is 44.20 (wood article) not 9403 unless constructed as furniture — small decorative caskets typically 44.20.\nExclusion: Toy furniture 95.03\nExclusion: Camping equip 42/63 depending\nExclusion: Antiques 97.06 if >100 years\nKey: 9403 furniture vs 4420 wooden boxes/caskets\nKey: Seat parts vs complete seat 94.01"
+        },
+        {
+          "hs_code": "9401.99.10",
+          "description": "Of seats of a kind used for motor vehicles",
+          "distance": 0.2629431486129761,
+          "document": "HS 9401.99.10\nChapter 94\nSeats (other than those of heading 9402), whether or not convertible into beds, and parts thereof: | Parts: | Other:\nOf seats of a kind used for motor vehicles\nNote 1: Furniture; bedding/mattresses; lamps; prefabricated buildings — 94.01 seats, 94.03 other furniture, 94.05 lighting.\nNote 2: Furniture for office/medical/school specified subheadings.\nNote 3: Parts of general use Note 2 to Section XV may affect clasps; furniture parts 94.06.\nNote 4: Jewelry box of wood is 44.20 (wood article) not 9403 unless constructed as furniture — small decorative caskets typically 44.20.\nExclusion: Toy furniture 95.03\nExclusion: Camping equip 42/63 depending\nExclusion: Antiques 97.06 if >100 years\nKey: 9403 furniture vs 4420 wooden boxes/caskets\nKey: Seat parts vs complete seat 94.01"
+        },
+        {
+          "hs_code": "9401.91.15",
+          "description": "Of seats of a kind used for motor vehicles",
+          "distance": 0.2615508437156677,
+          "document": "HS 9401.91.15\nChapter 94\nSeats (other than those of heading 9402), whether or not convertible into beds, and parts thereof: | Parts: | Of wood:\nOf seats of a kind used for motor vehicles\nNote 1: Furniture; bedding/mattresses; lamps; prefabricated buildings — 94.01 seats, 94.03 other furniture, 94.05 lighting.\nNote 2: Furniture for office/medical/school specified subheadings.\nNote 3: Parts of general use Note 2 to Section XV may affect clasps; furniture parts 94.06.\nNote 4: Jewelry box of wood is 44.20 (wood article) not 9403 unless constructed as furniture — small decorative caskets typically 44.20.\nExclusion: Toy furniture 95.03\nExclusion: Camping equip 42/63 depending\nExclusion: Antiques 97.06 if >100 years\nKey: 9403 furniture vs 4420 wooden boxes/caskets\nKey: Seat parts vs complete seat 94.01"
+        },
+        {
+          "hs_code": "9403.99.30",
+          "description": "Of reinforced or laminated plastics",
+          "distance": 0.2564719319343567,
+          "document": "HS 9403.99.30\nChapter 94\nOther furniture and parts thereof: | Parts: | Other: | Other: | Of rubber or plastics:\nOf reinforced or laminated plastics\nNote 1: Furniture; bedding/mattresses; lamps; prefabricated buildings — 94.01 seats, 94.03 other furniture, 94.05 lighting.\nNote 2: Furniture for office/medical/school specified subheadings.\nNote 3: Parts of general use Note 2 to Section XV may affect clasps; furniture parts 94.06.\nNote 4: Jewelry box of wood is 44.20 (wood article) not 9403 unless constructed as furniture — small decorative caskets typically 44.20.\nExclusion: Toy furniture 95.03\nExclusion: Camping equip 42/63 depending\nExclusion: Antiques 97.06 if >100 years\nKey: 9403 furniture vs 4420 wooden boxes/caskets\nKey: Seat parts vs complete seat 94.01"
+        },
+        {
+          "hs_code": "9403.70.40",
+          "description": "Of reinforced or laminated plastics",
+          "distance": 0.24725407361984253,
+          "document": "HS 9403.70.40\nChapter 94\nOther furniture and parts thereof: | Furniture of plastics:\nOf reinforced or laminated plastics\nNote 1: Furniture; bedding/mattresses; lamps; prefabricated buildings — 94.01 seats, 94.03 other furniture, 94.05 lighting.\nNote 2: Furniture for office/medical/school specified subheadings.\nNote 3: Parts of general use Note 2 to Section XV may affect clasps; furniture parts 94.06.\nNote 4: Jewelry box of wood is 44.20 (wood article) not 9403 unless constructed as furniture — small decorative caskets typically 44.20.\nExclusion: Toy furniture 95.03\nExclusion: Camping equip 42/63 depending\nExclusion: Antiques 97.06 if >100 years\nKey: 9403 furniture vs 4420 wooden boxes/caskets\nKey: Seat parts vs complete seat 94.01"
+        }
+      ],
+      "precedent_hits": [
+        {
+          "hs_code_ruled": "8306",
+          "ruling_id": "SYN/AAR/2023/00215",
+          "product_description": "Brass dokra figurine for table display, lost-wax cast",
+          "document": "Brass dokra figurine for table display, lost-wax cast\nbrass dokra figurine for table display, lost-wax cast\n8306\nBase metal small statuette / ornament for domestic use → base metal articles."
+        },
+        {
+          "hs_code_ruled": "8306",
+          "ruling_id": "SYN/AAR/2022/00205",
+          "product_description": "Brass dokra figurine for table display, lost-wax cast",
+          "document": "Brass dokra figurine for table display, lost-wax cast\nbrass dokra figurine for table display, lost-wax cast\n8306\nBase metal small statuette / ornament for domestic use → base metal articles."
+        },
+        {
+          "hs_code_ruled": "8306",
+          "ruling_id": "SYN/AAR/2022/00185",
+          "product_description": "Brass dokra figurine for table display, lost-wax cast",
+          "document": "Brass dokra figurine for table display, lost-wax cast\nbrass dokra figurine for table display, lost-wax cast\n8306\nBase metal small statuette / ornament for domestic use → base metal articles."
+        }
+      ]
+    },
+    {
+      "id": "atlas_train_02381",
+      "title": "What is the HTS US Code for five grades of ABS resin in pellet form from Thailand?",
+      "tier": "atlas_thailand_origin",
+      "category": "general",
+      "india_specificity": null,
+      "expected_hs4": "3903",
+      "got_hs4": "3903",
+      "got_hs_full": "3903.30.00",
+      "match4": true,
+      "confidence": 0.95,
+      "confidence_label": "High confidence — Safe to ship",
+      "identity_step": "Product identified as: Acrylonitrile-Butadiene-Styrene (ABS) resin in pellet form, a type of thermoplastic polymer used in various industrial applications",
+      "seconds": 8.14,
+      "error": null,
+      "notes": "ATLAS CBP CROSS ruling, thailand-origin (TH)",
+      "retrieved_hs_hits": [
+        {
+          "hs_code": "3903.30.00",
+          "description": "Acrylonitrile-butadiene-styrene (ABS) copolymers",
+          "distance": 0.18570876121520996,
+          "document": "HS 3903.30.00\nChapter 39\nPolymers of styrene, in primary forms:\nAcrylonitrile-butadiene-styrene (ABS) copolymers"
+        },
+        {
+          "hs_code": "3909.20.00",
+          "description": "Melamine resins",
+          "distance": 0.30442821979522705,
+          "document": "HS 3909.20.00\nChapter 39\nAmino-resins, phenolic resins and polyurethanes, in primary forms:\nMelamine resins"
+        },
+        {
+          "hs_code": "3911.90.35",
+          "description": "1,1'-Bis(methylenedi-4,1-phenylene)- 1H-pyrrole-2,5-dione, copolymer with 4,4'-methylenebis(benzeneamine); and Hydrocarbon novolac cyanate ester",
+          "distance": 0.3062623143196106,
+          "document": "HS 3911.90.35\nChapter 39\nPetroleum resins, coumarone-indene resins, polyterpenes, polysulfides, polysulfones and other products specified in note 3 to this chapter, not elsewhere specified or included, in primary forms: | Other: | Other: | Containing monomer units which are aromatic or modified aromatic, or which are obtained, derived or manufactured in whole or in part therefrom: | Thermosetting:\n1,1'-Bis(methylenedi-4,1-phenylene)- 1H-pyrrole-2,5-dione, copolymer with 4,4'-methylenebis(benzeneamine); and Hydrocarbon novolac cyanate ester"
+        },
+        {
+          "hs_code": "3909.50.10",
+          "description": "Elastomeric",
+          "distance": 0.30767256021499634,
+          "document": "HS 3909.50.10\nChapter 39\nAmino-resins, phenolic resins and polyurethanes, in primary forms: | Polyurethanes:\nElastomeric"
+        },
+        {
+          "hs_code": "3909.40.00",
+          "description": "Phenolic resins",
+          "distance": 0.29858362674713135,
+          "document": "HS 3909.40.00\nChapter 39\nAmino-resins, phenolic resins and polyurethanes, in primary forms:\nPhenolic resins"
+        },
+        {
+          "hs_code": "3909.39.00",
+          "description": "Other",
+          "distance": 0.3087543845176697,
+          "document": "HS 3909.39.00\nChapter 39\nAmino-resins, phenolic resins and polyurethanes, in primary forms: | Other amino-resins:\nOther"
+        }
+      ],
+      "precedent_hits": [
+        {
+          "hs_code_ruled": "5007",
+          "ruling_id": "SYN/AAR/2022/00174",
+          "product_description": "Handloom Kanjivaram silk saree with zari border, unstitched",
+          "document": "Handloom Kanjivaram silk saree with zari border, unstitched\nhandloom kanjivaram silk saree with zari border, unstitched\n5007\nSilk woven fabric saree length unstitched classified as silk fabric/not garment."
+        },
+        {
+          "hs_code_ruled": "5007",
+          "ruling_id": "SYN/AAR/2022/00164",
+          "product_description": "Handloom Kanjivaram silk saree with zari border, unstitched",
+          "document": "Handloom Kanjivaram silk saree with zari border, unstitched\nhandloom kanjivaram silk saree with zari border, unstitched\n5007\nSilk woven fabric saree length unstitched classified as silk fabric/not garment."
+        },
+        {
+          "hs_code_ruled": "5007",
+          "ruling_id": "SYN/AAR/2021/00154",
+          "product_description": "Handloom Kanjivaram silk saree with zari border, unstitched",
+          "document": "Handloom Kanjivaram silk saree with zari border, unstitched\nhandloom kanjivaram silk saree with zari border, unstitched\n5007\nSilk woven fabric saree length unstitched classified as silk fabric/not garment."
+        }
+      ]
+    }
+  ]
+}

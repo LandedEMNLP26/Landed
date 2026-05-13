@@ -1,0 +1,228 @@
+{
+  "description": "ATLAS CBP CROSS rulings filtered to malaysia-origin goods",
+  "source": "flexifyai/cross_rulings_hts_dataset_for_tariffs (Apache 2.0)",
+  "filter": "regex country patterns → MY",
+  "total": 20,
+  "items": [
+    {
+      "id": "atlas_train_08134",
+      "title": "What is the HTS US Code for refined glycerol, 99.5% pure, (CAS # 56-81-5) from Malaysia?",
+      "tier": "atlas_malaysia_origin",
+      "category": "general",
+      "expected_hs4": "2905",
+      "expected_hs_full": "2905.45.0000",
+      "country": "US",
+      "source": "ATLAS/train/row_8134",
+      "notes": "ATLAS CBP CROSS ruling, malaysia-origin (MY)"
+    },
+    {
+      "id": "atlas_train_17638",
+      "title": "What is the HTS US Code for pulse transformers (trigger coil) from Malaysia?",
+      "tier": "atlas_malaysia_origin",
+      "category": "food_spice",
+      "expected_hs4": "8504",
+      "expected_hs_full": "8504.32.0000",
+      "country": "US",
+      "source": "ATLAS/train/row_17638",
+      "notes": "ATLAS CBP CROSS ruling, malaysia-origin (MY)"
+    },
+    {
+      "id": "atlas_train_13574",
+      "title": "What is the HTS US Code for Recycled Polyethylene Terephthalate (PET) from Malaysia?",
+      "tier": "atlas_malaysia_origin",
+      "category": "general",
+      "expected_hs4": "3907",
+      "expected_hs_full": "3907.61.0000",
+      "country": "US",
+      "source": "ATLAS/train/row_13574",
+      "notes": "ATLAS CBP CROSS ruling, malaysia-origin (MY)"
+    },
+    {
+      "id": "atlas_train_14447",
+      "title": "What is the HTS US Code for rubber/nonwoven carpet underlay material from Malaysia?",
+      "tier": "atlas_malaysia_origin",
+      "category": "textile",
+      "expected_hs4": "4008",
+      "expected_hs_full": "4008.11.1000",
+      "country": "US",
+      "source": "ATLAS/train/row_14447",
+      "notes": "ATLAS CBP CROSS ruling, malaysia-origin (MY)"
+    },
+    {
+      "id": "atlas_train_10678",
+      "title": "What is the HTS US Code for the Main Assembly for plasma televisions from Malaysia?",
+      "tier": "atlas_malaysia_origin",
+      "category": "general",
+      "expected_hs4": "8529",
+      "expected_hs_full": "8529.90.0600",
+      "country": "US",
+      "source": "ATLAS/train/row_10678",
+      "notes": "ATLAS CBP CROSS ruling, malaysia-origin (MY)"
+    },
+    {
+      "id": "atlas_train_08468",
+      "title": "What is the HTS US Code for pulse transformers (trigger coil) from Malaysia?",
+      "tier": "atlas_malaysia_origin",
+      "category": "food_spice",
+      "expected_hs4": "8504",
+      "expected_hs_full": "8504.32.0000",
+      "country": "US",
+      "source": "ATLAS/train/row_8468",
+      "notes": "ATLAS CBP CROSS ruling, malaysia-origin (MY)"
+    },
+    {
+      "id": "atlas_train_14036",
+      "title": "What is the HTS US Code for a manual lawn edger with a metal blade from Malaysia?",
+      "tier": "atlas_malaysia_origin",
+      "category": "general",
+      "expected_hs4": "8201",
+      "expected_hs_full": "8201.90.6000",
+      "country": "US",
+      "source": "ATLAS/train/row_14036",
+      "notes": "ATLAS CBP CROSS ruling, malaysia-origin (MY)"
+    },
+    {
+      "id": "atlas_train_10062",
+      "title": "What is the HTS US Code for a Dual Channel Power Supply Module from Malaysia?",
+      "tier": "atlas_malaysia_origin",
+      "category": "general",
+      "expected_hs4": "9032",
+      "expected_hs_full": "9032.20.0000",
+      "country": "US",
+      "source": "ATLAS/train/row_10062",
+      "notes": "ATLAS CBP CROSS ruling, malaysia-origin (MY)"
+    },
+    {
+      "id": "atlas_train_00010",
+      "title": "What is the HTS US Code for an overheight frame attachment from Malaysia?",
+      "tier": "atlas_malaysia_origin",
+      "category": "general",
+      "expected_hs4": "8426",
+      "expected_hs_full": "8426.19.0000",
+      "country": "US",
+      "source": "ATLAS/train/row_10",
+      "notes": "ATLAS CBP CROSS ruling, malaysia-origin (MY)"
+    },
+    {
+      "id": "atlas_train_11932",
+      "title": "What is the HTS US Code for rubber/nonwoven carpet underlay material from Malaysia?",
+      "tier": "atlas_malaysia_origin",
+      "category": "textile",
+      "expected_hs4": "4008",
+      "expected_hs_full": "4008.11.1000",
+      "country": "US",
+      "source": "ATLAS/train/row_11932",
+      "notes": "ATLAS CBP CROSS ruling, malaysia-origin (MY)"
+    },
+    {
+      "id": "atlas_train_03579",
+      "title": "What is the HTS US Code for an infant's knit creeper and overall set from Malaysia?",
+      "tier": "atlas_malaysia_origin",
+      "category": "textile",
+      "expected_hs4": "6111",
+      "expected_hs_full": "6111.20.6020",
+      "country": "US",
+      "source": "ATLAS/train/row_3579",
+      "notes": "ATLAS CBP CROSS ruling, malaysia-origin (MY)"
+    },
+    {
+      "id": "atlas_train_16952",
+      "title": "What is the HTS US Code for a manual lawn edger with a metal blade from Malaysia?",
+      "tier": "atlas_malaysia_origin",
+      "category": "general",
+      "expected_hs4": "8201",
+      "expected_hs_full": "8201.90.6000",
+      "country": "US",
+      "source": "ATLAS/train/row_16952",
+      "notes": "ATLAS CBP CROSS ruling, malaysia-origin (MY)"
+    },
+    {
+      "id": "atlas_train_04484",
+      "title": "What is the HTS US Code for an Audio-Video Receiver set from Malaysia, model VSX-1017TXV, which functions as an amplifier, FM/AM tuner, surround-sound processor, and includes an iPod docking station?",
+      "tier": "atlas_malaysia_origin",
+      "category": "general",
+      "expected_hs4": "8527",
+      "expected_hs_full": "8527.91.6080",
+      "country": "US",
+      "source": "ATLAS/train/row_4484",
+      "notes": "ATLAS CBP CROSS ruling, malaysia-origin (MY)"
+    },
+    {
+      "id": "atlas_train_14612",
+      "title": "What is the HTS US Code for girls swimsuits and skirts made of synthetic fibers from Malaysia?",
+      "tier": "atlas_malaysia_origin",
+      "category": "general",
+      "expected_hs4": "6112",
+      "expected_hs_full": "6112.41.0020",
+      "country": "US",
+      "source": "ATLAS/train/row_14612",
+      "notes": "ATLAS CBP CROSS ruling, malaysia-origin (MY)"
+    },
+    {
+      "id": "atlas_train_03269",
+      "title": "What is the HTS US Code for an overheight frame attachment from Malaysia?",
+      "tier": "atlas_malaysia_origin",
+      "category": "general",
+      "expected_hs4": "8431",
+      "expected_hs_full": "8431.49.9050",
+      "country": "US",
+      "source": "ATLAS/train/row_3269",
+      "notes": "ATLAS CBP CROSS ruling, malaysia-origin (MY)"
+    },
+    {
+      "id": "atlas_train_08670",
+      "title": "What is the HTS US Code for non-high definition color television sets with a single picture tube and screen diagonals of 27 and 32 inches, manufactured in Mexico with some parts from Malaysia?",
+      "tier": "atlas_malaysia_origin",
+      "category": "general",
+      "expected_hs4": "8528",
+      "expected_hs_full": "8528.12.3250",
+      "country": "US",
+      "source": "ATLAS/train/row_8670",
+      "notes": "ATLAS CBP CROSS ruling, malaysia-origin (MY)"
+    },
+    {
+      "id": "atlas_train_07143",
+      "title": "What is the HTS US Code for Cetyl Alcohol, also known as hexadecane-1-ol, from Malaysia, Indonesia, and Thailand?",
+      "tier": "atlas_malaysia_origin",
+      "category": "wood_craft",
+      "expected_hs4": "2905",
+      "expected_hs_full": "2905.17.0000",
+      "country": "US",
+      "source": "ATLAS/train/row_7143",
+      "notes": "ATLAS CBP CROSS ruling, malaysia-origin (MY)"
+    },
+    {
+      "id": "atlas_train_01559",
+      "title": "What is the HTS US Code for women's 100% cotton dresses and a vest from Malaysia?",
+      "tier": "atlas_malaysia_origin",
+      "category": "textile",
+      "expected_hs4": "6104",
+      "expected_hs_full": "6104.42.0010",
+      "country": "US",
+      "source": "ATLAS/train/row_1559",
+      "notes": "ATLAS CBP CROSS ruling, malaysia-origin (MY)"
+    },
+    {
+      "id": "atlas_train_18230",
+      "title": "What is the HTS US Code for latex and vinyl examination gloves from Malaysia?",
+      "tier": "atlas_malaysia_origin",
+      "category": "general",
+      "expected_hs4": "4015",
+      "expected_hs_full": "4015.11.0000",
+      "country": "US",
+      "source": "ATLAS/train/row_18230",
+      "notes": "ATLAS CBP CROSS ruling, malaysia-origin (MY)"
+    },
+    {
+      "id": "atlas_test_00055",
+      "title": "What is the HTS US Code for an overheight frame attachment from Malaysia?",
+      "tier": "atlas_malaysia_origin",
+      "category": "general",
+      "expected_hs4": "8431",
+      "expected_hs_full": "8431.49.1090",
+      "country": "US",
+      "source": "ATLAS/test/row_55",
+      "notes": "ATLAS CBP CROSS ruling, malaysia-origin (MY)"
+    }
+  ]
+}

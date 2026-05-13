@@ -1,0 +1,22 @@
+hs_prefix,duty_rate_pct,notes
+09,0.0,Spices
+33,0.0,Cosmetics (indicative simplified)
+42,2.0,Leather articles
+44,2.0,Wood articles
+46,2.7,Basketwork
+50,0.0,Silk fabrics
+52,12.0,Cotton
+57,8.0,Carpets
+61,12.0,Knitted apparel
+62,12.0,Woven apparel
+63,8.0,Textile articles
+68,2.5,Stone
+69,6.0,Ceramics
+71,2.5,Jewelry
+74,3.0,Copper/brass
+83,3.2,Base metal articles
+94,0.0,Furniture
+95,0.0,Toys
+96,2.7,Misc
+97,0.0,Art
+99,5.0,Default

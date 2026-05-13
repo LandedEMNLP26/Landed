@@ -1,0 +1,7 @@
+{
+  "AE": {"threshold": 1000, "currency": "AED", "applies_to": "duty_and_tax"},
+  "US": {"threshold": 800, "currency": "USD", "applies_to": "duty_only"},
+  "GB": {"threshold": 135, "currency": "GBP", "applies_to": "duty_only"},
+  "AU": {"threshold": 1000, "currency": "AUD", "applies_to": "duty_and_tax"},
+  "SA": {"threshold": 1000, "currency": "SAR", "applies_to": "duty_only"}
+}

@@ -1,0 +1,32 @@
+{
+  "chapter": "83",
+  "chapter_title": "Miscellaneous articles of base metal",
+  "headings": [
+    {
+      "hs_code": "8306",
+      "description": "Bells, gongs, statuettes, frames, ornaments, of base metal",
+      "subheadings": [
+        {
+          "hs_code": "8306.21",
+          "description": "Statuettes and other ornamental articles — plated precious metal",
+          "explanatory_notes": "",
+          "common_indian_products": [
+            "Brass large Ganesha idol",
+            "Bronze Nataraja statue small"
+          ],
+          "classification_notes": "Primarily ornamental brass/bronze → 8306."
+        },
+        {
+          "hs_code": "8306.29",
+          "description": "Other ornamental",
+          "explanatory_notes": "",
+          "common_indian_products": [
+            "Metal toran decorative",
+            "Brass urli centerpiece"
+          ],
+          "classification_notes": "Decorative vs functional cookware."
+        }
+      ]
+    }
+  ]
+}

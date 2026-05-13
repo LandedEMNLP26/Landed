@@ -1,0 +1,930 @@
+{
+  "benchmark_label": "India CBP",
+  "path": "/Users/kartheek/projects/landed/data/eval/results_atlas_india_landed.json",
+  "total_rows": 53,
+  "rows_with_expected_hs4": 53,
+  "evaluated_rows": 53,
+  "rows_without_retrieval_hits": 0,
+  "without_retrieval_ids_sample": [],
+  "recall_frac": {
+    "1": 0.3584905660377358,
+    "3": 0.4528301886792453,
+    "6": 0.5471698113207547,
+    "10": 0.5471698113207547
+  },
+  "recall_pct": {
+    "1": 35.85,
+    "3": 45.28,
+    "6": 54.72,
+    "10": 54.72
+  },
+  "recall_hit_counts": {
+    "@1": 19,
+    "@3": 24,
+    "@6": 29,
+    "@10": 29
+  },
+  "per_row": [
+    {
+      "id": "atlas_train_01028",
+      "expected_hs4": "6110",
+      "retrieved_hs4_top10": [
+        "6206",
+        "6214",
+        "6208",
+        "6208",
+        "6208",
+        "6206"
+      ],
+      "status": "ok",
+      "recall_at_1": false,
+      "recall_at_3": false,
+      "recall_at_6": false,
+      "recall_at_10": false
+    },
+    {
+      "id": "atlas_train_01246",
+      "expected_hs4": "8431",
+      "retrieved_hs4_top10": [
+        "7318",
+        "7318",
+        "7318",
+        "7318",
+        "7318",
+        "7318"
+      ],
+      "status": "ok",
+      "recall_at_1": false,
+      "recall_at_3": false,
+      "recall_at_6": false,
+      "recall_at_10": false
+    },
+    {
+      "id": "atlas_train_01577",
+      "expected_hs4": "6112",
+      "retrieved_hs4_top10": [
+        "6209",
+        "6209",
+        "6209",
+        "6203",
+        "6209",
+        "6203"
+      ],
+      "status": "ok",
+      "recall_at_1": false,
+      "recall_at_3": false,
+      "recall_at_6": false,
+      "recall_at_10": false
+    },
+    {
+      "id": "atlas_train_01594",
+      "expected_hs4": "6210",
+      "retrieved_hs4_top10": [
+        "6114",
+        "6105",
+        "6101",
+        "6110",
+        "6101",
+        "6101"
+      ],
+      "status": "ok",
+      "recall_at_1": false,
+      "recall_at_3": false,
+      "recall_at_6": false,
+      "recall_at_10": false
+    },
+    {
+      "id": "atlas_train_02286",
+      "expected_hs4": "3901",
+      "retrieved_hs4_top10": [
+        "2308",
+        "2308",
+        "3824",
+        "3906",
+        "3901",
+        "3824"
+      ],
+      "status": "ok",
+      "recall_at_1": false,
+      "recall_at_3": false,
+      "recall_at_6": true,
+      "recall_at_10": true
+    },
+    {
+      "id": "atlas_train_03382",
+      "expected_hs4": "3923",
+      "retrieved_hs4_top10": [
+        "3923",
+        "4202",
+        "3923",
+        "3923",
+        "3923",
+        "3923"
+      ],
+      "status": "ok",
+      "recall_at_1": true,
+      "recall_at_3": true,
+      "recall_at_6": true,
+      "recall_at_10": true
+    },
+    {
+      "id": "atlas_train_03720",
+      "expected_hs4": "3204",
+      "retrieved_hs4_top10": [
+        "3204",
+        "3204",
+        "3814",
+        "3204",
+        "3814",
+        "3814"
+      ],
+      "status": "ok",
+      "recall_at_1": true,
+      "recall_at_3": true,
+      "recall_at_6": true,
+      "recall_at_10": true
+    },
+    {
+      "id": "atlas_train_04184",
+      "expected_hs4": "6112",
+      "retrieved_hs4_top10": [
+        "5209",
+        "6210",
+        "6204",
+        "6214",
+        "6214",
+        "6217"
+      ],
+      "status": "ok",
+      "recall_at_1": false,
+      "recall_at_3": false,
+      "recall_at_6": false,
+      "recall_at_10": false
+    },
+    {
+      "id": "atlas_train_04350",
+      "expected_hs4": "8511",
+      "retrieved_hs4_top10": [
+        "8507",
+        "8507",
+        "8507",
+        "8703",
+        "8703",
+        "8703"
+      ],
+      "status": "ok",
+      "recall_at_1": false,
+      "recall_at_3": false,
+      "recall_at_6": false,
+      "recall_at_10": false
+    },
+    {
+      "id": "atlas_train_04673",
+      "expected_hs4": "9018",
+      "retrieved_hs4_top10": [
+        "9018",
+        "9018",
+        "9018",
+        "8208",
+        "8208",
+        "8208"
+      ],
+      "status": "ok",
+      "recall_at_1": true,
+      "recall_at_3": true,
+      "recall_at_6": true,
+      "recall_at_10": true
+    },
+    {
+      "id": "atlas_train_05342",
+      "expected_hs4": "2915",
+      "retrieved_hs4_top10": [
+        "3004",
+        "3004",
+        "2808",
+        "3004",
+        "3003",
+        "3004"
+      ],
+      "status": "ok",
+      "recall_at_1": false,
+      "recall_at_3": false,
+      "recall_at_6": false,
+      "recall_at_10": false
+    },
+    {
+      "id": "atlas_train_06431",
+      "expected_hs4": "3912",
+      "retrieved_hs4_top10": [
+        "3912",
+        "3303",
+        "4811",
+        "3304",
+        "4811",
+        "4811"
+      ],
+      "status": "ok",
+      "recall_at_1": true,
+      "recall_at_3": true,
+      "recall_at_6": true,
+      "recall_at_10": true
+    },
+    {
+      "id": "atlas_train_06457",
+      "expected_hs4": "3908",
+      "retrieved_hs4_top10": [
+        "3204",
+        "3204",
+        "3204",
+        "3204",
+        "3204",
+        "3204"
+      ],
+      "status": "ok",
+      "recall_at_1": false,
+      "recall_at_3": false,
+      "recall_at_6": false,
+      "recall_at_10": false
+    },
+    {
+      "id": "atlas_train_06534",
+      "expected_hs4": "6110",
+      "retrieved_hs4_top10": [
+        "6206",
+        "6214",
+        "6206",
+        "6206",
+        "6204",
+        "6206"
+      ],
+      "status": "ok",
+      "recall_at_1": false,
+      "recall_at_3": false,
+      "recall_at_6": false,
+      "recall_at_10": false
+    },
+    {
+      "id": "atlas_train_06871",
+      "expected_hs4": "2933",
+      "retrieved_hs4_top10": [
+        "3808",
+        "3808",
+        "2806",
+        "3301",
+        "3303",
+        "2930"
+      ],
+      "status": "ok",
+      "recall_at_1": false,
+      "recall_at_3": false,
+      "recall_at_6": false,
+      "recall_at_10": false
+    },
+    {
+      "id": "atlas_train_06893",
+      "expected_hs4": "8215",
+      "retrieved_hs4_top10": [
+        "8215",
+        "8215",
+        "8215",
+        "8215",
+        "8215",
+        "8215"
+      ],
+      "status": "ok",
+      "recall_at_1": true,
+      "recall_at_3": true,
+      "recall_at_6": true,
+      "recall_at_10": true
+    },
+    {
+      "id": "atlas_train_07113",
+      "expected_hs4": "6111",
+      "retrieved_hs4_top10": [
+        "6111",
+        "6111",
+        "6111",
+        "6111",
+        "6111",
+        "6111"
+      ],
+      "status": "ok",
+      "recall_at_1": true,
+      "recall_at_3": true,
+      "recall_at_6": true,
+      "recall_at_10": true
+    },
+    {
+      "id": "atlas_train_07803",
+      "expected_hs4": "2921",
+      "retrieved_hs4_top10": [
+        "2921",
+        "2921",
+        "2921",
+        "2921",
+        "2921",
+        "3601"
+      ],
+      "status": "ok",
+      "recall_at_1": true,
+      "recall_at_3": true,
+      "recall_at_6": true,
+      "recall_at_10": true
+    },
+    {
+      "id": "atlas_train_08132",
+      "expected_hs4": "8215",
+      "retrieved_hs4_top10": [
+        "8215",
+        "8215",
+        "8215",
+        "8215",
+        "8215",
+        "8215"
+      ],
+      "status": "ok",
+      "recall_at_1": true,
+      "recall_at_3": true,
+      "recall_at_6": true,
+      "recall_at_10": true
+    },
+    {
+      "id": "atlas_train_08316",
+      "expected_hs4": "3926",
+      "retrieved_hs4_top10": [
+        "3924",
+        "3924",
+        "3924",
+        "3926",
+        "3924",
+        "3924"
+      ],
+      "status": "ok",
+      "recall_at_1": false,
+      "recall_at_3": false,
+      "recall_at_6": true,
+      "recall_at_10": true
+    },
+    {
+      "id": "atlas_train_08632",
+      "expected_hs4": "6116",
+      "retrieved_hs4_top10": [
+        "5209",
+        "6210",
+        "6204",
+        "6214",
+        "6214",
+        "6217"
+      ],
+      "status": "ok",
+      "recall_at_1": false,
+      "recall_at_3": false,
+      "recall_at_6": false,
+      "recall_at_10": false
+    },
+    {
+      "id": "atlas_train_08824",
+      "expected_hs4": "8205",
+      "retrieved_hs4_top10": [
+        "9507",
+        "8207",
+        "8207",
+        "8207",
+        "8201",
+        "8201"
+      ],
+      "status": "ok",
+      "recall_at_1": false,
+      "recall_at_3": false,
+      "recall_at_6": false,
+      "recall_at_10": false
+    },
+    {
+      "id": "atlas_train_08901",
+      "expected_hs4": "8211",
+      "retrieved_hs4_top10": [
+        "8201",
+        "8203",
+        "8203",
+        "8203",
+        "8201",
+        "8203"
+      ],
+      "status": "ok",
+      "recall_at_1": false,
+      "recall_at_3": false,
+      "recall_at_6": false,
+      "recall_at_10": false
+    },
+    {
+      "id": "atlas_train_08920",
+      "expected_hs4": "2926",
+      "retrieved_hs4_top10": [
+        "2926",
+        "2926",
+        "2926",
+        "2926",
+        "2926",
+        "2926"
+      ],
+      "status": "ok",
+      "recall_at_1": true,
+      "recall_at_3": true,
+      "recall_at_6": true,
+      "recall_at_10": true
+    },
+    {
+      "id": "atlas_train_09162",
+      "expected_hs4": "8458",
+      "retrieved_hs4_top10": [
+        "8458",
+        "8458",
+        "8458",
+        "8458",
+        "8458",
+        "8458"
+      ],
+      "status": "ok",
+      "recall_at_1": true,
+      "recall_at_3": true,
+      "recall_at_6": true,
+      "recall_at_10": true
+    },
+    {
+      "id": "atlas_train_09360",
+      "expected_hs4": "2909",
+      "retrieved_hs4_top10": [
+        "2909",
+        "2909",
+        "2909",
+        "2909",
+        "2909",
+        "2901"
+      ],
+      "status": "ok",
+      "recall_at_1": true,
+      "recall_at_3": true,
+      "recall_at_6": true,
+      "recall_at_10": true
+    },
+    {
+      "id": "atlas_train_09538",
+      "expected_hs4": "2933",
+      "retrieved_hs4_top10": [
+        "2933",
+        "2934",
+        "2933",
+        "3808",
+        "2904",
+        "3004"
+      ],
+      "status": "ok",
+      "recall_at_1": true,
+      "recall_at_3": true,
+      "recall_at_6": true,
+      "recall_at_10": true
+    },
+    {
+      "id": "atlas_train_09560",
+      "expected_hs4": "2933",
+      "retrieved_hs4_top10": [
+        "2926",
+        "3914",
+        "2926",
+        "2913",
+        "2934",
+        "2934"
+      ],
+      "status": "ok",
+      "recall_at_1": false,
+      "recall_at_3": false,
+      "recall_at_6": false,
+      "recall_at_10": false
+    },
+    {
+      "id": "atlas_train_09693",
+      "expected_hs4": "9015",
+      "retrieved_hs4_top10": [
+        "7014",
+        "7014",
+        "9013",
+        "7014",
+        "9013",
+        "9013"
+      ],
+      "status": "ok",
+      "recall_at_1": false,
+      "recall_at_3": false,
+      "recall_at_6": false,
+      "recall_at_10": false
+    },
+    {
+      "id": "atlas_train_10047",
+      "expected_hs4": "6110",
+      "retrieved_hs4_top10": [
+        "6110",
+        "6110",
+        "6105",
+        "6110",
+        "6110",
+        "6110"
+      ],
+      "status": "ok",
+      "recall_at_1": true,
+      "recall_at_3": true,
+      "recall_at_6": true,
+      "recall_at_10": true
+    },
+    {
+      "id": "atlas_train_10160",
+      "expected_hs4": "2912",
+      "retrieved_hs4_top10": [
+        "3004",
+        "3003",
+        "3003",
+        "3004",
+        "3003",
+        "3004"
+      ],
+      "status": "ok",
+      "recall_at_1": false,
+      "recall_at_3": false,
+      "recall_at_6": false,
+      "recall_at_10": false
+    },
+    {
+      "id": "atlas_train_10252",
+      "expected_hs4": "3920",
+      "retrieved_hs4_top10": [
+        "3920",
+        "3920",
+        "3920",
+        "3921",
+        "3921",
+        "3921"
+      ],
+      "status": "ok",
+      "recall_at_1": true,
+      "recall_at_3": true,
+      "recall_at_6": true,
+      "recall_at_10": true
+    },
+    {
+      "id": "atlas_train_10416",
+      "expected_hs4": "3901",
+      "retrieved_hs4_top10": [
+        "2308",
+        "3901",
+        "3906",
+        "3906",
+        "3824",
+        "3824"
+      ],
+      "status": "ok",
+      "recall_at_1": false,
+      "recall_at_3": true,
+      "recall_at_6": true,
+      "recall_at_10": true
+    },
+    {
+      "id": "atlas_train_11440",
+      "expected_hs4": "3912",
+      "retrieved_hs4_top10": [
+        "3404",
+        "3901",
+        "3901",
+        "3901",
+        "3901",
+        "3907"
+      ],
+      "status": "ok",
+      "recall_at_1": false,
+      "recall_at_3": false,
+      "recall_at_6": false,
+      "recall_at_10": false
+    },
+    {
+      "id": "atlas_train_11583",
+      "expected_hs4": "2926",
+      "retrieved_hs4_top10": [
+        "2921",
+        "2934",
+        "2926",
+        "2921",
+        "2921",
+        "2926"
+      ],
+      "status": "ok",
+      "recall_at_1": false,
+      "recall_at_3": true,
+      "recall_at_6": true,
+      "recall_at_10": true
+    },
+    {
+      "id": "atlas_train_11721",
+      "expected_hs4": "2915",
+      "retrieved_hs4_top10": [
+        "2915",
+        "2915",
+        "2918",
+        "2903",
+        "2904",
+        "2806"
+      ],
+      "status": "ok",
+      "recall_at_1": true,
+      "recall_at_3": true,
+      "recall_at_6": true,
+      "recall_at_10": true
+    },
+    {
+      "id": "atlas_train_11956",
+      "expected_hs4": "3921",
+      "retrieved_hs4_top10": [
+        "3920",
+        "3920",
+        "3920",
+        "3920",
+        "3920",
+        "3920"
+      ],
+      "status": "ok",
+      "recall_at_1": false,
+      "recall_at_3": false,
+      "recall_at_6": false,
+      "recall_at_10": false
+    },
+    {
+      "id": "atlas_train_11960",
+      "expected_hs4": "2921",
+      "retrieved_hs4_top10": [
+        "3004",
+        "2921",
+        "3004",
+        "2921",
+        "3003",
+        "3004"
+      ],
+      "status": "ok",
+      "recall_at_1": false,
+      "recall_at_3": true,
+      "recall_at_6": true,
+      "recall_at_10": true
+    },
+    {
+      "id": "atlas_train_11990",
+      "expected_hs4": "3907",
+      "retrieved_hs4_top10": [
+        "3404",
+        "3901",
+        "3901",
+        "3901",
+        "3901",
+        "3907"
+      ],
+      "status": "ok",
+      "recall_at_1": false,
+      "recall_at_3": false,
+      "recall_at_6": true,
+      "recall_at_10": true
+    },
+    {
+      "id": "atlas_train_12891",
+      "expected_hs4": "6110",
+      "retrieved_hs4_top10": [
+        "6110",
+        "6105",
+        "6110",
+        "6101",
+        "6101",
+        "6203"
+      ],
+      "status": "ok",
+      "recall_at_1": true,
+      "recall_at_3": true,
+      "recall_at_6": true,
+      "recall_at_10": true
+    },
+    {
+      "id": "atlas_train_13060",
+      "expected_hs4": "8215",
+      "retrieved_hs4_top10": [
+        "8215",
+        "8215",
+        "8215",
+        "8215",
+        "8215",
+        "8215"
+      ],
+      "status": "ok",
+      "recall_at_1": true,
+      "recall_at_3": true,
+      "recall_at_6": true,
+      "recall_at_10": true
+    },
+    {
+      "id": "atlas_train_13304",
+      "expected_hs4": "3923",
+      "retrieved_hs4_top10": [
+        "4202",
+        "6305",
+        "9619",
+        "3923",
+        "3926",
+        "9619"
+      ],
+      "status": "ok",
+      "recall_at_1": false,
+      "recall_at_3": false,
+      "recall_at_6": true,
+      "recall_at_10": true
+    },
+    {
+      "id": "atlas_train_13815",
+      "expected_hs4": "2904",
+      "retrieved_hs4_top10": [
+        "2921",
+        "2921",
+        "2806",
+        "2806",
+        "2917",
+        "2808"
+      ],
+      "status": "ok",
+      "recall_at_1": false,
+      "recall_at_3": false,
+      "recall_at_6": false,
+      "recall_at_10": false
+    },
+    {
+      "id": "atlas_train_13896",
+      "expected_hs4": "3504",
+      "retrieved_hs4_top10": [
+        "3502",
+        "3502",
+        "3502",
+        "3502",
+        "2106",
+        "2106"
+      ],
+      "status": "ok",
+      "recall_at_1": false,
+      "recall_at_3": false,
+      "recall_at_6": false,
+      "recall_at_10": false
+    },
+    {
+      "id": "atlas_train_13999",
+      "expected_hs4": "3206",
+      "retrieved_hs4_top10": [
+        "3207",
+        "3207",
+        "3207",
+        "3206",
+        "3206",
+        "3206"
+      ],
+      "status": "ok",
+      "recall_at_1": false,
+      "recall_at_3": false,
+      "recall_at_6": true,
+      "recall_at_10": true
+    },
+    {
+      "id": "atlas_train_14410",
+      "expected_hs4": "3904",
+      "retrieved_hs4_top10": [
+        "3904",
+        "3904",
+        "3904",
+        "3904",
+        "3904",
+        "3904"
+      ],
+      "status": "ok",
+      "recall_at_1": true,
+      "recall_at_3": true,
+      "recall_at_6": true,
+      "recall_at_10": true
+    },
+    {
+      "id": "atlas_train_14903",
+      "expected_hs4": "6111",
+      "retrieved_hs4_top10": [
+        "6111",
+        "6111",
+        "6111",
+        "6111",
+        "6111",
+        "6111"
+      ],
+      "status": "ok",
+      "recall_at_1": true,
+      "recall_at_3": true,
+      "recall_at_6": true,
+      "recall_at_10": true
+    },
+    {
+      "id": "atlas_train_15178",
+      "expected_hs4": "3507",
+      "retrieved_hs4_top10": [
+        "3504",
+        "3507",
+        "3507",
+        "2304",
+        "2106",
+        "1101"
+      ],
+      "status": "ok",
+      "recall_at_1": false,
+      "recall_at_3": true,
+      "recall_at_6": true,
+      "recall_at_10": true
+    },
+    {
+      "id": "atlas_train_15206",
+      "expected_hs4": "7319",
+      "retrieved_hs4_top10": [
+        "7318",
+        "7318",
+        "7318",
+        "7318",
+        "7318",
+        "7318"
+      ],
+      "status": "ok",
+      "recall_at_1": false,
+      "recall_at_3": false,
+      "recall_at_6": false,
+      "recall_at_10": false
+    },
+    {
+      "id": "atlas_train_15690",
+      "expected_hs4": "2922",
+      "retrieved_hs4_top10": [
+        "3004",
+        "3004",
+        "3004",
+        "3304",
+        "3003",
+        "3003"
+      ],
+      "status": "ok",
+      "recall_at_1": false,
+      "recall_at_3": false,
+      "recall_at_6": false,
+      "recall_at_10": false
+    },
+    {
+      "id": "atlas_train_16990",
+      "expected_hs4": "8207",
+      "retrieved_hs4_top10": [
+        "8203",
+        "8203",
+        "8203",
+        "8201",
+        "8201",
+        "8203"
+      ],
+      "status": "ok",
+      "recall_at_1": false,
+      "recall_at_3": false,
+      "recall_at_6": false,
+      "recall_at_10": false
+    },
+    {
+      "id": "atlas_train_17696",
+      "expected_hs4": "6113",
+      "retrieved_hs4_top10": [
+        "6209",
+        "6209",
+        "6203",
+        "6209",
+        "6203",
+        "6203"
+      ],
+      "status": "ok",
+      "recall_at_1": false,
+      "recall_at_3": false,
+      "recall_at_6": false,
+      "recall_at_10": false
+    },
+    {
+      "id": "atlas_train_18030",
+      "expected_hs4": "3901",
+      "retrieved_hs4_top10": [
+        "2308",
+        "3901",
+        "3906",
+        "3906",
+        "3824",
+        "3824"
+      ],
+      "status": "ok",
+      "recall_at_1": false,
+      "recall_at_3": true,
+      "recall_at_6": true,
+      "recall_at_10": true
+    }
+  ]
+}

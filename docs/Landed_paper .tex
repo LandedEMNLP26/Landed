@@ -1,0 +1,324 @@
+% EMNLP 2026 Industry Track — DIRECT SUBMISSION (NOT ARR)
+% Deadline: June 16, 2026. Content limit: 6 pages.
+% Limitations, Ethics, References, Appendices are EXEMPT.
+\documentclass[11pt]{article}
+\usepackage[review]{acl}
+\usepackage{times}
+\usepackage{latexsym}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{microtype}
+\usepackage{inconsolata}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsmath,amssymb}
+\usepackage{url}
+
+\title{Landed: Register Calibration in Retrieval-Augmented\\HS Tariff Classification for Indian D2C Exports}
+\author{Anonymous EMNLP 2026 Industry Track submission}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Harmonized System tariff classification maps informal product copy to a 5{,}000-class legal taxonomy---a cross-register text classification problem with direct financial consequences. To our knowledge, no prior NLP paper treats it from retail listings. We present \textbf{Landed}, a retrieval-augmented system calibrated on Indian trade text, and name the \textbf{register calibration gap}: Landed achieves 73.8\% Acc-4 on 61 India-origin seller listings but collapses to 45.3\% on 53 India-origin CBP rulings and 32.6\% on 387 China-origin rulings---identical pipeline, different prompt register. The gap is \textbf{bidirectional}: injecting the India corpus into GPT-4o boosts in-distribution D2C (+3.3pp) but \emph{degrades} cross-jurisdiction accuracy ($-$7.5pp/$-$15.5pp vs.\ zero-shot). Error taxonomy reveals divergent failure modes: India CBP errors are 82.8\% retrieval failures; China CBP errors are 56.6\% reasoning failures. Standard domain adaptation predicts oracle retrieval should always help; register calibration predicts it may not---and it does not (oracle 30.2\% $<$ RAG 45.3\%). Corpus-register alignment, not model scale, is the primary lever.
+\end{abstract}
+
+\section{Introduction}
+
+\textbf{Register calibration} shows up sharply in HS tariff prediction: the same model and retrieval stack reads as strong on one benchmark shape and weak on another---not because weights change, but because evaluation text is written in a \textbf{different register} than the surface form the system was tuned on. Our Landed pipeline reaches \textbf{73.8\%} Acc-4 on 61 India-origin \textbf{seller-listing} prompts yet \textbf{45.3\%} on 53 \textbf{CBP ruling-style} prompts for India-origin goods, with identical inference plumbing. That gap is largely about whether prompts resemble storefront copy or customs ruling prose.
+
+HS-from-listings is a cross-register classification problem: choose legal subheadings from storefront prose that rarely mirrors schedule lemmas---register clash plus craft vocabulary (\textit{Bandhani}, \textit{Dhokra}, \textit{Kundan}) plus adjudication grounded in rulings and chapter notes absent from product cards \citep{khoury2020,widdershoven2019}. Cross-border sellers face duty-at-checkout risk: misquotes propagate surprise landed charges \citep{avalara2024}.
+
+\textbf{This paper makes three contributions:}
+
+\begin{enumerate}
+\item \textbf{Register calibration gap.} Corpus and prompt register alignment governs retrieval-augmented behavior more than raw semantic relevance. The effect is \textbf{bidirectional} and \textbf{model-agnostic}: the same India corpus boosts Landed +42.7pp on in-distribution listings yet \emph{hurts} GPT-4o+RAG $-$15.5pp on out-of-distribution China CBP rulings. Standard domain adaptation predicts oracle retrieval should always help; register calibration predicts it may not---and empirically it does not (\S\ref{sec:oracle}).
+\item \textbf{Landed system.} Seven-node LangGraph agent \citep{chase2024}, dual-corpus RAG with cross-encoder reranking, 1{,}209-term Indian craft glossary, CBIC advance-ruling collection, and deterministic FTA/duty computation.
+\item \textbf{India benchmark.} 61 hand-labelled seller listings with tier breakdown---the first India-origin tariff classification evaluation in the NLP literature.
+\end{enumerate}
+
+The practitioner lesson: match corpus register to production traffic. Geographic origin labels alone are an unreliable proxy for difficulty.
+
+\section{Background and Related Work}
+
+\textbf{Tariff classification in NLP.} Prior work classifies structured customs declarations, not retail listings \citep{widdershoven2019,khoury2020,porwal2021}. Our input is unstructured seller copy, introducing the register gap.
+
+\textbf{ATLAS} \citep{yuvraj2025}: LLaMA-3.3-70B fine-tuned on US HTS rulings (57.5\% Acc-6 / 200 items)---closest anchor but ruling-skewed; no listing checkout coverage. We reuse its released dataset for our cross-jurisdiction benchmarks.
+
+\textbf{RAG and retrieval.} \citet{lewis2020} establish RAG for domain injection; \citet{balaguer2024} show modest generic lifts---our experiments show much larger swings once corpus register aligns with prompt surface. We use \texttt{bge-small-en-v1.5} with \texttt{ms-marco-MiniLM-L-6-v2} cross-encoder reranking \citep{reimers2019,nogueira2019}; verification follows Reflexion-style retry \citep{shinn2023}.
+
+\textbf{Domain adaptation.} \citet{bendavid2010} bound target error by source-target divergence; register calibration instantiates this when seller listings approximate the source and customs ruling prose the target---shared ontology, mismatched surfaces. Misfit sources propagate errors through retrieved context \citep{li2024,wu2024}; lay-vs-contract register splits echo legal NLP \citep{manor2019}.
+
+\section{System Architecture}
+
+Landed is a stateless FastAPI service accepting product title, description, material, mass, INR price, and destination ISO code. The LangGraph \texttt{StateGraph} \citep{chase2024} chains seven nodes: \texttt{extract\_materials} $\to$ \texttt{analyze\_function} $\to$ \texttt{retrieve\_hs\_codes} $\to$ \texttt{retrieve\_precedents} $\to$ \texttt{classify\_product} $\to$ \texttt{verify\_classification} (retry if confidence $<$ 0.6) $\to$ \texttt{compute\_duty} (deterministic, no LLM). Production model: Groq \texttt{llama-3.1-8b-instant} at $\sim$1/20th the inference cost of GPT-4o.
+
+\section{HS Classification Pipeline}
+
+\subsection{Problem Formulation}
+Let $\mathcal{H}$ denote valid WCO 4-digit HS headings \citep{wco2022}. Given product title $t$, description $d$, and material $m$, we seek $\hat{h} = \arg\max_{h \in \mathcal{H}} P(h \mid t, d, m, \mathcal{C}_h)$ where $\mathcal{C}_h$ is retrieved context for candidate $h$. Primary metric: Acc-4 (4-digit heading match).
+
+\subsection{Corpus and Retrieval}
+\textbf{Dual-corpus ChromaDB.} Collection~1: WCO-aligned HS schedule JSON with Indian retail hints and chapter notes (\texttt{bge-small-en-v1.5} embeddings). Collection~2: CBIC advance rulings, separated to prevent ruling text from polluting product embeddings.
+
+\textbf{1{,}209-term craft glossary.} \textit{Kundan} (stone-set sterling silver $\to$ Ch.~71), \textit{Dhokra} (lost-wax brass $\to$ Ch.~74), \textit{Bandhani} (resist-dyed cotton/silk $\to$ Ch.~52/54), \textit{Kantha} (running-stitch cotton $\to$ Ch.~58). Without this register bridge, ``Bandhani dupatta'' retrieves apparel chapters (61/62) instead of fabric (52/54)---a failure mode invisible to systems trained on Western product data.
+
+\textbf{Ensemble retrieval.} Three weighted vector queries fused, deduplicated by HS key, cross-encoder reranked to a six-candidate shortlist. Retrieved chapters pull legal notes plus up to three CBIC snippets via \texttt{retrieve\_precedents}.
+
+\subsection{Classification and Verification}
+\texttt{classify\_product} returns strict JSON (code, confidence, reasoning, alternatives) conditioned on chapter notes, glossary, and precedents. \texttt{verify\_classification} applies six regex edge-pattern families (saree/fabric, mixed-metal craft, marble chess, oils/perfume, ayurvedic cream/drug, hand-painted art) and a second LLM check; low confidence triggers one retrieval retry.
+
+\section{Duty Engine}
+\texttt{compute\_duty} is fully deterministic (no LLM): static FX conversion, chapter-prefix MFN duty from per-country CSVs, preferential FTA rates (India--UAE CEPA, India--Australia ECTA), de minimis thresholds, and VAT/GST. Six corridors. FTA evaluation: Appendix~\ref{app:fta}.
+
+\section{Evaluation}
+
+\subsection{Benchmarks}
+\textbf{India D2C (61 items).} Hand-curated seller listings---silk textiles, craft jewelry, artisan goods, Ayurvedic products---with Acc-4 labels verified against CBIC/WCO. In-distribution.
+
+\textbf{India-origin CBP (53 items).} India country-of-origin CBP CROSS rulings from ATLAS \citep{yuvraj2025}. Same goods, different register and jurisdiction.
+
+\textbf{China-origin CBP (387 items).} China-origin rulings from ATLAS. Fully out-of-distribution.
+
+\textbf{Baselines.} (1)~No-RAG: same model, no retrieval. (2)~GPT-4o zero-shot. (3)~GPT-4o+RAG: Landed's India corpus injected into GPT-4o. (4)~Oracle: correct CBP ruling text injected (India CBP only).
+
+\subsection{Transfer Matrix}
+
+\begin{table}[t]
+\centering\small
+\begin{tabular}{lrrr}
+\toprule
+ & \textbf{IN D2C} & \textbf{IN CBP} & \textbf{CN CBP} \\
+ & ($n$=61) & ($n$=53) & ($n$=387) \\
+\midrule
+No-RAG & 31.1\% & 22.6\% & 15.2\% \\
+\textbf{Landed RAG} & \textbf{73.8\%} & \textbf{45.3\%} & \textbf{32.6\%} \\
+GPT-4o zero-shot & 85.2\% & 56.6\% & 59.9\% \\
+GPT-4o+RAG & 88.5\% & 49.1\% & 44.4\% \\
+\midrule
+RAG lift (Llama) & +42.7 & +22.7 & +17.4 \\
+McNemar $p$ & $<$.001 & .012 & $\approx$0 \\
+\bottomrule
+\end{tabular}
+\caption{Transfer matrix (Acc-4, percentage points). 95\% bootstrap CIs for Landed: IN D2C [62.3--83.6], IN CBP [32.1--58.5], CN CBP [28.2--37.2]. Acc-6 in Appendix~\ref{app:acc6}; 14-country matrix in Appendix~\ref{app:extended}.}
+\label{tab:transfer}
+\end{table}
+
+RAG lift attenuates as prompt register diverges from corpus: +42.7pp $\to$ +22.7pp $\to$ +17.4pp. The no-RAG baseline degrades in parallel, ruling out difficulty as sole driver.
+
+\textbf{Misclassification duty exposure.} On the 16 Acc-4 errors in India D2C (declared value INR~50{,}000 into UAE), the deterministic duty leg averages US\$7.50 per misclassified item vs.\ gold (US\$120 summed across errors; worst case US\$30.00, heading 4202 vs.\ 6403). Misclassification risk is financially concrete, not hypothetical.
+
+\textbf{Bidirectional calibration.} GPT-4o+RAG gains +3.3pp on India D2C but \emph{loses} 7.5pp on India CBP and 15.5pp on China CBP vs.\ zero-shot---the India corpus is a booster in-distribution and a drag out-of-distribution, regardless of model scale. Multi-country slices (Appendix~\ref{app:extended}) confirm Japan ties India at $\sim$45\%: register, not geography, drives the cliff.
+
+\subsection{Retrieval Quality}
+
+\begin{table}[t]
+\centering\small
+\begin{tabular}{lrrr}
+\toprule
+$k$ & IN D2C & IN CBP & CN CBP \\
+\midrule
+1 & 37.7\% & 35.8\% & 27.9\% \\
+3 & 49.2\% & 45.3\% & 35.1\% \\
+6 & \textbf{50.8\%} & \textbf{54.7\%} & \textbf{38.2\%} \\
+\bottomrule
+\end{tabular}
+\caption{Recall@$k$: fraction with correct heading in top-$k$ candidates. Saturates at $k$=6.}
+\label{tab:recall}
+\end{table}
+
+India D2C accuracy (73.8\%) exceeds R@6 (50.8\%): glossary-mediated chapter notes and the \texttt{is\_finished\_product} flag enable correct classification even when the gold heading is absent from retrieval candidates. The craft glossary maps terms like \textit{Bandhani} to material-chapter associations, injecting the correct classification signal through the prompt context rather than through retrieved candidates---the register bridge compensates for retrieval gaps on in-distribution prompts where craft vocabulary is the decisive factor. Ruling-register accuracy tracks R@6 more closely (India CBP 45.3\% vs.\ R@6 54.7\%), consistent with the retrieval-heavy failure profile in \S\ref{sec:errors}: when the glossary's craft-vocabulary cues are irrelevant (US ruling prose), retrieval quality becomes the binding constraint.
+
+\subsection{Oracle Finding}
+\label{sec:oracle}
+The oracle condition (correct CBP ruling text injected, retrieval bypassed) yields 30.2\% on India CBP---\textbf{15.1pp below} Landed RAG (45.3\%; McNemar $p$=0.077; 87.4\% of 10{,}000 bootstrap resamples show oracle $\leq$ RAG). Authoritative US ruling prose is \emph{less useful} than India-calibrated retrieval: the model's reasoning patterns align with Indian corpus surfaces (chapter-note scaffolding, CBIC analogue formatting, craft glossary cues) more readily than with injected CBP paragraphs. The same framing explains why raw document relevance fails---the model's habitual reasoning paths are calibrated to Indian corpus structure, so verbatim US ruling prose mis-fires even when literally on-point. This is the sharpest distinction from standard domain adaptation: domain adaptation predicts that providing the correct, authoritative document should always help; register calibration predicts it may not when decoding interfaces are miscalibrated---and empirically it does not.
+
+\subsection{Format Ablation}
+All 53 India-origin CBP items reformatted into D2C listing style yield 41.5\% (22/53) vs.\ 45.3\% in ruling format ($-$3.8pp). Surface form alone does not close the register gap; \textbf{corpus content alignment} drives the bottleneck. The gap persists because the underlying retrieval corpus is calibrated to Indian trade vocabulary and CBIC precedent structure, not merely to listing-shaped surface forms.
+
+\subsection{Error Taxonomy}
+\label{sec:errors}
+
+\begin{table}[t]
+\centering\small
+\begin{tabular}{lrcc}
+\toprule
+Benchmark & Fails & Retrieval & Reasoning \\
+\midrule
+India CBP & 29/53 & \textbf{82.8\%} & 17.2\% \\
+China CBP & 256/387 & 43.4\% & \textbf{56.6\%} \\
+\bottomrule
+\end{tabular}
+\caption{Error taxonomy contrast. India CBP: retrieval-heavy (corpus lacks US-style coverage). China CBP: reasoning-heavy (correct neighbourhood retrieved, wrong heading selected).}
+\label{tab:errors}
+\end{table}
+
+The divergent profiles explain GPT-4o's asymmetric rescue (+27pp China vs.\ +11pp India CBP over no-RAG): stronger parametric priors patch reasoning-heavy errors where candidate headings are visible in retrieval but the decoder picks the wrong 4-digit boundary---consistent with China CBP's heterogeneous commodities under US ruling prose where the model sees the right neighbourhood but lacks the legal cues to choose correctly. Parametric knowledge cannot substitute for absent corpus coverage on India CBP, where specialised pharma and industrial exports rarely surface in India-listing-calibrated retrieval, so the gold heading often never enters the candidate list. \textbf{Corpus gaps demand corpus fixes, not scale alone.}
+
+\subsection{Corpus Ablation}
+Removing CBIC rulings or the craft glossary individually does not change India D2C accuracy (75.4\%$^\dagger$ unchanged); CBIC removal reduces India CBP by 5.7pp, consistent with CBIC precedents providing marginal benefit when the evaluation register shifts toward ruling-style text. DGFT removal shows $-$1.7pp on D2C and $-$3.8pp on India CBP, within run-to-run variance. The base India corpus is the primary driver---specialist components contribute in ways the ablation may not fully isolate (e.g., the glossary prevents retrieval misses on craft items already captured in the baseline aggregate). Full ablation table: Appendix~\ref{app:ablation}. ($^\dagger$Ablation rows from prior build; canonical Table~\ref{tab:transfer} baseline is 73.8\%.)
+
+\subsection{Competitive Context}
+
+\begin{table}[t]
+\centering\small
+\begin{tabular}{lrrrr}
+\toprule
+Tier & $n$ & Landed & Zonos & Gap \\
+\midrule
+Overall IN D2C & 61 & \textbf{73.8\%} & 72.1\% & +1.7 \\
+Craft products & 15 & 73.3\% & 73.3\% & tied \\
+Regional names & 21 & 71.4\% & 52.4\% & +19.0 \\
+High India-specificity & 13 & 69.2\% & 46.2\% & +23.0 \\
+US CBP rulings & 53 & 45.3\% & 62.2\% & $-$16.9 \\
+\bottomrule
+\end{tabular}
+\caption{Landed vs.\ Zonos Classify (Acc-4). Zonos leads on US CBP rows---expected US-market calibration. Landed's advantage concentrates on India-specific tiers (regional names +19pp, high-specificity +23pp), consistent with register calibration: each system excels on text resembling its training register.}
+\label{tab:zonos}
+\end{table}
+
+The Zonos comparison (Table~\ref{tab:zonos}) provides external validation of register calibration: Zonos, a commercial system trained predominantly on US trade data, outperforms Landed on US CBP rulings by 16.9pp but trails on India-specific tiers by up to 23pp. Each system excels on text resembling its training register---the calibration gap is symmetric across commercial deployments, not specific to Landed's architecture.
+
+\section{Analysis and Design Principles}
+
+\textbf{Register alignment predicts accuracy.} The cliff is listing-shaped prompts vs.\ ruling transcripts (Table~\ref{tab:transfer}); Japan ties India at $\sim$45\% under ruling format (Appendix~\ref{app:extended}), contradicting geography-first explanations---Chinese goods sit lower (32.6\%) within the same ruling-format slice. This ordering is consistent with \textbf{format/register calibration}: all ruling-format prompts degrade relative to D2C listings regardless of exporter origin, and variation within the ruling slice is secondary.
+
+\textbf{Calibration is bidirectional and model-agnostic.} GPT-4o+RAG nets +3.3pp on India D2C when corpus and prompts share listing register, yet loses 7.5pp (India CBP) and 15.5pp (China CBP) vs.\ GPT-4o zero-shot---pipelining Landed's India retrieval into US ruling traffic can \emph{trail} the frontier model bare. The register calibration gap is not a small-model artefact: GPT-4o zero-shot still sheds $\sim$27pp moving from D2C to ruling-shaped CBP prompts, paralleling Landed RAG ($\sim$28pp). Frontier scale raises the ceiling but leaves the register cliff intact. \textbf{Audit corpus against traffic, not decoder scale.}
+
+\textbf{Error profiles explain when scaling helps.} India CBP failures are 82.8\% retrieval-heavy: specialised exports absent from India-listing-calibrated retrieval, so the gold heading never enters the candidate list---no amount of decoder improvement fixes this. China CBP skews 56.6\% reasoning-heavy: retrieval reaches the right neighbourhood but the decoder picks the wrong 4-digit boundary. Hence GPT-4o's asymmetric rescue: +27pp on China CBP (reasoning-heavy, parametric priors patch visible-but-misselected candidates) vs.\ +11pp on India CBP (retrieval-heavy, stronger priors cannot substitute for absent coverage). Practitioners should \textbf{diagnose before scaling}.
+
+\textbf{Design principles for legal-domain RAG:}
+\begin{enumerate}
+\item \emph{Align corpus shape to deployment prompts:} listings $\neq$ rulings even within HS taxonomies.
+\item \emph{Evaluate both registers:} cherry-picking listing-only benchmarks inflates perceived robustness.
+\item \emph{Diagnose retrieval vs.\ reasoning:} retrieval-heavy profiles need corpus investment; reasoning-heavy profiles invite stronger decoders or reranking.
+\item \emph{Treat oracle deficits seriously:} authoritative snippets help only when decoding interfaces match retrieval context format.
+\item \emph{Expect bidirectional effects:} corpus alignment boosts in-distribution and can actively \emph{degrade} cross-register accuracy even with frontier models.
+\end{enumerate}
+
+To our knowledge, no NLP paper has previously studied HS classification from retail product listings. Code and benchmarks: [anonymous repository].
+
+\section{Conclusion}
+
+We presented Landed, a production-ready system for Indian D2C HS classification, and reframed evaluation around \textbf{prompt/register calibration}. Listing-conditioned corpora maximise seller-checkout accuracy (73.8\%) while ruling transcripts drag accuracy to the mid-forties regardless of exporter origin. The effect is bidirectional and model-agnostic: the same corpus boosts in-distribution and degrades cross-jurisdiction, under both Llama 3.1 8B and GPT-4o. Oracle deficits confirm calibration couples surface form with reasoning---not just relevance. The error taxonomy adds nuance: retrieval-heavy profiles (India CBP, 82.8\%) require corpus expansion; reasoning-heavy profiles (China CBP, 56.6\%) benefit from stronger decoders. Future builders should prototype against production-shaped prompts, evaluate across registers, and diagnose failure modes before choosing between corpus investment and model scaling.
+
+% ===== EXEMPT SECTIONS =====
+
+\section*{Limitations}
+
+\textbf{Small $n$ with wide CIs.} India D2C ($n$=61) and India CBP ($n$=53) have bootstrap spans exceeding $\pm$10pp. Claims emphasise directional margins; ablation deltas are within noise at $n$=53.
+
+\textbf{Single model family.} All Landed results use \texttt{llama-3.1-8b-instant}; GPT-4o provides a cross-family check but not a systematic scale sweep.
+
+\textbf{Oracle not significant at $\alpha$=0.05.} McNemar $p$=0.077; bootstrap analysis (87.4\% of resamples) is directional. Replication with larger fixtures warranted.
+
+\textbf{No Acc-6 in main text.} Acc-4 throughout; Acc-6 in Appendix~\ref{app:acc6}.
+
+\textbf{Six corridors, static FX, 2-digit rates.} Duty calculator limitations orthogonal to classification.
+
+\textbf{In-distribution CBIC.} Retrieval contamination caveat: CBIC rulings appear in the corpus.
+
+\section*{Ethical Considerations}
+
+Landed is advisory: all responses disclaim that estimates may vary. Misclassification carries financial risk---underpayment triggers penalties, overpayment erodes margins. We encourage verification with a licensed customs house agent. No PII beyond product titles. Evaluation uses public-domain CBP CROSS and CBIC rulings.
+
+\bibliography{references}
+
+\appendix
+
+\section{Extended Transfer Matrix}
+\label{app:extended}
+
+\begin{table}[h]
+\centering\small
+\begin{tabular}{rlrrl}
+\toprule
+\# & Label & $n$ & Landed Acc-4 & Type \\
+\midrule
+1 & IN\_D2C & 61 & \textbf{73.8\%} & in-dist \\
+2 & JP & 119 & 45.4\% & cross \\
+3 & IN\_CBP & 53 & 45.3\% & cross \\
+4 & IT & 52 & 38.5\% & cross \\
+5 & GB & 25 & 36.0\% & cross \\
+6 & TH & 23 & 34.8\% & cross \\
+7 & DE & 72 & 33.3\% & cross \\
+8 & TW & 75 & 33.3\% & cross \\
+9 & CN & 387 & 32.6\% & cross \\
+10 & KR & 51 & 31.4\% & cross \\
+11 & MX & 61 & 31.1\% & cross \\
+12 & CA & 78 & 29.5\% & cross \\
+13 & MY & 20 & 25.0\% & cross \\
+14 & FR & 23 & 21.7\% & cross \\
+\bottomrule
+\end{tabular}
+\caption{14-country transfer matrix (Acc-4). JP $\approx$ IN\_CBP supports register-over-geography.}
+\end{table}
+
+\section{Corpus Ablation}
+\label{app:ablation}
+
+\begin{table}[h]
+\centering\small
+\begin{tabular}{lrr}
+\toprule
+Configuration & IN D2C & IN CBP \\
+\midrule
+Full Landed & 75.4\%$^\dagger$ & 45.3\% \\
+$-$CBIC rulings & 75.4\% (0pp) & 39.6\% ($-$5.7) \\
+$-$Craft glossary & 75.4\% (0pp) & 43.4\% ($-$1.9) \\
+$-$DGFT data & 72.1\% ($-$1.7) & 41.5\% ($-$3.8) \\
+\bottomrule
+\end{tabular}
+\caption{Corpus ablation. $^\dagger$Prior build baseline (75.4\%); Table~\ref{tab:transfer} canonical is 73.8\%.}
+\end{table}
+
+\section{Acc-6 Comparison}
+\label{app:acc6}
+
+\begin{table}[h]
+\centering\small
+\begin{tabular}{llrr}
+\toprule
+Condition & Benchmark & Acc-4 & Acc-6 \\
+\midrule
+No-RAG & IN D2C & 31.1 & 0.0 \\
+Landed RAG & IN D2C & 73.8 & 6.6 \\
+GPT-4o & IN D2C & 85.2 & 3.3 \\
+GPT-4o+RAG & IN D2C & 88.5 & 3.3 \\
+\midrule
+No-RAG & IN CBP & 22.6 & 11.3 \\
+Landed RAG & IN CBP & 45.3 & 32.1 \\
+GPT-4o & IN CBP & 56.6 & 37.7 \\
+GPT-4o+RAG & IN CBP & 49.1 & 37.7 \\
+\midrule
+No-RAG & CN CBP & 15.2 & 3.6 \\
+Landed RAG & CN CBP & 32.6 & 18.1 \\
+GPT-4o & CN CBP & 59.9 & 42.9 \\
+GPT-4o+RAG & CN CBP & 44.4 & 29.5 \\
+\bottomrule
+\end{tabular}
+\caption{Acc-4 vs.\ Acc-6 (\%). IN D2C gold is 4-digit only (padded XXXX00).}
+\end{table}
+
+\section{FTA Benchmark}
+\label{app:fta}
+
+10 India--UAE CEPA / India--Australia ECTA scenarios above de minimis.
+
+\begin{table}[h]
+\centering\small
+\begin{tabular}{lr}
+\toprule
+Metric & Score \\
+\midrule
+FTA identification & 9/10 (90\%) \\
+Rate within 1pp & 10/10 (100\%) \\
+Saving computed & 10/10 (100\%) \\
+Full pass & 9/10 (90\%) \\
+\bottomrule
+\end{tabular}
+\caption{FTA benchmark. Failure: Darjeeling tea (HS~09), Australia MFN already 0\%.}
+\end{table}
+
+\end{document}

@@ -1,0 +1,43 @@
+# Indian D2C Product URLs for live benchmark
+# Format: URL | category | brand
+# One product per line. Add real product page URLs here.
+# These are entry-point examples — replace with actual in-stock product URLs.
+
+# --- KALKI FASHION (kalki.in) — ethnic wear ---
+https://www.kalki.in/products/beige-bandhani-print-lehenga-choli | lehenga | kalki
+https://www.kalki.in/products/teal-blue-tissue-silk-saree | saree | kalki
+https://www.kalki.in/products/pink-embroidered-anarkali-suit | anarkali | kalki
+
+# --- AZA FASHIONS (azafashions.com) — luxury Indian fashion ---
+https://www.azafashions.com/product/anita-dongre/chanderi-kurta | kurta | aza
+https://www.azafashions.com/product/sabyasachi/silk-saree | saree | aza
+
+# --- JAYPORE (jaypore.com) — Indian crafts and clothing ---
+https://www.jaypore.com/products/dabu-print-cotton-saree | saree | jaypore
+https://www.jaypore.com/products/block-print-kurta-set | kurta | jaypore
+https://www.jaypore.com/products/dhokra-brass-earrings | jewelry | jaypore
+https://www.jaypore.com/products/hand-embroidered-phulkari-dupatta | dupatta | jaypore
+https://www.jaypore.com/products/kalamkari-silk-stole | stole | jaypore
+
+# --- ITOKRI (itokri.com) — handloom textiles ---
+https://www.itokri.com/products/chanderi-silk-saree | saree | itokri
+https://www.itokri.com/products/banarasi-dupatta | dupatta | itokri
+https://www.itokri.com/products/ajrakh-cotton-kurta | kurta | itokri
+
+# --- CRAFTSVILLA (craftsvilla.com) — handicrafts ---
+https://www.craftsvilla.com/product/brass-ganesha-idol | craft | craftsvilla
+https://www.craftsvilla.com/product/terracotta-wall-hanging | craft | craftsvilla
+https://www.craftsvilla.com/product/lac-bangles-set | jewelry | craftsvilla
+
+# --- CARATLANE (caratlane.com) — jewelry ---
+https://www.caratlane.com/jewellery/gold-necklace | jewelry | caratlane
+https://www.caratlane.com/jewellery/diamond-earrings | jewelry | caratlane
+
+# --- FABINDIA (fabindia.com) — textiles and handcrafts ---
+https://www.fabindia.com/cotton-kurta | kurta | fabindia
+https://www.fabindia.com/hand-block-printed-bedsheet | home | fabindia
+https://www.fabindia.com/organic-turmeric-powder | food | fabindia
+
+# --- SUTA (suta.in) — handloom sarees ---
+https://suta.in/products/handloom-cotton-saree | saree | suta
+https://suta.in/products/silk-cotton-saree | saree | suta

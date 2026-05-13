@@ -1,0 +1,64 @@
+{
+  "chapter": "33",
+  "chapter_title": "Essential oils and resinoids; cosmetic preparations",
+  "headings": [
+    {
+      "hs_code": "3301",
+      "description": "Essential oils",
+      "subheadings": [
+        {
+          "hs_code": "3301.29",
+          "description": "Other essential oils",
+          "explanatory_notes": "Single species oils",
+          "common_indian_products": [
+            "Mysore sandalwood oil",
+            "Kannauj rose attar bulk oil"
+          ],
+          "classification_notes": "Pure essential oils (single note) vs compounded perfumes 3303."
+        },
+        {
+          "hs_code": "3301.90",
+          "description": "Other terpenic by-products",
+          "explanatory_notes": "Concretes/absolutes",
+          "common_indian_products": [
+            "Jasmine sambac absolute",
+            "Nag Champa oil blends for diffuser base"
+          ],
+          "classification_notes": "Single-note oils vs finished perfume."
+        }
+      ]
+    },
+    {
+      "hs_code": "3303",
+      "description": "Perfumes and toilet waters",
+      "subheadings": [
+        {
+          "hs_code": "3303.00",
+          "description": "Perfumes and toilet waters",
+          "explanatory_notes": "Blended wearable fragrance",
+          "common_indian_products": [
+            "ITTAR spray perfume Jaipur",
+            "Mitti attar roll-on"
+          ],
+          "classification_notes": "Blended for wearing as fragrance → 3303. Pure EO → 3301."
+        }
+      ]
+    },
+    {
+      "hs_code": "3304",
+      "description": "Beauty or make-up preparations",
+      "subheadings": [
+        {
+          "hs_code": "3304.99",
+          "description": "Other",
+          "explanatory_notes": "Creams/lotions",
+          "common_indian_products": [
+            "Kumkumadi face cream",
+            "Ayurvedic night cream skincare"
+          ],
+          "classification_notes": "Topical skincare/cosmetic even with ayurvedic herbs — not 3004 without therapeutic claim."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "total": 5,
+  "source": "CBIC AAR scraper",
+  "scraped_at": "2026-05-10T06:05:34Z",
+  "items": [
+    {
+      "applicant_name": "M/S. L.G  Balakrishnan & Bros  Ltd.",
+      "product_description": "Whether the Damper rubber manufactured by the applicant, which is used in the Motor Cycle sprocket assembly will fall under HSN 87141090 and taxable at 28% or fall under HSN 40169990 and taxable at 18%.",
+      "hsn_code": "87141090",
+      "ruling_date": "2025-11-19",
+      "state": "Tamil Nadu",
+      "source_url": "https://gstcouncil.gov.in/sites/default/files/AAR/6-ms-l.g-balakrishnan.pdf"
+    },
+    {
+      "applicant_name": "M/s CPL Pharmaceuticals Private Limited, Ahmedabad, Gujarat.",
+      "product_description": "The company is seeking an advance ruling on the admissibility of Input Tax Credit (ITC) paid on the construction services (foundation works and steel structural support) for their manufacturing machinery. They argue that the ITC is eligible under the Explanation to Section 17(5)(c) of the CGST Act, 2017, as the foundation is an integral part of 'plant and machinery' for their outward supply.",
+      "hsn_code": "8414",
+      "ruling_date": "2025-11-21",
+      "state": "Rajasthan",
+      "source_url": "https://gstcouncil.gov.in/sites/default/files/AAR/cpl_pharmaceuticals.pdf"
+    },
+    {
+      "applicant_name": "M/s. Sumilon Industries Private Limited",
+      "product_description": "i. Whether any significant difference is there between \"Metalized Yarn\" and \"Metallic Yarn\" or both are one and same and what will be their Classification? ii. Whether the Supply made of Badla / Imitation Jari / Metallic Yarn made from Micro Slitting process done on Plain Polyester Film or Metalized Polyester Film or Metalized & Lacquered Film will fall under merit classification under HSN 56050090 or 56050020? iii. If the answer to Question No. 2 mentioned above is 5605 0020, then whether the Applicant is eligible for concessional rate of 5% w.e.f. 27.07.2023? iv. If the answer to Question No. 2 mentioned above is 5605 0020, then whether the Applicant is eligible for Refund on \"Polyester Yarn\", Lacquered Film, Chemicals, Packing Material, and Coal etc. till Dt. 19.08.20237? v. If the answer to Question No. 2 mentioned above is 5605 0090, then whether the Applicant is liable to Rate of 12%? vi. If the answer to Question No. 2 mentioned above is 5605 0090, then whether the Applicant is eligible for Refund on \"Polyester Yarn\", Lacquered Film, Chemicals, Packing Material, and Coal etc.?",
+      "hsn_code": "56050090",
+      "ruling_date": "2025-11-29",
+      "state": "Gujarat",
+      "source_url": "https://gstcouncil.gov.in/sites/default/files/AAR/59_sumilon_industries_pvt_ltd_compressed.pdf"
+    },
+    {
+      "applicant_name": "M/s Tarwani Soap Industries",
+      "product_description": "1. Whether given the composition of the applicant soap (having>60%) and its dual use nature (bathing and laundry). The Product should be classified under HSN 34011941 (“toiled soap”) or HSN 34011942 (“Laundry soap”)",
+      "hsn_code": "34011941",
+      "ruling_date": "2026-01-12",
+      "state": "Chhattisgarh",
+      "source_url": "https://gstcouncil.gov.in/sites/default/files/AAR/tarwani_soap_industries.pdf"
+    },
+    {
+      "applicant_name": "M/s Pradeep  Verma, J-61,  Agro Block,  Sgc Karni  Industrial Area,  Bikaner",
+      "product_description": "Applicability of a notification issued under the provisions of the Act. Specifically, classification of bio compostable carry bags under Chapter 39 (HSN 39232990) and whether they are covered under Schedule I of Notification No. 9/2025 - Central Tax (Rate) attracting 5% GST.",
+      "hsn_code": "39232990",
+      "ruling_date": "2026-02-27",
+      "state": "Rajasthan",
+      "source_url": "https://gstcouncil.gov.in/sites/default/files/AAR/aar_pradeep_verma.pdf"
+    }
+  ],
+  "meta": {
+    "url_probe": {
+      "cbic_gst_advance_ruling": {
+        "url": "https://cbic-gst.gov.in/gst-advance-ruling.html",
+        "http": 404
+      },
+      "gstcouncil_advance_ruling": {
+        "url": "https://gstcouncil.gov.in/advance-ruling",
+        "http": 404,
+        "final_url": "https://gstcouncil.gov.in/advance-ruling"
+      },
+      "gstcouncil_advance_rulings_plural": {
+        "url": "https://www.gstcouncil.gov.in/advance-rulings",
+        "http": 200
+      },
+      "probe_cbic_aar_dir_nonwww": {
+        "url": "https://cbic.gov.in/htdocs-cbec/gst/AAR/",
+        "http": 200,
+        "note": null
+      },
+      "probe_cbic_aar_dir": {
+        "url": "https://www.cbic.gov.in/htdocs-cbec/gst/AAR/",
+        "http": 200,
+        "note": null
+      }
+    },
+    "gstcouncil_authority_table": "https://www.gstcouncil.gov.in/authority-for-advance-ruling",
+    "pdf_downloads_attempted": 63,
+    "listing_pages_touched": 7,
+    "delay_seconds": 1.0,
+    "hsn_from_pdf_text": 1,
+    "hsn_from_html_brief_only": 4
+  }
+}

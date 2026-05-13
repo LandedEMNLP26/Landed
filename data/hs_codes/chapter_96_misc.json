@@ -1,0 +1,36 @@
+{
+  "chapter": "96",
+  "chapter_title": "Miscellaneous manufactured articles",
+  "headings": [
+    {
+      "hs_code": "9601",
+      "description": "Worked ivory, bone, horn, shells",
+      "subheadings": [
+        {
+          "hs_code": "9601.90",
+          "description": "Other",
+          "explanatory_notes": "Handcrafted decorative",
+          "common_indian_products": [
+            "Buffalo horn comb art"
+          ],
+          "classification_notes": "Regulatory restrictions may apply by destination."
+        }
+      ]
+    },
+    {
+      "hs_code": "9615",
+      "description": "Combs, hairpins",
+      "subheadings": [
+        {
+          "hs_code": "9615.11",
+          "description": "Of hard rubber/plastics",
+          "explanatory_notes": "",
+          "common_indian_products": [
+            "Neem wood comb finished"
+          ],
+          "classification_notes": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "chapter": "94",
+  "chapter_title": "Furniture; bedding, medical mattresses",
+  "headings": [
+    {
+      "hs_code": "9403",
+      "description": "Other furniture and parts",
+      "subheadings": [
+        {
+          "hs_code": "9403.60",
+          "description": "Other wooden furniture",
+          "explanatory_notes": "Sheesham coffee table",
+          "common_indian_products": [
+            "Rosewood carved coffee table",
+            "Jodhpur solid wood bed frame"
+          ],
+          "classification_notes": "Finished furniture vs wood raw 44."
+        },
+        {
+          "hs_code": "9403.89",
+          "description": "Furniture of other materials including cane/bamboo/rattan",
+          "explanatory_notes": "",
+          "common_indian_products": [
+            "Cane rocking chair Assam"
+          ],
+          "classification_notes": ""
+        }
+      ]
+    }
+  ]
+}

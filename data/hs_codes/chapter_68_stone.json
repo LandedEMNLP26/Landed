@@ -1,0 +1,32 @@
+{
+  "chapter": "68",
+  "chapter_title": "Articles of stone, plaster, cement",
+  "headings": [
+    {
+      "hs_code": "6802",
+      "description": "Monumental/building stone worked",
+      "subheadings": [
+        {
+          "hs_code": "6802.23",
+          "description": "Granite",
+          "explanatory_notes": "Worked granite",
+          "common_indian_products": [
+            "Agra marble inlaid tabletop (semi-precious)",
+            "Marble chess board artisan"
+          ],
+          "classification_notes": "Ornamental stone articles — ambiguous vs games 9504 when chess set."
+        },
+        {
+          "hs_code": "6802.91",
+          "description": "Marble travertine",
+          "explanatory_notes": "Carved marble",
+          "common_indian_products": [
+            "Marble jali panel",
+            "Garden fountain stone"
+          ],
+          "classification_notes": ""
+        }
+      ]
+    }
+  ]
+}

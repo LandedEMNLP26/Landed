@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Landed — Accuracy scorecard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --navy: #0f0d2e;
+      --navy-mid: #16143a;
+      --amber: #f59e0b;
+      --amber-dim: rgba(245, 158, 11, 0.15);
+      --emerald: #10b981;
+      --emerald-dim: rgba(16, 185, 129, 0.12);
+      --red: #ef4444;
+      --red-dim: rgba(239, 68, 68, 0.12);
+      --surface: #fafafa;
+      --card: #ffffff;
+      --text: #1a1a2e;
+      --muted: #6b7280;
+      --border: rgba(0, 0, 0, 0.08);
+      --mono: "JetBrains Mono", ui-monospace, monospace;
+      --sans: "DM Sans", system-ui, -apple-system, sans-serif;
+      --radius: 12px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: var(--sans);
+      color: var(--text);
+      background: var(--surface);
+      line-height: 1.55;
+      font-size: 16px;
+    }
+    .hero {
+      background: linear-gradient(165deg, var(--navy) 0%, var(--navy-mid) 45%, #1a1744 100%);
+      color: #f4f4f8;
+      padding: 40px 24px 48px;
+    }
+    .hero-inner { max-width: 1120px; margin: 0 auto; }
+    .logo {
+      font-weight: 700;
+      font-size: 1.125rem;
+      letter-spacing: -0.02em;
+      color: #fff;
+    }
+    .logo a { color: inherit; text-decoration: none; }
+    .hero h1 {
+      margin: 20px 0 8px;
+      font-size: clamp(1.75rem, 4vw, 2.5rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    .hero .lead { color: rgba(255,255,255,0.85); margin: 0; max-width: 560px; }
+    .section { max-width: 1120px; margin: 0 auto; padding: 32px 24px 56px; }
+
+    .score-hero {
+      text-align: center;
+      padding: 36px 24px;
+      border-radius: var(--radius);
+      background: var(--card);
+      border: 1px solid var(--border);
+      box-shadow: 0 8px 30px rgba(15, 13, 46, 0.06);
+      margin-bottom: 28px;
+    }
+    .score-hero .big {
+      font-size: clamp(3rem, 10vw, 4.5rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1;
+    }
+    .score-hero .big.good { color: #047857; }
+    .score-hero .big.warn { color: #b45309; }
+    .score-hero .big.bad { color: #b91c1c; }
+    .score-hero .sub { margin-top: 12px; color: var(--muted); font-size: 0.95rem; }
+    .north-star {
+      margin-top: 16px;
+      font-weight: 600;
+      font-size: 0.9375rem;
+    }
+    .north-star.pass { color: #047857; }
+    .north-star.fail { color: #b91c1c; }
+
+    .bars-wrap {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      margin-bottom: 32px;
+    }
+    @media (max-width: 768px) {
+      .bars-wrap { grid-template-columns: 1fr; }
+    }
+    .bar-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+    }
+    .bar-card h3 {
+      margin: 0 0 10px;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+    }
+    .bar-track {
+      height: 10px;
+      border-radius: 999px;
+      background: rgba(0,0,0,0.06);
+      overflow: hidden;
+    }
+    .bar-fill {
+      height: 100%;
+      border-radius: 999px;
+      transition: width 0.5s ease;
+    }
+    .bar-fill.good { background: linear-gradient(90deg, var(--emerald), #34d399); }
+    .bar-fill.warn { background: linear-gradient(90deg, var(--amber), #fbbf24); }
+    .bar-fill.bad { background: linear-gradient(90deg, var(--red), #f87171); }
+    .bar-meta { margin-top: 8px; font-size: 0.8125rem; color: var(--muted); }
+
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 22px;
+    }
+    .filters button {
+      font-family: var(--sans);
+      font-size: 0.8125rem;
+      font-weight: 600;
+      padding: 8px 16px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--text);
+      cursor: pointer;
+      transition: background 0.15s, border-color 0.15s;
+    }
+    .filters button:hover { border-color: rgba(245, 158, 11, 0.45); }
+    .filters button.active {
+      background: var(--amber-dim);
+      border-color: rgba(245, 158, 11, 0.55);
+      color: #92400e;
+    }
+
+    .view-toggle {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 24px;
+      align-items: center;
+    }
+    .view-toggle .label {
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-right: 4px;
+    }
+    .view-toggle button {
+      font-family: var(--sans);
+      font-size: 0.875rem;
+      font-weight: 600;
+      padding: 10px 18px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--text);
+      cursor: pointer;
+      transition: background 0.15s, border-color 0.15s;
+    }
+    .view-toggle button:hover { border-color: rgba(245, 158, 11, 0.45); }
+    .view-toggle button.active {
+      background: linear-gradient(165deg, var(--navy-mid), var(--navy));
+      border-color: transparent;
+      color: #fff;
+    }
+
+    .large-extra {
+      margin-bottom: 28px;
+    }
+    .large-extra h3 {
+      margin: 0 0 12px;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+    }
+    .matrix-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--card);
+    }
+    .matrix-wrap table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.8125rem;
+    }
+    .matrix-wrap th, .matrix-wrap td {
+      text-align: left;
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+      font-family: var(--mono);
+    }
+    .matrix-wrap th {
+      font-family: var(--sans);
+      font-weight: 600;
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+      background: rgba(0,0,0,0.02);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 16px;
+    }
+
+    .eval-card {
+      background: var(--card);
+      border-radius: var(--radius);
+      border: 2px solid var(--border);
+      padding: 16px 18px;
+      transition: box-shadow 0.15s;
+    }
+    .eval-card.pass { border-color: rgba(16, 185, 129, 0.55); }
+    .eval-card.fail { border-color: rgba(239, 68, 68, 0.5); }
+    .eval-card h4 {
+      margin: 0 0 8px;
+      font-size: 0.9375rem;
+      font-weight: 700;
+      line-height: 1.35;
+    }
+    .eval-card .meta {
+      font-size: 0.78rem;
+      color: var(--muted);
+      font-family: var(--mono);
+      margin-bottom: 10px;
+    }
+    .pill {
+      display: inline-block;
+      font-size: 0.68rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 4px 8px;
+      border-radius: 6px;
+      margin-right: 6px;
+      margin-bottom: 6px;
+    }
+    .pill.easy { background: var(--emerald-dim); color: #047857; }
+    .pill.medium { background: var(--amber-dim); color: #b45309; }
+    .pill.hard { background: var(--red-dim); color: #b91c1c; }
+
+    .eval-card details {
+      margin-top: 12px;
+      font-size: 0.8125rem;
+      color: var(--muted);
+    }
+    .eval-card details summary {
+      cursor: pointer;
+      font-weight: 600;
+      color: var(--red);
+    }
+    .eval-card .fail-body { margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--border); }
+
+    .empty-state {
+      text-align: center;
+      padding: 48px 24px;
+      color: var(--muted);
+    }
+    .empty-state code { font-family: var(--mono); font-size: 0.85rem; background: rgba(0,0,0,0.05); padding: 4px 8px; border-radius: 6px; }
+    footer {
+      text-align: center;
+      padding: 32px 24px 48px;
+      font-size: 0.82rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      background: #fff;
+    }
+    footer a { color: var(--text); text-decoration: none; border-bottom: 1px solid var(--border); }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="logo"><a href="/demo/">← Landed</a></div>
+      <h1>Classification accuracy scorecard</h1>
+      <p class="lead" id="hero-lead">50-product baseline · 4-digit HS heading match vs. expert labels</p>
+    </div>
+  </header>
+
+  <div class="section">
+    <div class="view-toggle" id="view-toggle" style="display:none;">
+      <span class="label">Dataset</span>
+      <button type="button" id="btn-50" class="active">50-product eval</button>
+      <button type="button" id="btn-large">Large eval</button>
+    </div>
+    <div id="loading" class="empty-state">Loading results…</div>
+    <div id="app" style="display:none;">
+      <div class="score-hero">
+        <div class="big" id="big-score">—</div>
+        <p class="sub" id="score-sub"></p>
+        <p class="north-star" id="north-star"></p>
+      </div>
+
+      <div class="bars-wrap" id="bars-wrap"></div>
+
+      <div id="large-extra" class="large-extra" style="display:none;"></div>
+
+      <div class="filters" id="filters">
+        <button type="button" data-filter="all" class="active">All</button>
+        <button type="button" data-filter="correct">Correct</button>
+        <button type="button" data-filter="wrong">Wrong</button>
+        <button type="button" data-filter="easy">Easy</button>
+        <button type="button" data-filter="medium">Medium</button>
+        <button type="button" data-filter="hard">Hard</button>
+      </div>
+
+      <div class="grid" id="cards"></div>
+    </div>
+    <div id="error-state" style="display:none;" class="empty-state"></div>
+  </div>
+
+  <footer>
+    <a href="/demo/">Back to demo</a>
+    ·
+    <a href="/docs" id="docs-link">API docs</a>
+  </footer>
+
+  <script>
+    (function () {
+      var dl = document.getElementById("docs-link");
+      if (dl) dl.href = window.location.origin + "/docs";
+
+      var mode = "50";
+
+      function barClass(pct) {
+        if (pct >= 80) return "good";
+        if (pct >= 60) return "warn";
+        return "bad";
+      }
+
+      function bigClass(pct) {
+        if (pct >= 80) return "good";
+        if (pct >= 60) return "warn";
+        return "bad";
+      }
+
+      function esc(s) {
+        if (s == null) return "";
+        return String(s)
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;");
+      }
+
+      function renderCard(r) {
+        var pass = r.match === true;
+        var diff = String(r.difficulty || "").toLowerCase();
+        var details = "";
+        if (!pass) {
+          details =
+            "<details>" +
+            "<summary>What went wrong</summary>" +
+            '<div class="fail-body">' +
+            "<div><strong>Expected 4-digit heading:</strong> " +
+            esc(r.expected_hs4) +
+            "</div>" +
+            "<div><strong>Model returned:</strong> " +
+            esc(r.got_hs_code || "—") +
+            " → <strong>" +
+            esc(r.got_hs4 || "—") +
+            "</strong></div>" +
+            "<div><strong>Confidence:</strong> " +
+            Math.round((Number(r.confidence) || 0) * 100) +
+            "%</div>" +
+            (r.notes ? "<div style=\"margin-top:8px;\"><strong>Evaluator note:</strong> " + esc(r.notes) + "</div>" : "") +
+            (r.http_error ? "<div style=\"margin-top:8px;color:#b91c1c;\"><strong>Request:</strong> " + esc(r.http_error) + "</div>" : "") +
+            "</div></details>";
+        }
+        return (
+          '<div class="eval-card ' +
+          (pass ? "pass" : "fail") +
+          '" data-match="' +
+          pass +
+          '" data-difficulty="' +
+          esc(diff) +
+          '">' +
+          "<h4>" +
+          esc(r.title) +
+          "</h4>" +
+          '<div class="meta">#' +
+          r.id +
+          " · " +
+          (pass ? "✅ Match" : "❌ Mismatch") +
+          " · Conf " +
+          Math.round((Number(r.confidence) || 0) * 100) +
+          "% · " +
+          (r.seconds != null ? Number(r.seconds).toFixed(1) + "s" : "—") +
+          "</div>" +
+          '<span class="pill ' +
+          esc(diff) +
+          '">' +
+          esc(diff) +
+          "</span>" +
+          "<div><span style=\"font-family:var(--mono);font-size:0.8rem;\">Expected <strong>" +
+          esc(r.expected_hs4) +
+          "</strong> · Got <strong>" +
+          esc(r.got_hs4 || "—") +
+          "</strong></span></div>" +
+          details +
+          "</div>"
+        );
+      }
+
+      function applyFilter(f) {
+        document.querySelectorAll(".filters button").forEach(function (b) {
+          b.classList.toggle("active", b.getAttribute("data-filter") === f);
+        });
+        document.querySelectorAll(".eval-card").forEach(function (card) {
+          var ok = card.getAttribute("data-match") === "true";
+          var diff = card.getAttribute("data-difficulty") || "";
+          var show = true;
+          if (f === "correct") show = ok;
+          else if (f === "wrong") show = !ok;
+          else if (f === "easy" || f === "medium" || f === "hard") show = diff === f;
+          card.style.display = show ? "" : "none";
+        });
+      }
+
+      function renderLargeExtra(summary, meta) {
+        var le = document.getElementById("large-extra");
+        if (mode !== "large" || !summary.by_section) {
+          le.style.display = "none";
+          le.innerHTML = "";
+          return;
+        }
+        le.style.display = "block";
+        var secKeys = Object.keys(summary.by_section || {}).sort();
+        var secBars = secKeys
+          .map(function (sk) {
+            var b = summary.by_section[sk] || { correct: 0, total: 0, pct: 0 };
+            var p = Number(b.pct) || 0;
+            var shortLabel = sk.length > 42 ? sk.slice(0, 40) + "…" : sk;
+            return (
+              '<div class="bar-card">' +
+              "<h3 title=\"" +
+              esc(sk) +
+              "\">" +
+              esc(shortLabel) +
+              "</h3>" +
+              '<div class="bar-track"><div class="bar-fill ' +
+              barClass(p) +
+              '" style="width:' +
+              p +
+              '%;"></div></div>' +
+              '<div class="bar-meta">' +
+              b.correct +
+              "/" +
+              b.total +
+              " · " +
+              p +
+              "%</div></div>"
+            );
+          })
+          .join("");
+
+        var conf = (summary.confusion_matrix_top || []).slice(0, 25);
+        var rows = conf
+          .map(function (r) {
+            return (
+              "<tr><td>" +
+              esc(r.expected_hs4) +
+              "</td><td>" +
+              esc(r.got_hs4) +
+              "</td><td>" +
+              esc(String(r.count)) +
+              "</td></tr>"
+            );
+          })
+          .join("");
+
+        var fixture = meta && meta.fixture_path ? "<p style=\"font-size:0.82rem;color:var(--muted);margin:0 0 16px;\">Fixture: <code style=\"font-size:0.78rem;\">" + esc(meta.fixture_path) + "</code></p>" : "";
+
+        le.innerHTML =
+          "<h3>By WCO section (fixture label)</h3>" +
+          '<div class="bars-wrap" style="grid-template-columns:repeat(auto-fill,minmax(260px,1fr));">' +
+          secBars +
+          "</div>" +
+          fixture +
+          "<h3 style=\"margin-top:8px;\">Top mismatches (expected → predicted)</h3>" +
+          '<div class="matrix-wrap"><table><thead><tr><th>Expected HS4</th><th>Predicted HS4</th><th>Count</th></tr></thead><tbody>' +
+          (rows || "<tr><td colspan=\"3\">No mismatches recorded.</td></tr>") +
+          "</tbody></table></div>";
+      }
+
+      function paintScorecard(data) {
+        document.getElementById("error-state").style.display = "none";
+        document.getElementById("error-state").innerHTML = "";
+        document.getElementById("app").style.display = "block";
+
+        var summary = data.summary || {};
+        var overall = summary.overall || {};
+        var pct = Number(overall.pct) || 0;
+        var big = document.getElementById("big-score");
+        big.textContent = pct + "%";
+        big.className = "big " + bigClass(pct);
+        document.getElementById("score-sub").textContent =
+          (overall.correct != null && overall.total != null
+            ? overall.correct + " / " + overall.total + " products"
+            : "") +
+          (data.meta && data.meta.generated_at
+            ? " · Generated " + esc(data.meta.generated_at.replace("T", " ").replace("+00:00", " UTC"))
+            : "");
+
+        var ns = document.getElementById("north-star");
+        var thr = data.meta && data.meta.north_star_threshold_pct != null ? data.meta.north_star_threshold_pct : 80;
+        if (summary.north_star_met) {
+          ns.textContent = "🎯 North Star met (≥ " + thr + "% at 4-digit level)";
+          ns.className = "north-star pass";
+        } else {
+          ns.textContent = "Below North Star (need ≥ " + thr + "% at 4-digit level)";
+          ns.className = "north-star fail";
+        }
+
+        var bw = document.getElementById("bars-wrap");
+        bw.innerHTML = ["easy", "medium", "hard"]
+          .map(function (tier) {
+            var b = (summary.by_difficulty && summary.by_difficulty[tier]) || { correct: 0, total: 0, pct: 0 };
+            var p = Number(b.pct) || 0;
+            var cls = barClass(p);
+            return (
+              '<div class="bar-card">' +
+              "<h3>" +
+              tier.charAt(0).toUpperCase() +
+              tier.slice(1) +
+              "</h3>" +
+              '<div class="bar-track"><div class="bar-fill ' +
+              cls +
+              '" style="width:' +
+              p +
+              '%;"></div></div>' +
+              '<div class="bar-meta">' +
+              b.correct +
+              "/" +
+              b.total +
+              " · " +
+              p +
+              "%</div></div>"
+            );
+          })
+          .join("");
+
+        renderLargeExtra(summary, data.meta || {});
+
+        var cards = document.getElementById("cards");
+        cards.innerHTML = (data.results || []).map(renderCard).join("");
+      }
+
+      function loadEval(m) {
+        mode = m;
+        document.getElementById("btn-50").classList.toggle("active", mode === "50");
+        document.getElementById("btn-large").classList.toggle("active", mode === "large");
+
+        var lead = document.getElementById("hero-lead");
+        if (mode === "50") {
+          lead.textContent = "50-product baseline · 4-digit HS heading match vs. expert labels";
+        } else {
+          lead.textContent = "Large eval (generated catalog) · section breakdown & confusion-style mismatches";
+        }
+
+        document.getElementById("loading").style.display = "block";
+        document.getElementById("app").style.display = "none";
+        document.getElementById("error-state").style.display = "none";
+
+        var url = mode === "50" ? "/api/v1/eval-results" : "/api/v1/eval-results-large";
+        fetch(url)
+          .then(function (r) {
+            return r.json();
+          })
+          .then(function (data) {
+            document.getElementById("loading").style.display = "none";
+            if (data.error) {
+              var es = document.getElementById("error-state");
+              es.style.display = "block";
+              if (mode === "50") {
+                es.innerHTML =
+                  "<p><strong>No 50-product scorecard yet.</strong></p><p>" +
+                  esc(data.error) +
+                  '</p><p style="margin-top:16px;">From the repo root, run:</p><p><code>python3 scripts/eval_accuracy.py</code></p><p style="font-size:0.85rem;">with the API running on the same host.</p>';
+              } else {
+                es.innerHTML =
+                  "<p><strong>No large-eval results yet.</strong></p><p>" +
+                  esc(data.error) +
+                  '</p><p style="margin-top:16px;">Generate fixtures and run <code>python3 scripts/eval_large.py</code> (with <code>generate_eval_products.py</code> first if needed).</p>';
+              }
+              return;
+            }
+            paintScorecard(data);
+          })
+          .catch(function () {
+            document.getElementById("loading").style.display = "none";
+            var es = document.getElementById("error-state");
+            es.style.display = "block";
+            es.innerHTML =
+              "<p>Could not load eval results. Is the Landed server running?</p><p style=\"font-size:0.85rem;\">Tried <code>" +
+              esc(url) +
+              "</code></p>";
+          });
+      }
+
+      document.getElementById("view-toggle").style.display = "flex";
+      document.getElementById("btn-50").addEventListener("click", function () {
+        loadEval("50");
+      });
+      document.getElementById("btn-large").addEventListener("click", function () {
+        loadEval("large");
+      });
+
+      document.getElementById("filters").addEventListener("click", function (e) {
+        var t = e.target;
+        if (t.tagName === "BUTTON" && t.getAttribute("data-filter")) {
+          applyFilter(t.getAttribute("data-filter"));
+        }
+      });
+
+      loadEval("50");
+    })();
+  </script>
+</body>
+</html>

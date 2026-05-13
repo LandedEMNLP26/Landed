@@ -1,0 +1,37 @@
+{
+  "chapter": "69",
+  "chapter_title": "Ceramic products",
+  "headings": [
+    {
+      "hs_code": "6912",
+      "description": "Ceramic tableware, kitchenware",
+      "subheadings": [
+        {
+          "hs_code": "6912.00",
+          "description": "Tableware kitchenware",
+          "explanatory_notes": "Khurja pottery dinner plates",
+          "common_indian_products": [
+            "Blue pottery Jaipur plates",
+            "Stoneware dinner set"
+          ],
+          "classification_notes": "Utilitarian ceramics."
+        }
+      ]
+    },
+    {
+      "hs_code": "6913",
+      "description": "Statuettes and ornamental ceramics",
+      "subheadings": [
+        {
+          "hs_code": "6913.10",
+          "description": "Of porcelain or china",
+          "explanatory_notes": "Decorative",
+          "common_indian_products": [
+            "Porcelain figurine gifts"
+          ],
+          "classification_notes": ""
+        }
+      ]
+    }
+  ]
+}

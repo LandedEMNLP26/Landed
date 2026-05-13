@@ -1,0 +1,32 @@
+{
+  "chapter": "50",
+  "chapter_title": "Silk",
+  "headings": [
+    {
+      "hs_code": "5007",
+      "description": "Woven fabrics of silk or silk waste",
+      "subheadings": [
+        {
+          "hs_code": "5007.20",
+          "description": "Fabrics of noil silk",
+          "explanatory_notes": "Banarasi silk yardage",
+          "common_indian_products": [
+            "Banarasi brocade unstitched fabric",
+            "Pure Katan silk yardage"
+          ],
+          "classification_notes": "Unstitched fabric — NOT clothing chapters."
+        },
+        {
+          "hs_code": "5007.90",
+          "description": "Other fabrics",
+          "explanatory_notes": "Silk blends",
+          "common_indian_products": [
+            "Tussar silk fabric by meter",
+            "Dupion silk textile"
+          ],
+          "classification_notes": ""
+        }
+      ]
+    }
+  ]
+}

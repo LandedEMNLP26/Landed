@@ -1,0 +1,38 @@
+[
+  {
+    "pattern": "saree|sari|dupatta",
+    "common_error": "Classifying as clothing (Ch.61/62) instead of fabric",
+    "correct_rule": "Unstitched sarees/dupattas are FABRIC. Classify by material: silk → 5007, cotton → 5208/5209, synthetic → 5407",
+    "affected_codes": ["5007", "5208", "5407", "6106", "6206"]
+  },
+  {
+    "pattern": "kundan|meenakari.*brass|brass.*meenakari|dokra|dhokra",
+    "common_error": "Classifying base metal craft jewelry as precious jewelry (7113)",
+    "correct_rule": "If base metal is brass/copper/zinc (not gold/silver) → imitation jewelry 7117, even with traditional techniques",
+    "affected_codes": ["7113", "7117"]
+  },
+  {
+    "pattern": "chess|board game.*marble|marble.*chess",
+    "common_error": "Always classifying as games (9504)",
+    "correct_rule": "If marble/stone craftsmanship is primary value over game function → consider 6802. Flag as ambiguous with medium confidence.",
+    "affected_codes": ["9504", "6802"]
+  },
+  {
+    "pattern": "essential oil|attar",
+    "common_error": "Classifying as perfume (3303) instead of essential oil (3301)",
+    "correct_rule": "Pure essential oils (single-note, not blended for fragrance) → 3301. Blended attars for wearing → 3303.",
+    "affected_codes": ["3301", "3303"]
+  },
+  {
+    "pattern": "ayurvedic|herbal.*cream|cream.*ayurvedic|herbal.*oil.*skin",
+    "common_error": "Classifying as medicament (3004) instead of cosmetic (3304)",
+    "correct_rule": "External application for beauty/skincare → 3304 even with ayurvedic ingredients. Medicament only if specific therapeutic claim with dosage.",
+    "affected_codes": ["3004", "3304"]
+  },
+  {
+    "pattern": "painting|canvas.*art|art.*print|madhubani|warli|tanjore|pattachitra",
+    "common_error": "Classifying hand-painted art as printed matter (Ch.49)",
+    "correct_rule": "Original hand-executed paintings/drawings → 9701. Reproductions/prints → 4911. Traditional Indian art forms (Madhubani, Warli, Tanjore, Pattachitra) are typically originals → 9701.",
+    "affected_codes": ["9701", "4911"]
+  }
+]

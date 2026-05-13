@@ -1,0 +1,21 @@
+hs_prefix,preferential_rate_pct,rules_of_origin,requires_coo
+09,0.0,Wholly obtained in India,true
+33,0.0,Regional value content >= 35%,true
+42,0.0,CTH + RVC >= 35%,true
+44,0.0,RVC >= 35%,true
+46,0.0,CTH + RVC >= 35%,true
+50,0.0,RVC >= 40%,true
+52,0.0,RVC >= 40%,true
+57,0.0,RVC >= 35%,true
+61,0.0,CTH,true
+62,0.0,CTH,true
+63,0.0,RVC >= 35%,true
+68,0.0,RVC >= 35%,true
+69,0.0,RVC >= 35%,true
+71,0.0,RVC >= 30%,true
+74,0.0,RVC >= 35%,true
+83,0.0,CTH + RVC >= 35%,true
+94,0.0,RVC >= 40%,true
+95,0.0,"CTH + RVC >= 35%",true
+96,0.0,RVC >= 35%,true
+97,0.0,Originating in India,true

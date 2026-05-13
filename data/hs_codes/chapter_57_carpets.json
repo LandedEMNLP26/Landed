@@ -1,0 +1,38 @@
+{
+  "chapter": "57",
+  "chapter_title": "Carpets and other textile floor coverings",
+  "headings": [
+    {
+      "hs_code": "5701",
+      "description": "Woven carpets (knotted)",
+      "subheadings": [
+        {
+          "hs_code": "5701.10",
+          "description": "Of wool or fine animal hair",
+          "explanatory_notes": "Hand-knotted wool",
+          "common_indian_products": [
+            "Kashmir silk/wool rug 6x9",
+            "Agra hand-knotted carpet"
+          ],
+          "classification_notes": "Knotted pile carpets; distinguish machine-made 5702."
+        }
+      ]
+    },
+    {
+      "hs_code": "5705",
+      "description": "Other carpets",
+      "subheadings": [
+        {
+          "hs_code": "5705.00",
+          "description": "Other",
+          "explanatory_notes": "Flatweave durries",
+          "common_indian_products": [
+            "Panja durrie cotton",
+            "Kilim-style area rug"
+          ],
+          "classification_notes": ""
+        }
+      ]
+    }
+  ]
+}

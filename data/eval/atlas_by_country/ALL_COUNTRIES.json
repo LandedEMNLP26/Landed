@@ -1,0 +1,112 @@
+{
+  "generated_at": "2026-05-12T01:49:12.667679+00:00",
+  "min_count": 20,
+  "cap": 400,
+  "seed": 42,
+  "countries": [
+    {
+      "code": "CN",
+      "slug": "china",
+      "total_pool": 378,
+      "fixture_n": 378,
+      "fixture": "data/eval/atlas_by_country/CN.json",
+      "skipped_write": false
+    },
+    {
+      "code": "JP",
+      "slug": "japan",
+      "total_pool": 119,
+      "fixture_n": 119,
+      "fixture": "data/eval/atlas_by_country/JP.json",
+      "skipped_write": false
+    },
+    {
+      "code": "CA",
+      "slug": "canada",
+      "total_pool": 78,
+      "fixture_n": 78,
+      "fixture": "data/eval/atlas_by_country/CA.json",
+      "skipped_write": false
+    },
+    {
+      "code": "TW",
+      "slug": "taiwan",
+      "total_pool": 75,
+      "fixture_n": 75,
+      "fixture": "data/eval/atlas_by_country/TW.json",
+      "skipped_write": false
+    },
+    {
+      "code": "DE",
+      "slug": "germany",
+      "total_pool": 72,
+      "fixture_n": 72,
+      "fixture": "data/eval/atlas_by_country/DE.json",
+      "skipped_write": false
+    },
+    {
+      "code": "MX",
+      "slug": "mexico",
+      "total_pool": 61,
+      "fixture_n": 61,
+      "fixture": "data/eval/atlas_by_country/MX.json",
+      "skipped_write": false
+    },
+    {
+      "code": "IN",
+      "slug": "india",
+      "total_pool": 53,
+      "fixture_n": 53,
+      "fixture": "data/eval/atlas_by_country/IN.json",
+      "skipped_write": false
+    },
+    {
+      "code": "IT",
+      "slug": "italy",
+      "total_pool": 52,
+      "fixture_n": 52,
+      "fixture": "data/eval/atlas_by_country/IT.json",
+      "skipped_write": false
+    },
+    {
+      "code": "KR",
+      "slug": "korea",
+      "total_pool": 51,
+      "fixture_n": 51,
+      "fixture": "data/eval/atlas_by_country/KR.json",
+      "skipped_write": false
+    },
+    {
+      "code": "GB",
+      "slug": "united_kingdom",
+      "total_pool": 25,
+      "fixture_n": 25,
+      "fixture": "data/eval/atlas_by_country/GB.json",
+      "skipped_write": false
+    },
+    {
+      "code": "FR",
+      "slug": "france",
+      "total_pool": 23,
+      "fixture_n": 23,
+      "fixture": "data/eval/atlas_by_country/FR.json",
+      "skipped_write": false
+    },
+    {
+      "code": "TH",
+      "slug": "thailand",
+      "total_pool": 23,
+      "fixture_n": 23,
+      "fixture": "data/eval/atlas_by_country/TH.json",
+      "skipped_write": false
+    },
+    {
+      "code": "MY",
+      "slug": "malaysia",
+      "total_pool": 20,
+      "fixture_n": 20,
+      "fixture": "data/eval/atlas_by_country/MY.json",
+      "skipped_write": false
+    }
+  ]
+}

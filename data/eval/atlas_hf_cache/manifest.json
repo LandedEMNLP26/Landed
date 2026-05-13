@@ -1,0 +1,12 @@
+{
+  "dataset": "flexifyai/cross_rulings_hts_dataset_for_tariffs",
+  "created_at": "2026-05-12T01:49:12.589140+00:00",
+  "jsonl": "data/eval/atlas_hf_cache/normalized_rows.jsonl",
+  "split_counts": {
+    "train": 18254,
+    "validation": 200,
+    "test": 200
+  },
+  "line_count": 18653,
+  "hf_cache_dir": "data/eval/atlas_hf_cache/hf_datasets_cache"
+}

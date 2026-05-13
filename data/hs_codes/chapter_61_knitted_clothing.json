@@ -1,0 +1,46 @@
+{
+  "chapter": "61",
+  "chapter_title": "Articles of apparel, knitted",
+  "headings": [
+    {
+      "hs_code": "6105",
+      "description": "Men's shirts, knitted",
+      "subheadings": [
+        {
+          "hs_code": "6105.10",
+          "description": "Of cotton",
+          "explanatory_notes": "T-shirts polos",
+          "common_indian_products": [
+            "Organic cotton knit polo",
+            "Winter wool blend tee rare"
+          ],
+          "classification_notes": "Knitted men's upper body."
+        },
+        {
+          "hs_code": "6105.90",
+          "description": "Of other textile materials",
+          "explanatory_notes": "Blends",
+          "common_indian_products": [
+            "Merino wool blend henley (knitted)"
+          ],
+          "classification_notes": ""
+        }
+      ]
+    },
+    {
+      "hs_code": "6110",
+      "description": "Jerseys, pullovers, cardigans, knitted",
+      "subheadings": [
+        {
+          "hs_code": "6110.20",
+          "description": "Of cotton",
+          "explanatory_notes": "Sweaters lightweight",
+          "common_indian_products": [
+            "Hand-knit Himachal wool-like cotton sweater"
+          ],
+          "classification_notes": "Verify if cotton vs wool — animal hair 6110.11."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "description": "ATLAS CBP CROSS rulings filtered to thailand-origin goods",
+  "source": "flexifyai/cross_rulings_hts_dataset_for_tariffs (Apache 2.0)",
+  "filter": "regex country patterns → TH",
+  "total": 23,
+  "items": [
+    {
+      "id": "atlas_train_11944",
+      "title": "What is the HTS US Code for stainless steel flatware including dinner knives, utility forks, teaspoons, and bouillon spoons from Thailand?",
+      "tier": "atlas_thailand_origin",
+      "category": "food_spice",
+      "expected_hs4": "8215",
+      "expected_hs_full": "8215.99.2400",
+      "country": "US",
+      "source": "ATLAS/train/row_11944",
+      "notes": "ATLAS CBP CROSS ruling, thailand-origin (TH)"
+    },
+    {
+      "id": "atlas_train_12595",
+      "title": "What is the HTS US Code for woven textile fabric coated with cellular plastic from Thailand?",
+      "tier": "atlas_thailand_origin",
+      "category": "textile",
+      "expected_hs4": "3921",
+      "expected_hs_full": "3921.19.0000",
+      "country": "US",
+      "source": "ATLAS/train/row_12595",
+      "notes": "ATLAS CBP CROSS ruling, thailand-origin (TH)"
+    },
+    {
+      "id": "atlas_train_05241",
+      "title": "What is the HTS US Code for mens knit tank tops made of 100% cotton from Thailand?",
+      "tier": "atlas_thailand_origin",
+      "category": "textile",
+      "expected_hs4": "6110",
+      "expected_hs_full": "6110.20.1010",
+      "country": "US",
+      "source": "ATLAS/train/row_5241",
+      "notes": "ATLAS CBP CROSS ruling, thailand-origin (TH)"
+    },
+    {
+      "id": "atlas_train_14520",
+      "title": "What is the HTS US Code for black steel threaded and coupled pipe and galvanized plain end pipe from Thailand?",
+      "tier": "atlas_thailand_origin",
+      "category": "general",
+      "expected_hs4": "7306",
+      "expected_hs_full": "7306.30.5040",
+      "country": "US",
+      "source": "ATLAS/train/row_14520",
+      "notes": "ATLAS CBP CROSS ruling, thailand-origin (TH)"
+    },
+    {
+      "id": "atlas_train_11572",
+      "title": "What is the HTS US Code for girls garments, specifically a swing style pullover and a blouse, made from cotton and imported from Thailand?",
+      "tier": "atlas_thailand_origin",
+      "category": "textile",
+      "expected_hs4": "6112",
+      "expected_hs_full": "6112.20.1080",
+      "country": "US",
+      "source": "ATLAS/train/row_11572",
+      "notes": "ATLAS CBP CROSS ruling, thailand-origin (TH)"
+    },
+    {
+      "id": "atlas_train_03757",
+      "title": "What is the HTS US Code for a jersey t-shirt and a pair of briefs for boys made of 100% cotton from Thailand?",
+      "tier": "atlas_thailand_origin",
+      "category": "textile",
+      "expected_hs4": "6107",
+      "expected_hs_full": "6107.11.0020",
+      "country": "US",
+      "source": "ATLAS/train/row_3757",
+      "notes": "ATLAS CBP CROSS ruling, thailand-origin (TH)"
+    },
+    {
+      "id": "atlas_train_05252",
+      "title": "What is the HTS US Code for boys knit garments from Thailand, specifically a sweater-like cardigan and pants made from cotton and polyester?",
+      "tier": "atlas_thailand_origin",
+      "category": "textile",
+      "expected_hs4": "6111",
+      "expected_hs_full": "6111.20.6020",
+      "country": "US",
+      "source": "ATLAS/train/row_5252",
+      "notes": "ATLAS CBP CROSS ruling, thailand-origin (TH)"
+    },
+    {
+      "id": "atlas_train_02052",
+      "title": "What is the HTS US Code for an infant's footed stretchsuit, vest, undershirt, creeper, and cap from Thailand?",
+      "tier": "atlas_thailand_origin",
+      "category": "textile",
+      "expected_hs4": "6111",
+      "expected_hs_full": "6111.20.6040",
+      "country": "US",
+      "source": "ATLAS/train/row_2052",
+      "notes": "ATLAS CBP CROSS ruling, thailand-origin (TH)"
+    },
+    {
+      "id": "atlas_train_14468",
+      "title": "What is the HTS US Code for circular welded black carbon steel pipes from Thailand?",
+      "tier": "atlas_thailand_origin",
+      "category": "general",
+      "expected_hs4": "7306",
+      "expected_hs_full": "7306.30.5055",
+      "country": "US",
+      "source": "ATLAS/train/row_14468",
+      "notes": "ATLAS CBP CROSS ruling, thailand-origin (TH)"
+    },
+    {
+      "id": "atlas_train_13677",
+      "title": "What is the HTS US Code for a Round Noggin Vest for infants wear from Thailand?",
+      "tier": "atlas_thailand_origin",
+      "category": "general",
+      "expected_hs4": "6111",
+      "expected_hs_full": "6111.20.3000",
+      "country": "US",
+      "source": "ATLAS/train/row_13677",
+      "notes": "ATLAS CBP CROSS ruling, thailand-origin (TH)"
+    },
+    {
+      "id": "atlas_validation_00070",
+      "title": "What is the HTS US Code for five grades of acrylonitrile-butadiene-styrene (ABS) resin in pellet form from Thailand?",
+      "tier": "atlas_thailand_origin",
+      "category": "general",
+      "expected_hs4": "3903",
+      "expected_hs_full": "3903.30.0000",
+      "country": "US",
+      "source": "ATLAS/validation/row_70",
+      "notes": "ATLAS CBP CROSS ruling, thailand-origin (TH)"
+    },
+    {
+      "id": "atlas_train_01087",
+      "title": "What is the HTS US Code for girls swimwear sets with sarongs and skirts made of 86% polyester and 14% spandex from Thailand?",
+      "tier": "atlas_thailand_origin",
+      "category": "general",
+      "expected_hs4": "6112",
+      "expected_hs_full": "6112.41.0020",
+      "country": "US",
+      "source": "ATLAS/train/row_1087",
+      "notes": "ATLAS CBP CROSS ruling, thailand-origin (TH)"
+    },
+    {
+      "id": "atlas_train_16165",
+      "title": "What is the HTS US Code for an infant's footed stretchsuit, vest, undershirt, creeper, and cap from Thailand?",
+      "tier": "atlas_thailand_origin",
+      "category": "textile",
+      "expected_hs4": "6111",
+      "expected_hs_full": "6111.20.6040",
+      "country": "US",
+      "source": "ATLAS/train/row_16165",
+      "notes": "ATLAS CBP CROSS ruling, thailand-origin (TH)"
+    },
+    {
+      "id": "atlas_train_12684",
+      "title": "What is the HTS US Code for ABS Resin (Acrylonitrile Butadiene Styrene), in pellet form, from Thailand?",
+      "tier": "atlas_thailand_origin",
+      "category": "general",
+      "expected_hs4": "3903",
+      "expected_hs_full": "3903.30.0000",
+      "country": "US",
+      "source": "ATLAS/train/row_12684",
+      "notes": "ATLAS CBP CROSS ruling, thailand-origin (TH)"
+    },
+    {
+      "id": "atlas_train_17539",
+      "title": "What is the HTS US Code for tapioca maltodextrin products including DE10, DE16, and tapioca syrup solids from Thailand?",
+      "tier": "atlas_thailand_origin",
+      "category": "general",
+      "expected_hs4": "3505",
+      "expected_hs_full": "3505.10.0020",
+      "country": "US",
+      "source": "ATLAS/train/row_17539",
+      "notes": "ATLAS CBP CROSS ruling, thailand-origin (TH)"
+    },
+    {
+      "id": "atlas_train_10375",
+      "title": "What is the HTS US Code for stainless steel flatware including dinner knives, utility forks, teaspoons, and bouillon spoons from Thailand?",
+      "tier": "atlas_thailand_origin",
+      "category": "food_spice",
+      "expected_hs4": "8215",
+      "expected_hs_full": "8215.99.4060",
+      "country": "US",
+      "source": "ATLAS/train/row_10375",
+      "notes": "ATLAS CBP CROSS ruling, thailand-origin (TH)"
+    },
+    {
+      "id": "atlas_train_15716",
+      "title": "What is the HTS US Code for polypropylene strapping with a buckle attached, imported from Thailand?",
+      "tier": "atlas_thailand_origin",
+      "category": "general",
+      "expected_hs4": "3926",
+      "expected_hs_full": "3926.90.9090",
+      "country": "US",
+      "source": "ATLAS/train/row_15716",
+      "notes": "ATLAS CBP CROSS ruling, thailand-origin (TH)"
+    },
+    {
+      "id": "atlas_train_11962",
+      "title": "What is the HTS US Code for black steel threaded and coupled pipe and galvanized plain end pipe from Thailand?",
+      "tier": "atlas_thailand_origin",
+      "category": "general",
+      "expected_hs4": "7306",
+      "expected_hs_full": "7306.30.5040",
+      "country": "US",
+      "source": "ATLAS/train/row_11962",
+      "notes": "ATLAS CBP CROSS ruling, thailand-origin (TH)"
+    },
+    {
+      "id": "atlas_train_04223",
+      "title": "What is the HTS US Code for women's cotton knit boxer style shorts from Thailand?",
+      "tier": "atlas_thailand_origin",
+      "category": "textile",
+      "expected_hs4": "6108",
+      "expected_hs_full": "6108.91.0005",
+      "country": "US",
+      "source": "ATLAS/train/row_4223",
+      "notes": "ATLAS CBP CROSS ruling, thailand-origin (TH)"
+    },
+    {
+      "id": "atlas_train_14511",
+      "title": "What is the HTS US Code for ABS Resin (Acrylonitrile Butadiene Styrene), in pellet form, from Thailand?",
+      "tier": "atlas_thailand_origin",
+      "category": "general",
+      "expected_hs4": "3903",
+      "expected_hs_full": "3903.30.0000",
+      "country": "US",
+      "source": "ATLAS/train/row_14511",
+      "notes": "ATLAS CBP CROSS ruling, thailand-origin (TH)"
+    },
+    {
+      "id": "atlas_train_15667",
+      "title": "What is the HTS US Code for Bromelain (CAS-9001-00-7) from Thailand?",
+      "tier": "atlas_thailand_origin",
+      "category": "general",
+      "expected_hs4": "3507",
+      "expected_hs_full": "3507.90.7000",
+      "country": "US",
+      "source": "ATLAS/train/row_15667",
+      "notes": "ATLAS CBP CROSS ruling, thailand-origin (TH)"
+    },
+    {
+      "id": "atlas_train_15316",
+      "title": "What is the HTS US Code for seating components from Thailand?",
+      "tier": "atlas_thailand_origin",
+      "category": "general",
+      "expected_hs4": "9401",
+      "expected_hs_full": "9401.61.2011",
+      "country": "US",
+      "source": "ATLAS/train/row_15316",
+      "notes": "ATLAS CBP CROSS ruling, thailand-origin (TH)"
+    },
+    {
+      "id": "atlas_train_02381",
+      "title": "What is the HTS US Code for five grades of ABS resin in pellet form from Thailand?",
+      "tier": "atlas_thailand_origin",
+      "category": "general",
+      "expected_hs4": "3903",
+      "expected_hs_full": "3903.30.0000",
+      "country": "US",
+      "source": "ATLAS/train/row_2381",
+      "notes": "ATLAS CBP CROSS ruling, thailand-origin (TH)"
+    }
+  ]
+}

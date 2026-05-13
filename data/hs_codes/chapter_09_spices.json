@@ -1,0 +1,154 @@
+{
+  "chapter": "09",
+  "chapter_title": "Coffee, tea, maté and spices",
+  "headings": [
+    {
+      "hs_code": "0901",
+      "description": "Coffee, whether or not roasted or decaffeinated; coffee husks and skins; coffee substitutes containing coffee in any proportion",
+      "subheadings": [
+        {
+          "hs_code": "0901.11",
+          "description": "Coffee, not roasted, not decaffeinated",
+          "explanatory_notes": "Green coffee beans in bulk or retail packs",
+          "common_indian_products": [
+            "Monsoon Malabar arabica green coffee",
+            "Coorg washed arabica"
+          ],
+          "classification_notes": "Distinguish from instant coffee extracts heading 2101 if in retail beverage form."
+        },
+        {
+          "hs_code": "0901.21",
+          "description": "Coffee, roasted, not decaffeinated",
+          "explanatory_notes": "Roasted whole beans or ground coffee",
+          "common_indian_products": [
+            "Filter coffee chicory blend",
+            "Kumbakonam degree coffee roast"
+          ],
+          "classification_notes": "Chicory-coffee mixtures still principally coffee remain 0901 if coffee gives essential character."
+        }
+      ]
+    },
+    {
+      "hs_code": "0902",
+      "description": "Tea, whether or not flavoured",
+      "subheadings": [
+        {
+          "hs_code": "0902.10",
+          "description": "Green tea (not fermented) in immediate packings of a content not exceeding 3 kg",
+          "explanatory_notes": "Green, white and other unfermented leaf tea in small retail packs",
+          "common_indian_products": [
+            "Darjeeling first flush green tea",
+            "Nilgiri frost green tea",
+            "Kangra pearl green tea"
+          ],
+          "classification_notes": "Any Camellia sinensis tea named green, white, oolong-style unfermented → chapter 09 tea, not spices."
+        },
+        {
+          "hs_code": "0902.20",
+          "description": "Other green tea (not fermented)",
+          "explanatory_notes": "Bulk green tea, loose leaf >3 kg shipments, specialty orthodox green",
+          "common_indian_products": [
+            "Orthodox Assam green tea bulk",
+            "Organic Darjeeling loose green tea"
+          ],
+          "classification_notes": "‘First flush’, ‘second flush’ Darjeeling still tea of 0902 when Camellia sinensis leaves."
+        },
+        {
+          "hs_code": "0902.30",
+          "description": "Black tea (fermented) and partly fermented tea, in immediate packings of a content not exceeding 3 kg",
+          "explanatory_notes": "Black / red tea, CTC and orthodox in retail packs",
+          "common_indian_products": [
+            "Assam CTC black tea",
+            "Darjeeling autumn flush orthodox"
+          ],
+          "classification_notes": "Masala chai blends that remain essentially tea leaves stay 0902; spice-only mixes without tea → 0910."
+        },
+        {
+          "hs_code": "0902.40",
+          "description": "Other black tea (fermented) and other partly fermented tea",
+          "explanatory_notes": "Bulk black tea exports",
+          "common_indian_products": [
+            "Bulk Assam Orthodox BP",
+            "Tea dust for institutional packs"
+          ],
+          "classification_notes": "0902 covers all actual tea; 0910 for spices/herbs that are not tea leaves."
+        }
+      ]
+    },
+    {
+      "hs_code": "0903",
+      "description": "Maté",
+      "subheadings": [
+        {
+          "hs_code": "0903.00",
+          "description": "Maté",
+          "explanatory_notes": "Ilex paraguariensis herb for infusion (rare in Indian D2C)",
+          "common_indian_products": [],
+          "classification_notes": "Do not confuse with green tea — different species."
+        }
+      ]
+    },
+    {
+      "hs_code": "0904",
+      "description": "Pepper of the genus Piper",
+      "subheadings": [
+        {
+          "hs_code": "0904.11",
+          "description": "Neither crushed nor ground",
+          "explanatory_notes": "Black/white pepper",
+          "common_indian_products": [
+            "Malabar black pepper",
+            "Tellicherry peppercorns"
+          ],
+          "classification_notes": "Whole peppercorn in bulk retail for D2C spice brands."
+        },
+        {
+          "hs_code": "0904.12",
+          "description": "Crushed or ground",
+          "explanatory_notes": "Powdered pepper",
+          "common_indian_products": [
+            "Coorg pepper powder",
+            "Organic black pepper powder"
+          ],
+          "classification_notes": "Ground pepper → same heading as whole when crushed."
+        }
+      ]
+    },
+    {
+      "hs_code": "0910",
+      "description": "Ginger, saffron, turmeric and other spices",
+      "subheadings": [
+        {
+          "hs_code": "0910.30",
+          "description": "Turmeric (curcuma)",
+          "explanatory_notes": "Rhizome dried/powder",
+          "common_indian_products": [
+            "Erode organic turmeric powder",
+            "Lakadong turmeric"
+          ],
+          "classification_notes": "Straightforward spice; not medicament unless therapeutic dosage claims."
+        },
+        {
+          "hs_code": "0910.10",
+          "description": "Ginger",
+          "explanatory_notes": "Fresh/dried ginger",
+          "common_indian_products": [
+            "Alleppey dry ginger",
+            "Organic ginger powder"
+          ],
+          "classification_notes": "Powdered ginger under 0910."
+        },
+        {
+          "hs_code": "0910.20",
+          "description": "Saffron",
+          "explanatory_notes": "Crocus sativus",
+          "common_indian_products": [
+            "Kashmiri saffron",
+            "Premium mogra saffron"
+          ],
+          "classification_notes": "High-value spice; distinguish from preparations mixed with sugar/honey."
+        }
+      ]
+    }
+  ]
+}

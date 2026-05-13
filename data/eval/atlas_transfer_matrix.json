@@ -1,0 +1,224 @@
+{
+  "IN_D2C": {
+    "acc4": 0.738,
+    "recall_at_6": 0.508197,
+    "n": 61,
+    "type": "in_distribution"
+  },
+  "IN_CBP": {
+    "acc4": 0.453,
+    "recall_at_6": 0.54717,
+    "n": 53,
+    "type": "cross_jurisdiction"
+  },
+  "CN": {
+    "acc4": 0.339,
+    "recall_at_6": 0.382429,
+    "n": 387,
+    "type": "cross_jurisdiction"
+  },
+  "JP": {
+    "acc4": 0.454,
+    "recall_at_6": 0.537815,
+    "n": 119,
+    "type": "cross_jurisdiction"
+  },
+  "CA": {
+    "acc4": 0.295,
+    "recall_at_6": 0.371795,
+    "n": 78,
+    "type": "cross_jurisdiction"
+  },
+  "TW": {
+    "acc4": 0.333,
+    "recall_at_6": 0.466667,
+    "n": 75,
+    "type": "cross_jurisdiction"
+  },
+  "DE": {
+    "acc4": 0.333,
+    "recall_at_6": 0.361111,
+    "n": 72,
+    "type": "cross_jurisdiction"
+  },
+  "MX": {
+    "acc4": 0.311,
+    "recall_at_6": 0.393443,
+    "n": 61,
+    "type": "cross_jurisdiction"
+  },
+  "IT": {
+    "acc4": 0.385,
+    "recall_at_6": 0.480769,
+    "n": 52,
+    "type": "cross_jurisdiction"
+  },
+  "KR": {
+    "acc4": 0.314,
+    "recall_at_6": 0.333333,
+    "n": 51,
+    "type": "cross_jurisdiction"
+  },
+  "GB": {
+    "acc4": 0.36,
+    "recall_at_6": 0.44,
+    "n": 25,
+    "type": "cross_jurisdiction"
+  },
+  "FR": {
+    "acc4": 0.217,
+    "recall_at_6": 0.26087,
+    "n": 23,
+    "type": "cross_jurisdiction"
+  },
+  "TH": {
+    "acc4": 0.348,
+    "recall_at_6": 0.478261,
+    "n": 23,
+    "type": "cross_jurisdiction"
+  },
+  "MY": {
+    "acc4": 0.25,
+    "recall_at_6": 0.35,
+    "n": 20,
+    "type": "cross_jurisdiction"
+  },
+  "_meta": {
+    "generated_note": "acc4 / recall_at_6 are fractions in [0,1]; recall excludes rows without retrieved_hs_hits.",
+    "reference_india_cbp_acc4": 0.453,
+    "pearson_n_vs_acc4_excluding_IN_D2C": 0.1551,
+    "countries_beating_india_cbp_reference": [
+      "JP"
+    ],
+    "rag_delta_vs_no_rag_pp": {
+      "CA": null,
+      "CN": "+18.7 pp",
+      "DE": null,
+      "FR": null,
+      "GB": null,
+      "IN_CBP": "+22.7 pp",
+      "IN_D2C": "+42.7 pp",
+      "IT": null,
+      "JP": null,
+      "KR": null,
+      "MX": null,
+      "MY": null,
+      "TH": null,
+      "TW": null
+    },
+    "countries_detail": [
+      {
+        "code": "CN",
+        "results_path": "data/eval/results_atlas_china_landed_retrieval.json",
+        "n": 387,
+        "acc4": 0.339,
+        "recall_at_6": 0.382429,
+        "evaluated_rows_retrieval": 387
+      },
+      {
+        "code": "JP",
+        "results_path": "data/eval/results_JP.json",
+        "n": 119,
+        "acc4": 0.454,
+        "recall_at_6": 0.537815,
+        "evaluated_rows_retrieval": 119
+      },
+      {
+        "code": "CA",
+        "results_path": "data/eval/results_CA.json",
+        "n": 78,
+        "acc4": 0.295,
+        "recall_at_6": 0.371795,
+        "evaluated_rows_retrieval": 78
+      },
+      {
+        "code": "TW",
+        "results_path": "data/eval/results_TW.json",
+        "n": 75,
+        "acc4": 0.333,
+        "recall_at_6": 0.466667,
+        "evaluated_rows_retrieval": 75
+      },
+      {
+        "code": "DE",
+        "results_path": "data/eval/results_DE.json",
+        "n": 72,
+        "acc4": 0.333,
+        "recall_at_6": 0.361111,
+        "evaluated_rows_retrieval": 72
+      },
+      {
+        "code": "IN_D2C",
+        "results_path": "docs/benchmark/benchmark_landed_retrieval.json",
+        "n": 61,
+        "acc4": 0.738,
+        "recall_at_6": 0.508197,
+        "evaluated_rows_retrieval": 61
+      },
+      {
+        "code": "MX",
+        "results_path": "data/eval/results_MX.json",
+        "n": 61,
+        "acc4": 0.311,
+        "recall_at_6": 0.393443,
+        "evaluated_rows_retrieval": 61
+      },
+      {
+        "code": "IN_CBP",
+        "results_path": "data/eval/results_atlas_india_landed.json",
+        "n": 53,
+        "acc4": 0.453,
+        "recall_at_6": 0.54717,
+        "evaluated_rows_retrieval": 53
+      },
+      {
+        "code": "IT",
+        "results_path": "data/eval/results_IT.json",
+        "n": 52,
+        "acc4": 0.385,
+        "recall_at_6": 0.480769,
+        "evaluated_rows_retrieval": 52
+      },
+      {
+        "code": "KR",
+        "results_path": "data/eval/results_KR.json",
+        "n": 51,
+        "acc4": 0.314,
+        "recall_at_6": 0.333333,
+        "evaluated_rows_retrieval": 51
+      },
+      {
+        "code": "GB",
+        "results_path": "data/eval/results_GB.json",
+        "n": 25,
+        "acc4": 0.36,
+        "recall_at_6": 0.44,
+        "evaluated_rows_retrieval": 25
+      },
+      {
+        "code": "FR",
+        "results_path": "data/eval/results_FR.json",
+        "n": 23,
+        "acc4": 0.217,
+        "recall_at_6": 0.26087,
+        "evaluated_rows_retrieval": 23
+      },
+      {
+        "code": "TH",
+        "results_path": "data/eval/results_TH.json",
+        "n": 23,
+        "acc4": 0.348,
+        "recall_at_6": 0.478261,
+        "evaluated_rows_retrieval": 23
+      },
+      {
+        "code": "MY",
+        "results_path": "data/eval/results_MY.json",
+        "n": 20,
+        "acc4": 0.25,
+        "recall_at_6": 0.35,
+        "evaluated_rows_retrieval": 20
+      }
+    ]
+  }
+}

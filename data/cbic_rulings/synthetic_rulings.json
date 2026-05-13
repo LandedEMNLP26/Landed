@@ -1,0 +1,2018 @@
+[
+  {
+    "ruling_id": "SYN/AAR/2019/00001",
+    "product_description": "Darjeeling first flush green tea loose leaf, Camellia sinensis, retail pack",
+    "product_description_clean": "darjeeling first flush green tea loose leaf, camellia sinensis, retail pack",
+    "hs_code_ruled": "0902.10",
+    "ruling_reasoning": "Product is green tea (not fermented) of Camellia sinensis in small retail packing → 0902.",
+    "ruling_date": "2019-01-15",
+    "search_text": "Darjeeling first flush green tea loose leaf, Camellia sinensis, retail pack\ndarjeeling first flush green tea loose leaf, camellia sinensis, retail pack\n0902.10\nProduct is green tea (not fermented) of Camellia sinensis in small retail packing → 0902."
+  },
+  {
+    "ruling_id": "SYN/AAR/2019/00002",
+    "product_description": "Kerala organic cold-pressed virgin coconut oil 500ml for cooking",
+    "product_description_clean": "kerala organic cold-pressed virgin coconut oil 500ml for cooking",
+    "hs_code_ruled": "1513.11",
+    "ruling_reasoning": "Crude / virgin coconut oil for edible use is fixed vegetable oil of coconut → 1513, not essential oil 3301.",
+    "ruling_date": "2019-01-22",
+    "search_text": "Kerala organic cold-pressed virgin coconut oil 500ml for cooking\nkerala organic cold-pressed virgin coconut oil 500ml for cooking\n1513.11\nCrude / virgin coconut oil for edible use is fixed vegetable oil of coconut → 1513, not essential oil 3301."
+  },
+  {
+    "ruling_id": "SYN/AAR/2019/00003",
+    "product_description": "Handwoven pure cotton kurta fabric piece goods, not stitched garment",
+    "product_description_clean": "handwoven pure cotton kurta fabric piece goods, not stitched garment",
+    "hs_code_ruled": "5208",
+    "ruling_reasoning": "Woven cotton fabric in piece → Chapter 52, not made-up garment Ch.62.",
+    "ruling_date": "2019-01-29",
+    "search_text": "Handwoven pure cotton kurta fabric piece goods, not stitched garment\nhandwoven pure cotton kurta fabric piece goods, not stitched garment\n5208\nWoven cotton fabric in piece → Chapter 52, not made-up garment Ch.62."
+  },
+  {
+    "ruling_id": "SYN/AAR/2019/00004",
+    "product_description": "Handloom Kanjivaram silk saree with zari border, unstitched",
+    "product_description_clean": "handloom kanjivaram silk saree with zari border, unstitched",
+    "hs_code_ruled": "5007",
+    "ruling_reasoning": "Silk woven fabric saree length unstitched classified as silk fabric/not garment.",
+    "ruling_date": "2019-02-05",
+    "search_text": "Handloom Kanjivaram silk saree with zari border, unstitched\nhandloom kanjivaram silk saree with zari border, unstitched\n5007\nSilk woven fabric saree length unstitched classified as silk fabric/not garment."
+  },
+  {
+    "ruling_id": "SYN/AAR/2019/00005",
+    "product_description": "Brass dokra figurine for table display, lost-wax cast",
+    "product_description_clean": "brass dokra figurine for table display, lost-wax cast",
+    "hs_code_ruled": "8306",
+    "ruling_reasoning": "Base metal small statuette / ornament for domestic use → base metal articles.",
+    "ruling_date": "2019-02-12",
+    "search_text": "Brass dokra figurine for table display, lost-wax cast\nbrass dokra figurine for table display, lost-wax cast\n8306\nBase metal small statuette / ornament for domestic use → base metal articles."
+  },
+  {
+    "ruling_id": "SYN/AAR/2019/00006",
+    "product_description": "Lac bangles set fashion jewellery non-precious metal",
+    "product_description_clean": "lac bangles set fashion jewellery non-precious metal",
+    "hs_code_ruled": "7117",
+    "ruling_reasoning": "Imitation jewellery of lac/resin, not precious metal Ch.71 fine jewellery.",
+    "ruling_date": "2019-02-19",
+    "search_text": "Lac bangles set fashion jewellery non-precious metal\nlac bangles set fashion jewellery non-precious metal\n7117\nImitation jewellery of lac/resin, not precious metal Ch.71 fine jewellery."
+  },
+  {
+    "ruling_id": "SYN/AAR/2019/00007",
+    "product_description": "Coir tufted doormat with rubber backing",
+    "product_description_clean": "coir tufted doormat with rubber backing",
+    "hs_code_ruled": "5703",
+    "ruling_reasoning": "Tufted textile floor covering of coconut coir → carpets chapter 57.",
+    "ruling_date": "2019-02-26",
+    "search_text": "Coir tufted doormat with rubber backing\ncoir tufted doormat with rubber backing\n5703\nTufted textile floor covering of coconut coir → carpets chapter 57."
+  },
+  {
+    "ruling_id": "SYN/AAR/2019/00008",
+    "product_description": "Blue pottery decorative tile handicraft",
+    "product_description_clean": "blue pottery decorative tile handicraft",
+    "hs_code_ruled": "6907",
+    "ruling_reasoning": "Ceramic finishing article for interior wall/floor ornamentation.",
+    "ruling_date": "2019-03-05",
+    "search_text": "Blue pottery decorative tile handicraft\nblue pottery decorative tile handicraft\n6907\nCeramic finishing article for interior wall/floor ornamentation."
+  },
+  {
+    "ruling_id": "SYN/AAR/2019/00009",
+    "product_description": "Sheesham wood carved jewellery box with lining",
+    "product_description_clean": "sheesham wood carved jewellery box with lining",
+    "hs_code_ruled": "4420",
+    "ruling_reasoning": "Wooden small casket / jewellery box is wood marquetry/inlaid boxes and similar.",
+    "ruling_date": "2019-03-12",
+    "search_text": "Sheesham wood carved jewellery box with lining\nsheesham wood carved jewellery box with lining\n4420\nWooden small casket / jewellery box is wood marquetry/inlaid boxes and similar."
+  },
+  {
+    "ruling_id": "SYN/AAR/2019/00010",
+    "product_description": "Ayurvedic face cream with herbal oils, cosmetic claims only",
+    "product_description_clean": "ayurvedic face cream with herbal oils, cosmetic claims only",
+    "hs_code_ruled": "3304",
+    "ruling_reasoning": "Beauty/skin care preparation presented as cosmetic → 3304 vs medicament 30.",
+    "ruling_date": "2019-03-19",
+    "search_text": "Ayurvedic face cream with herbal oils, cosmetic claims only\nayurvedic face cream with herbal oils, cosmetic claims only\n3304\nBeauty/skin care preparation presented as cosmetic → 3304 vs medicament 30."
+  },
+  {
+    "ruling_id": "SYN/AAR/2019/00011",
+    "product_description": "Darjeeling first flush green tea loose leaf, Camellia sinensis, retail pack",
+    "product_description_clean": "darjeeling first flush green tea loose leaf, camellia sinensis, retail pack",
+    "hs_code_ruled": "0902.10",
+    "ruling_reasoning": "Product is green tea (not fermented) of Camellia sinensis in small retail packing → 0902.",
+    "ruling_date": "2019-03-26",
+    "search_text": "Darjeeling first flush green tea loose leaf, Camellia sinensis, retail pack\ndarjeeling first flush green tea loose leaf, camellia sinensis, retail pack\n0902.10\nProduct is green tea (not fermented) of Camellia sinensis in small retail packing → 0902."
+  },
+  {
+    "ruling_id": "SYN/AAR/2019/00012",
+    "product_description": "Kerala organic cold-pressed virgin coconut oil 500ml for cooking",
+    "product_description_clean": "kerala organic cold-pressed virgin coconut oil 500ml for cooking",
+    "hs_code_ruled": "1513.11",
+    "ruling_reasoning": "Crude / virgin coconut oil for edible use is fixed vegetable oil of coconut → 1513, not essential oil 3301.",
+    "ruling_date": "2019-04-02",
+    "search_text": "Kerala organic cold-pressed virgin coconut oil 500ml for cooking\nkerala organic cold-pressed virgin coconut oil 500ml for cooking\n1513.11\nCrude / virgin coconut oil for edible use is fixed vegetable oil of coconut → 1513, not essential oil 3301."
+  },
+  {
+    "ruling_id": "SYN/AAR/2019/00013",
+    "product_description": "Handwoven pure cotton kurta fabric piece goods, not stitched garment",
+    "product_description_clean": "handwoven pure cotton kurta fabric piece goods, not stitched garment",
+    "hs_code_ruled": "5208",
+    "ruling_reasoning": "Woven cotton fabric in piece → Chapter 52, not made-up garment Ch.62.",
+    "ruling_date": "2019-04-09",
+    "search_text": "Handwoven pure cotton kurta fabric piece goods, not stitched garment\nhandwoven pure cotton kurta fabric piece goods, not stitched garment\n5208\nWoven cotton fabric in piece → Chapter 52, not made-up garment Ch.62."
+  },
+  {
+    "ruling_id": "SYN/AAR/2019/00014",
+    "product_description": "Handloom Kanjivaram silk saree with zari border, unstitched",
+    "product_description_clean": "handloom kanjivaram silk saree with zari border, unstitched",
+    "hs_code_ruled": "5007",
+    "ruling_reasoning": "Silk woven fabric saree length unstitched classified as silk fabric/not garment.",
+    "ruling_date": "2019-04-16",
+    "search_text": "Handloom Kanjivaram silk saree with zari border, unstitched\nhandloom kanjivaram silk saree with zari border, unstitched\n5007\nSilk woven fabric saree length unstitched classified as silk fabric/not garment."
+  },
+  {
+    "ruling_id": "SYN/AAR/2019/00015",
+    "product_description": "Brass dokra figurine for table display, lost-wax cast",
+    "product_description_clean": "brass dokra figurine for table display, lost-wax cast",
+    "hs_code_ruled": "8306",
+    "ruling_reasoning": "Base metal small statuette / ornament for domestic use → base metal articles.",
+    "ruling_date": "2019-04-23",
+    "search_text": "Brass dokra figurine for table display, lost-wax cast\nbrass dokra figurine for table display, lost-wax cast\n8306\nBase metal small statuette / ornament for domestic use → base metal articles."
+  },
+  {
+    "ruling_id": "SYN/AAR/2019/00016",
+    "product_description": "Lac bangles set fashion jewellery non-precious metal",
+    "product_description_clean": "lac bangles set fashion jewellery non-precious metal",
+    "hs_code_ruled": "7117",
+    "ruling_reasoning": "Imitation jewellery of lac/resin, not precious metal Ch.71 fine jewellery.",
+    "ruling_date": "2019-04-30",
+    "search_text": "Lac bangles set fashion jewellery non-precious metal\nlac bangles set fashion jewellery non-precious metal\n7117\nImitation jewellery of lac/resin, not precious metal Ch.71 fine jewellery."
+  },
+  {
+    "ruling_id": "SYN/AAR/2019/00017",
+    "product_description": "Coir tufted doormat with rubber backing",
+    "product_description_clean": "coir tufted doormat with rubber backing",
+    "hs_code_ruled": "5703",
+    "ruling_reasoning": "Tufted textile floor covering of coconut coir → carpets chapter 57.",
+    "ruling_date": "2019-05-07",
+    "search_text": "Coir tufted doormat with rubber backing\ncoir tufted doormat with rubber backing\n5703\nTufted textile floor covering of coconut coir → carpets chapter 57."
+  },
+  {
+    "ruling_id": "SYN/AAR/2019/00018",
+    "product_description": "Blue pottery decorative tile handicraft",
+    "product_description_clean": "blue pottery decorative tile handicraft",
+    "hs_code_ruled": "6907",
+    "ruling_reasoning": "Ceramic finishing article for interior wall/floor ornamentation.",
+    "ruling_date": "2019-05-14",
+    "search_text": "Blue pottery decorative tile handicraft\nblue pottery decorative tile handicraft\n6907\nCeramic finishing article for interior wall/floor ornamentation."
+  },
+  {
+    "ruling_id": "SYN/AAR/2019/00019",
+    "product_description": "Sheesham wood carved jewellery box with lining",
+    "product_description_clean": "sheesham wood carved jewellery box with lining",
+    "hs_code_ruled": "4420",
+    "ruling_reasoning": "Wooden small casket / jewellery box is wood marquetry/inlaid boxes and similar.",
+    "ruling_date": "2019-05-21",
+    "search_text": "Sheesham wood carved jewellery box with lining\nsheesham wood carved jewellery box with lining\n4420\nWooden small casket / jewellery box is wood marquetry/inlaid boxes and similar."
+  },
+  {
+    "ruling_id": "SYN/AAR/2019/00020",
+    "product_description": "Ayurvedic face cream with herbal oils, cosmetic claims only",
+    "product_description_clean": "ayurvedic face cream with herbal oils, cosmetic claims only",
+    "hs_code_ruled": "3304",
+    "ruling_reasoning": "Beauty/skin care preparation presented as cosmetic → 3304 vs medicament 30.",
+    "ruling_date": "2019-05-28",
+    "search_text": "Ayurvedic face cream with herbal oils, cosmetic claims only\nayurvedic face cream with herbal oils, cosmetic claims only\n3304\nBeauty/skin care preparation presented as cosmetic → 3304 vs medicament 30."
+  },
+  {
+    "ruling_id": "SYN/AAR/2019/00021",
+    "product_description": "Darjeeling first flush green tea loose leaf, Camellia sinensis, retail pack",
+    "product_description_clean": "darjeeling first flush green tea loose leaf, camellia sinensis, retail pack",
+    "hs_code_ruled": "0902.10",
+    "ruling_reasoning": "Product is green tea (not fermented) of Camellia sinensis in small retail packing → 0902.",
+    "ruling_date": "2019-06-04",
+    "search_text": "Darjeeling first flush green tea loose leaf, Camellia sinensis, retail pack\ndarjeeling first flush green tea loose leaf, camellia sinensis, retail pack\n0902.10\nProduct is green tea (not fermented) of Camellia sinensis in small retail packing → 0902."
+  },
+  {
+    "ruling_id": "SYN/AAR/2019/00022",
+    "product_description": "Kerala organic cold-pressed virgin coconut oil 500ml for cooking",
+    "product_description_clean": "kerala organic cold-pressed virgin coconut oil 500ml for cooking",
+    "hs_code_ruled": "1513.11",
+    "ruling_reasoning": "Crude / virgin coconut oil for edible use is fixed vegetable oil of coconut → 1513, not essential oil 3301.",
+    "ruling_date": "2019-06-11",
+    "search_text": "Kerala organic cold-pressed virgin coconut oil 500ml for cooking\nkerala organic cold-pressed virgin coconut oil 500ml for cooking\n1513.11\nCrude / virgin coconut oil for edible use is fixed vegetable oil of coconut → 1513, not essential oil 3301."
+  },
+  {
+    "ruling_id": "SYN/AAR/2019/00023",
+    "product_description": "Handwoven pure cotton kurta fabric piece goods, not stitched garment",
+    "product_description_clean": "handwoven pure cotton kurta fabric piece goods, not stitched garment",
+    "hs_code_ruled": "5208",
+    "ruling_reasoning": "Woven cotton fabric in piece → Chapter 52, not made-up garment Ch.62.",
+    "ruling_date": "2019-06-18",
+    "search_text": "Handwoven pure cotton kurta fabric piece goods, not stitched garment\nhandwoven pure cotton kurta fabric piece goods, not stitched garment\n5208\nWoven cotton fabric in piece → Chapter 52, not made-up garment Ch.62."
+  },
+  {
+    "ruling_id": "SYN/AAR/2019/00024",
+    "product_description": "Handloom Kanjivaram silk saree with zari border, unstitched",
+    "product_description_clean": "handloom kanjivaram silk saree with zari border, unstitched",
+    "hs_code_ruled": "5007",
+    "ruling_reasoning": "Silk woven fabric saree length unstitched classified as silk fabric/not garment.",
+    "ruling_date": "2019-06-25",
+    "search_text": "Handloom Kanjivaram silk saree with zari border, unstitched\nhandloom kanjivaram silk saree with zari border, unstitched\n5007\nSilk woven fabric saree length unstitched classified as silk fabric/not garment."
+  },
+  {
+    "ruling_id": "SYN/AAR/2019/00025",
+    "product_description": "Brass dokra figurine for table display, lost-wax cast",
+    "product_description_clean": "brass dokra figurine for table display, lost-wax cast",
+    "hs_code_ruled": "8306",
+    "ruling_reasoning": "Base metal small statuette / ornament for domestic use → base metal articles.",
+    "ruling_date": "2019-07-02",
+    "search_text": "Brass dokra figurine for table display, lost-wax cast\nbrass dokra figurine for table display, lost-wax cast\n8306\nBase metal small statuette / ornament for domestic use → base metal articles."
+  },
+  {
+    "ruling_id": "SYN/AAR/2019/00026",
+    "product_description": "Lac bangles set fashion jewellery non-precious metal",
+    "product_description_clean": "lac bangles set fashion jewellery non-precious metal",
+    "hs_code_ruled": "7117",
+    "ruling_reasoning": "Imitation jewellery of lac/resin, not precious metal Ch.71 fine jewellery.",
+    "ruling_date": "2019-07-09",
+    "search_text": "Lac bangles set fashion jewellery non-precious metal\nlac bangles set fashion jewellery non-precious metal\n7117\nImitation jewellery of lac/resin, not precious metal Ch.71 fine jewellery."
+  },
+  {
+    "ruling_id": "SYN/AAR/2019/00027",
+    "product_description": "Coir tufted doormat with rubber backing",
+    "product_description_clean": "coir tufted doormat with rubber backing",
+    "hs_code_ruled": "5703",
+    "ruling_reasoning": "Tufted textile floor covering of coconut coir → carpets chapter 57.",
+    "ruling_date": "2019-07-16",
+    "search_text": "Coir tufted doormat with rubber backing\ncoir tufted doormat with rubber backing\n5703\nTufted textile floor covering of coconut coir → carpets chapter 57."
+  },
+  {
+    "ruling_id": "SYN/AAR/2019/00028",
+    "product_description": "Blue pottery decorative tile handicraft",
+    "product_description_clean": "blue pottery decorative tile handicraft",
+    "hs_code_ruled": "6907",
+    "ruling_reasoning": "Ceramic finishing article for interior wall/floor ornamentation.",
+    "ruling_date": "2019-07-23",
+    "search_text": "Blue pottery decorative tile handicraft\nblue pottery decorative tile handicraft\n6907\nCeramic finishing article for interior wall/floor ornamentation."
+  },
+  {
+    "ruling_id": "SYN/AAR/2019/00029",
+    "product_description": "Sheesham wood carved jewellery box with lining",
+    "product_description_clean": "sheesham wood carved jewellery box with lining",
+    "hs_code_ruled": "4420",
+    "ruling_reasoning": "Wooden small casket / jewellery box is wood marquetry/inlaid boxes and similar.",
+    "ruling_date": "2019-07-30",
+    "search_text": "Sheesham wood carved jewellery box with lining\nsheesham wood carved jewellery box with lining\n4420\nWooden small casket / jewellery box is wood marquetry/inlaid boxes and similar."
+  },
+  {
+    "ruling_id": "SYN/AAR/2019/00030",
+    "product_description": "Ayurvedic face cream with herbal oils, cosmetic claims only",
+    "product_description_clean": "ayurvedic face cream with herbal oils, cosmetic claims only",
+    "hs_code_ruled": "3304",
+    "ruling_reasoning": "Beauty/skin care preparation presented as cosmetic → 3304 vs medicament 30.",
+    "ruling_date": "2019-08-06",
+    "search_text": "Ayurvedic face cream with herbal oils, cosmetic claims only\nayurvedic face cream with herbal oils, cosmetic claims only\n3304\nBeauty/skin care preparation presented as cosmetic → 3304 vs medicament 30."
+  },
+  {
+    "ruling_id": "SYN/AAR/2019/00031",
+    "product_description": "Darjeeling first flush green tea loose leaf, Camellia sinensis, retail pack",
+    "product_description_clean": "darjeeling first flush green tea loose leaf, camellia sinensis, retail pack",
+    "hs_code_ruled": "0902.10",
+    "ruling_reasoning": "Product is green tea (not fermented) of Camellia sinensis in small retail packing → 0902.",
+    "ruling_date": "2019-08-13",
+    "search_text": "Darjeeling first flush green tea loose leaf, Camellia sinensis, retail pack\ndarjeeling first flush green tea loose leaf, camellia sinensis, retail pack\n0902.10\nProduct is green tea (not fermented) of Camellia sinensis in small retail packing → 0902."
+  },
+  {
+    "ruling_id": "SYN/AAR/2019/00032",
+    "product_description": "Kerala organic cold-pressed virgin coconut oil 500ml for cooking",
+    "product_description_clean": "kerala organic cold-pressed virgin coconut oil 500ml for cooking",
+    "hs_code_ruled": "1513.11",
+    "ruling_reasoning": "Crude / virgin coconut oil for edible use is fixed vegetable oil of coconut → 1513, not essential oil 3301.",
+    "ruling_date": "2019-08-20",
+    "search_text": "Kerala organic cold-pressed virgin coconut oil 500ml for cooking\nkerala organic cold-pressed virgin coconut oil 500ml for cooking\n1513.11\nCrude / virgin coconut oil for edible use is fixed vegetable oil of coconut → 1513, not essential oil 3301."
+  },
+  {
+    "ruling_id": "SYN/AAR/2019/00033",
+    "product_description": "Handwoven pure cotton kurta fabric piece goods, not stitched garment",
+    "product_description_clean": "handwoven pure cotton kurta fabric piece goods, not stitched garment",
+    "hs_code_ruled": "5208",
+    "ruling_reasoning": "Woven cotton fabric in piece → Chapter 52, not made-up garment Ch.62.",
+    "ruling_date": "2019-08-27",
+    "search_text": "Handwoven pure cotton kurta fabric piece goods, not stitched garment\nhandwoven pure cotton kurta fabric piece goods, not stitched garment\n5208\nWoven cotton fabric in piece → Chapter 52, not made-up garment Ch.62."
+  },
+  {
+    "ruling_id": "SYN/AAR/2019/00034",
+    "product_description": "Handloom Kanjivaram silk saree with zari border, unstitched",
+    "product_description_clean": "handloom kanjivaram silk saree with zari border, unstitched",
+    "hs_code_ruled": "5007",
+    "ruling_reasoning": "Silk woven fabric saree length unstitched classified as silk fabric/not garment.",
+    "ruling_date": "2019-09-03",
+    "search_text": "Handloom Kanjivaram silk saree with zari border, unstitched\nhandloom kanjivaram silk saree with zari border, unstitched\n5007\nSilk woven fabric saree length unstitched classified as silk fabric/not garment."
+  },
+  {
+    "ruling_id": "SYN/AAR/2019/00035",
+    "product_description": "Brass dokra figurine for table display, lost-wax cast",
+    "product_description_clean": "brass dokra figurine for table display, lost-wax cast",
+    "hs_code_ruled": "8306",
+    "ruling_reasoning": "Base metal small statuette / ornament for domestic use → base metal articles.",
+    "ruling_date": "2019-09-10",
+    "search_text": "Brass dokra figurine for table display, lost-wax cast\nbrass dokra figurine for table display, lost-wax cast\n8306\nBase metal small statuette / ornament for domestic use → base metal articles."
+  },
+  {
+    "ruling_id": "SYN/AAR/2019/00036",
+    "product_description": "Lac bangles set fashion jewellery non-precious metal",
+    "product_description_clean": "lac bangles set fashion jewellery non-precious metal",
+    "hs_code_ruled": "7117",
+    "ruling_reasoning": "Imitation jewellery of lac/resin, not precious metal Ch.71 fine jewellery.",
+    "ruling_date": "2019-09-17",
+    "search_text": "Lac bangles set fashion jewellery non-precious metal\nlac bangles set fashion jewellery non-precious metal\n7117\nImitation jewellery of lac/resin, not precious metal Ch.71 fine jewellery."
+  },
+  {
+    "ruling_id": "SYN/AAR/2019/00037",
+    "product_description": "Coir tufted doormat with rubber backing",
+    "product_description_clean": "coir tufted doormat with rubber backing",
+    "hs_code_ruled": "5703",
+    "ruling_reasoning": "Tufted textile floor covering of coconut coir → carpets chapter 57.",
+    "ruling_date": "2019-09-24",
+    "search_text": "Coir tufted doormat with rubber backing\ncoir tufted doormat with rubber backing\n5703\nTufted textile floor covering of coconut coir → carpets chapter 57."
+  },
+  {
+    "ruling_id": "SYN/AAR/2019/00038",
+    "product_description": "Blue pottery decorative tile handicraft",
+    "product_description_clean": "blue pottery decorative tile handicraft",
+    "hs_code_ruled": "6907",
+    "ruling_reasoning": "Ceramic finishing article for interior wall/floor ornamentation.",
+    "ruling_date": "2019-10-01",
+    "search_text": "Blue pottery decorative tile handicraft\nblue pottery decorative tile handicraft\n6907\nCeramic finishing article for interior wall/floor ornamentation."
+  },
+  {
+    "ruling_id": "SYN/AAR/2019/00039",
+    "product_description": "Sheesham wood carved jewellery box with lining",
+    "product_description_clean": "sheesham wood carved jewellery box with lining",
+    "hs_code_ruled": "4420",
+    "ruling_reasoning": "Wooden small casket / jewellery box is wood marquetry/inlaid boxes and similar.",
+    "ruling_date": "2019-10-08",
+    "search_text": "Sheesham wood carved jewellery box with lining\nsheesham wood carved jewellery box with lining\n4420\nWooden small casket / jewellery box is wood marquetry/inlaid boxes and similar."
+  },
+  {
+    "ruling_id": "SYN/AAR/2019/00040",
+    "product_description": "Ayurvedic face cream with herbal oils, cosmetic claims only",
+    "product_description_clean": "ayurvedic face cream with herbal oils, cosmetic claims only",
+    "hs_code_ruled": "3304",
+    "ruling_reasoning": "Beauty/skin care preparation presented as cosmetic → 3304 vs medicament 30.",
+    "ruling_date": "2019-10-15",
+    "search_text": "Ayurvedic face cream with herbal oils, cosmetic claims only\nayurvedic face cream with herbal oils, cosmetic claims only\n3304\nBeauty/skin care preparation presented as cosmetic → 3304 vs medicament 30."
+  },
+  {
+    "ruling_id": "SYN/AAR/2019/00041",
+    "product_description": "Darjeeling first flush green tea loose leaf, Camellia sinensis, retail pack",
+    "product_description_clean": "darjeeling first flush green tea loose leaf, camellia sinensis, retail pack",
+    "hs_code_ruled": "0902.10",
+    "ruling_reasoning": "Product is green tea (not fermented) of Camellia sinensis in small retail packing → 0902.",
+    "ruling_date": "2019-10-22",
+    "search_text": "Darjeeling first flush green tea loose leaf, Camellia sinensis, retail pack\ndarjeeling first flush green tea loose leaf, camellia sinensis, retail pack\n0902.10\nProduct is green tea (not fermented) of Camellia sinensis in small retail packing → 0902."
+  },
+  {
+    "ruling_id": "SYN/AAR/2019/00042",
+    "product_description": "Kerala organic cold-pressed virgin coconut oil 500ml for cooking",
+    "product_description_clean": "kerala organic cold-pressed virgin coconut oil 500ml for cooking",
+    "hs_code_ruled": "1513.11",
+    "ruling_reasoning": "Crude / virgin coconut oil for edible use is fixed vegetable oil of coconut → 1513, not essential oil 3301.",
+    "ruling_date": "2019-10-29",
+    "search_text": "Kerala organic cold-pressed virgin coconut oil 500ml for cooking\nkerala organic cold-pressed virgin coconut oil 500ml for cooking\n1513.11\nCrude / virgin coconut oil for edible use is fixed vegetable oil of coconut → 1513, not essential oil 3301."
+  },
+  {
+    "ruling_id": "SYN/AAR/2019/00043",
+    "product_description": "Handwoven pure cotton kurta fabric piece goods, not stitched garment",
+    "product_description_clean": "handwoven pure cotton kurta fabric piece goods, not stitched garment",
+    "hs_code_ruled": "5208",
+    "ruling_reasoning": "Woven cotton fabric in piece → Chapter 52, not made-up garment Ch.62.",
+    "ruling_date": "2019-11-05",
+    "search_text": "Handwoven pure cotton kurta fabric piece goods, not stitched garment\nhandwoven pure cotton kurta fabric piece goods, not stitched garment\n5208\nWoven cotton fabric in piece → Chapter 52, not made-up garment Ch.62."
+  },
+  {
+    "ruling_id": "SYN/AAR/2019/00044",
+    "product_description": "Handloom Kanjivaram silk saree with zari border, unstitched",
+    "product_description_clean": "handloom kanjivaram silk saree with zari border, unstitched",
+    "hs_code_ruled": "5007",
+    "ruling_reasoning": "Silk woven fabric saree length unstitched classified as silk fabric/not garment.",
+    "ruling_date": "2019-11-12",
+    "search_text": "Handloom Kanjivaram silk saree with zari border, unstitched\nhandloom kanjivaram silk saree with zari border, unstitched\n5007\nSilk woven fabric saree length unstitched classified as silk fabric/not garment."
+  },
+  {
+    "ruling_id": "SYN/AAR/2019/00045",
+    "product_description": "Brass dokra figurine for table display, lost-wax cast",
+    "product_description_clean": "brass dokra figurine for table display, lost-wax cast",
+    "hs_code_ruled": "8306",
+    "ruling_reasoning": "Base metal small statuette / ornament for domestic use → base metal articles.",
+    "ruling_date": "2019-11-19",
+    "search_text": "Brass dokra figurine for table display, lost-wax cast\nbrass dokra figurine for table display, lost-wax cast\n8306\nBase metal small statuette / ornament for domestic use → base metal articles."
+  },
+  {
+    "ruling_id": "SYN/AAR/2019/00046",
+    "product_description": "Lac bangles set fashion jewellery non-precious metal",
+    "product_description_clean": "lac bangles set fashion jewellery non-precious metal",
+    "hs_code_ruled": "7117",
+    "ruling_reasoning": "Imitation jewellery of lac/resin, not precious metal Ch.71 fine jewellery.",
+    "ruling_date": "2019-11-26",
+    "search_text": "Lac bangles set fashion jewellery non-precious metal\nlac bangles set fashion jewellery non-precious metal\n7117\nImitation jewellery of lac/resin, not precious metal Ch.71 fine jewellery."
+  },
+  {
+    "ruling_id": "SYN/AAR/2019/00047",
+    "product_description": "Coir tufted doormat with rubber backing",
+    "product_description_clean": "coir tufted doormat with rubber backing",
+    "hs_code_ruled": "5703",
+    "ruling_reasoning": "Tufted textile floor covering of coconut coir → carpets chapter 57.",
+    "ruling_date": "2019-12-03",
+    "search_text": "Coir tufted doormat with rubber backing\ncoir tufted doormat with rubber backing\n5703\nTufted textile floor covering of coconut coir → carpets chapter 57."
+  },
+  {
+    "ruling_id": "SYN/AAR/2019/00048",
+    "product_description": "Blue pottery decorative tile handicraft",
+    "product_description_clean": "blue pottery decorative tile handicraft",
+    "hs_code_ruled": "6907",
+    "ruling_reasoning": "Ceramic finishing article for interior wall/floor ornamentation.",
+    "ruling_date": "2019-12-10",
+    "search_text": "Blue pottery decorative tile handicraft\nblue pottery decorative tile handicraft\n6907\nCeramic finishing article for interior wall/floor ornamentation."
+  },
+  {
+    "ruling_id": "SYN/AAR/2019/00049",
+    "product_description": "Sheesham wood carved jewellery box with lining",
+    "product_description_clean": "sheesham wood carved jewellery box with lining",
+    "hs_code_ruled": "4420",
+    "ruling_reasoning": "Wooden small casket / jewellery box is wood marquetry/inlaid boxes and similar.",
+    "ruling_date": "2019-12-17",
+    "search_text": "Sheesham wood carved jewellery box with lining\nsheesham wood carved jewellery box with lining\n4420\nWooden small casket / jewellery box is wood marquetry/inlaid boxes and similar."
+  },
+  {
+    "ruling_id": "SYN/AAR/2019/00050",
+    "product_description": "Ayurvedic face cream with herbal oils, cosmetic claims only",
+    "product_description_clean": "ayurvedic face cream with herbal oils, cosmetic claims only",
+    "hs_code_ruled": "3304",
+    "ruling_reasoning": "Beauty/skin care preparation presented as cosmetic → 3304 vs medicament 30.",
+    "ruling_date": "2019-12-24",
+    "search_text": "Ayurvedic face cream with herbal oils, cosmetic claims only\nayurvedic face cream with herbal oils, cosmetic claims only\n3304\nBeauty/skin care preparation presented as cosmetic → 3304 vs medicament 30."
+  },
+  {
+    "ruling_id": "SYN/AAR/2019/00051",
+    "product_description": "Darjeeling first flush green tea loose leaf, Camellia sinensis, retail pack",
+    "product_description_clean": "darjeeling first flush green tea loose leaf, camellia sinensis, retail pack",
+    "hs_code_ruled": "0902.10",
+    "ruling_reasoning": "Product is green tea (not fermented) of Camellia sinensis in small retail packing → 0902.",
+    "ruling_date": "2019-12-31",
+    "search_text": "Darjeeling first flush green tea loose leaf, Camellia sinensis, retail pack\ndarjeeling first flush green tea loose leaf, camellia sinensis, retail pack\n0902.10\nProduct is green tea (not fermented) of Camellia sinensis in small retail packing → 0902."
+  },
+  {
+    "ruling_id": "SYN/AAR/2020/00052",
+    "product_description": "Kerala organic cold-pressed virgin coconut oil 500ml for cooking",
+    "product_description_clean": "kerala organic cold-pressed virgin coconut oil 500ml for cooking",
+    "hs_code_ruled": "1513.11",
+    "ruling_reasoning": "Crude / virgin coconut oil for edible use is fixed vegetable oil of coconut → 1513, not essential oil 3301.",
+    "ruling_date": "2020-01-07",
+    "search_text": "Kerala organic cold-pressed virgin coconut oil 500ml for cooking\nkerala organic cold-pressed virgin coconut oil 500ml for cooking\n1513.11\nCrude / virgin coconut oil for edible use is fixed vegetable oil of coconut → 1513, not essential oil 3301."
+  },
+  {
+    "ruling_id": "SYN/AAR/2020/00053",
+    "product_description": "Handwoven pure cotton kurta fabric piece goods, not stitched garment",
+    "product_description_clean": "handwoven pure cotton kurta fabric piece goods, not stitched garment",
+    "hs_code_ruled": "5208",
+    "ruling_reasoning": "Woven cotton fabric in piece → Chapter 52, not made-up garment Ch.62.",
+    "ruling_date": "2020-01-14",
+    "search_text": "Handwoven pure cotton kurta fabric piece goods, not stitched garment\nhandwoven pure cotton kurta fabric piece goods, not stitched garment\n5208\nWoven cotton fabric in piece → Chapter 52, not made-up garment Ch.62."
+  },
+  {
+    "ruling_id": "SYN/AAR/2020/00054",
+    "product_description": "Handloom Kanjivaram silk saree with zari border, unstitched",
+    "product_description_clean": "handloom kanjivaram silk saree with zari border, unstitched",
+    "hs_code_ruled": "5007",
+    "ruling_reasoning": "Silk woven fabric saree length unstitched classified as silk fabric/not garment.",
+    "ruling_date": "2020-01-21",
+    "search_text": "Handloom Kanjivaram silk saree with zari border, unstitched\nhandloom kanjivaram silk saree with zari border, unstitched\n5007\nSilk woven fabric saree length unstitched classified as silk fabric/not garment."
+  },
+  {
+    "ruling_id": "SYN/AAR/2020/00055",
+    "product_description": "Brass dokra figurine for table display, lost-wax cast",
+    "product_description_clean": "brass dokra figurine for table display, lost-wax cast",
+    "hs_code_ruled": "8306",
+    "ruling_reasoning": "Base metal small statuette / ornament for domestic use → base metal articles.",
+    "ruling_date": "2020-01-28",
+    "search_text": "Brass dokra figurine for table display, lost-wax cast\nbrass dokra figurine for table display, lost-wax cast\n8306\nBase metal small statuette / ornament for domestic use → base metal articles."
+  },
+  {
+    "ruling_id": "SYN/AAR/2020/00056",
+    "product_description": "Lac bangles set fashion jewellery non-precious metal",
+    "product_description_clean": "lac bangles set fashion jewellery non-precious metal",
+    "hs_code_ruled": "7117",
+    "ruling_reasoning": "Imitation jewellery of lac/resin, not precious metal Ch.71 fine jewellery.",
+    "ruling_date": "2020-02-04",
+    "search_text": "Lac bangles set fashion jewellery non-precious metal\nlac bangles set fashion jewellery non-precious metal\n7117\nImitation jewellery of lac/resin, not precious metal Ch.71 fine jewellery."
+  },
+  {
+    "ruling_id": "SYN/AAR/2020/00057",
+    "product_description": "Coir tufted doormat with rubber backing",
+    "product_description_clean": "coir tufted doormat with rubber backing",
+    "hs_code_ruled": "5703",
+    "ruling_reasoning": "Tufted textile floor covering of coconut coir → carpets chapter 57.",
+    "ruling_date": "2020-02-11",
+    "search_text": "Coir tufted doormat with rubber backing\ncoir tufted doormat with rubber backing\n5703\nTufted textile floor covering of coconut coir → carpets chapter 57."
+  },
+  {
+    "ruling_id": "SYN/AAR/2020/00058",
+    "product_description": "Blue pottery decorative tile handicraft",
+    "product_description_clean": "blue pottery decorative tile handicraft",
+    "hs_code_ruled": "6907",
+    "ruling_reasoning": "Ceramic finishing article for interior wall/floor ornamentation.",
+    "ruling_date": "2020-02-18",
+    "search_text": "Blue pottery decorative tile handicraft\nblue pottery decorative tile handicraft\n6907\nCeramic finishing article for interior wall/floor ornamentation."
+  },
+  {
+    "ruling_id": "SYN/AAR/2020/00059",
+    "product_description": "Sheesham wood carved jewellery box with lining",
+    "product_description_clean": "sheesham wood carved jewellery box with lining",
+    "hs_code_ruled": "4420",
+    "ruling_reasoning": "Wooden small casket / jewellery box is wood marquetry/inlaid boxes and similar.",
+    "ruling_date": "2020-02-25",
+    "search_text": "Sheesham wood carved jewellery box with lining\nsheesham wood carved jewellery box with lining\n4420\nWooden small casket / jewellery box is wood marquetry/inlaid boxes and similar."
+  },
+  {
+    "ruling_id": "SYN/AAR/2020/00060",
+    "product_description": "Ayurvedic face cream with herbal oils, cosmetic claims only",
+    "product_description_clean": "ayurvedic face cream with herbal oils, cosmetic claims only",
+    "hs_code_ruled": "3304",
+    "ruling_reasoning": "Beauty/skin care preparation presented as cosmetic → 3304 vs medicament 30.",
+    "ruling_date": "2020-03-03",
+    "search_text": "Ayurvedic face cream with herbal oils, cosmetic claims only\nayurvedic face cream with herbal oils, cosmetic claims only\n3304\nBeauty/skin care preparation presented as cosmetic → 3304 vs medicament 30."
+  },
+  {
+    "ruling_id": "SYN/AAR/2020/00061",
+    "product_description": "Darjeeling first flush green tea loose leaf, Camellia sinensis, retail pack",
+    "product_description_clean": "darjeeling first flush green tea loose leaf, camellia sinensis, retail pack",
+    "hs_code_ruled": "0902.10",
+    "ruling_reasoning": "Product is green tea (not fermented) of Camellia sinensis in small retail packing → 0902.",
+    "ruling_date": "2020-03-10",
+    "search_text": "Darjeeling first flush green tea loose leaf, Camellia sinensis, retail pack\ndarjeeling first flush green tea loose leaf, camellia sinensis, retail pack\n0902.10\nProduct is green tea (not fermented) of Camellia sinensis in small retail packing → 0902."
+  },
+  {
+    "ruling_id": "SYN/AAR/2020/00062",
+    "product_description": "Kerala organic cold-pressed virgin coconut oil 500ml for cooking",
+    "product_description_clean": "kerala organic cold-pressed virgin coconut oil 500ml for cooking",
+    "hs_code_ruled": "1513.11",
+    "ruling_reasoning": "Crude / virgin coconut oil for edible use is fixed vegetable oil of coconut → 1513, not essential oil 3301.",
+    "ruling_date": "2020-03-17",
+    "search_text": "Kerala organic cold-pressed virgin coconut oil 500ml for cooking\nkerala organic cold-pressed virgin coconut oil 500ml for cooking\n1513.11\nCrude / virgin coconut oil for edible use is fixed vegetable oil of coconut → 1513, not essential oil 3301."
+  },
+  {
+    "ruling_id": "SYN/AAR/2020/00063",
+    "product_description": "Handwoven pure cotton kurta fabric piece goods, not stitched garment",
+    "product_description_clean": "handwoven pure cotton kurta fabric piece goods, not stitched garment",
+    "hs_code_ruled": "5208",
+    "ruling_reasoning": "Woven cotton fabric in piece → Chapter 52, not made-up garment Ch.62.",
+    "ruling_date": "2020-03-24",
+    "search_text": "Handwoven pure cotton kurta fabric piece goods, not stitched garment\nhandwoven pure cotton kurta fabric piece goods, not stitched garment\n5208\nWoven cotton fabric in piece → Chapter 52, not made-up garment Ch.62."
+  },
+  {
+    "ruling_id": "SYN/AAR/2020/00064",
+    "product_description": "Handloom Kanjivaram silk saree with zari border, unstitched",
+    "product_description_clean": "handloom kanjivaram silk saree with zari border, unstitched",
+    "hs_code_ruled": "5007",
+    "ruling_reasoning": "Silk woven fabric saree length unstitched classified as silk fabric/not garment.",
+    "ruling_date": "2020-03-31",
+    "search_text": "Handloom Kanjivaram silk saree with zari border, unstitched\nhandloom kanjivaram silk saree with zari border, unstitched\n5007\nSilk woven fabric saree length unstitched classified as silk fabric/not garment."
+  },
+  {
+    "ruling_id": "SYN/AAR/2020/00065",
+    "product_description": "Brass dokra figurine for table display, lost-wax cast",
+    "product_description_clean": "brass dokra figurine for table display, lost-wax cast",
+    "hs_code_ruled": "8306",
+    "ruling_reasoning": "Base metal small statuette / ornament for domestic use → base metal articles.",
+    "ruling_date": "2020-04-07",
+    "search_text": "Brass dokra figurine for table display, lost-wax cast\nbrass dokra figurine for table display, lost-wax cast\n8306\nBase metal small statuette / ornament for domestic use → base metal articles."
+  },
+  {
+    "ruling_id": "SYN/AAR/2020/00066",
+    "product_description": "Lac bangles set fashion jewellery non-precious metal",
+    "product_description_clean": "lac bangles set fashion jewellery non-precious metal",
+    "hs_code_ruled": "7117",
+    "ruling_reasoning": "Imitation jewellery of lac/resin, not precious metal Ch.71 fine jewellery.",
+    "ruling_date": "2020-04-14",
+    "search_text": "Lac bangles set fashion jewellery non-precious metal\nlac bangles set fashion jewellery non-precious metal\n7117\nImitation jewellery of lac/resin, not precious metal Ch.71 fine jewellery."
+  },
+  {
+    "ruling_id": "SYN/AAR/2020/00067",
+    "product_description": "Coir tufted doormat with rubber backing",
+    "product_description_clean": "coir tufted doormat with rubber backing",
+    "hs_code_ruled": "5703",
+    "ruling_reasoning": "Tufted textile floor covering of coconut coir → carpets chapter 57.",
+    "ruling_date": "2020-04-21",
+    "search_text": "Coir tufted doormat with rubber backing\ncoir tufted doormat with rubber backing\n5703\nTufted textile floor covering of coconut coir → carpets chapter 57."
+  },
+  {
+    "ruling_id": "SYN/AAR/2020/00068",
+    "product_description": "Blue pottery decorative tile handicraft",
+    "product_description_clean": "blue pottery decorative tile handicraft",
+    "hs_code_ruled": "6907",
+    "ruling_reasoning": "Ceramic finishing article for interior wall/floor ornamentation.",
+    "ruling_date": "2020-04-28",
+    "search_text": "Blue pottery decorative tile handicraft\nblue pottery decorative tile handicraft\n6907\nCeramic finishing article for interior wall/floor ornamentation."
+  },
+  {
+    "ruling_id": "SYN/AAR/2020/00069",
+    "product_description": "Sheesham wood carved jewellery box with lining",
+    "product_description_clean": "sheesham wood carved jewellery box with lining",
+    "hs_code_ruled": "4420",
+    "ruling_reasoning": "Wooden small casket / jewellery box is wood marquetry/inlaid boxes and similar.",
+    "ruling_date": "2020-05-05",
+    "search_text": "Sheesham wood carved jewellery box with lining\nsheesham wood carved jewellery box with lining\n4420\nWooden small casket / jewellery box is wood marquetry/inlaid boxes and similar."
+  },
+  {
+    "ruling_id": "SYN/AAR/2020/00070",
+    "product_description": "Ayurvedic face cream with herbal oils, cosmetic claims only",
+    "product_description_clean": "ayurvedic face cream with herbal oils, cosmetic claims only",
+    "hs_code_ruled": "3304",
+    "ruling_reasoning": "Beauty/skin care preparation presented as cosmetic → 3304 vs medicament 30.",
+    "ruling_date": "2020-05-12",
+    "search_text": "Ayurvedic face cream with herbal oils, cosmetic claims only\nayurvedic face cream with herbal oils, cosmetic claims only\n3304\nBeauty/skin care preparation presented as cosmetic → 3304 vs medicament 30."
+  },
+  {
+    "ruling_id": "SYN/AAR/2020/00071",
+    "product_description": "Darjeeling first flush green tea loose leaf, Camellia sinensis, retail pack",
+    "product_description_clean": "darjeeling first flush green tea loose leaf, camellia sinensis, retail pack",
+    "hs_code_ruled": "0902.10",
+    "ruling_reasoning": "Product is green tea (not fermented) of Camellia sinensis in small retail packing → 0902.",
+    "ruling_date": "2020-05-19",
+    "search_text": "Darjeeling first flush green tea loose leaf, Camellia sinensis, retail pack\ndarjeeling first flush green tea loose leaf, camellia sinensis, retail pack\n0902.10\nProduct is green tea (not fermented) of Camellia sinensis in small retail packing → 0902."
+  },
+  {
+    "ruling_id": "SYN/AAR/2020/00072",
+    "product_description": "Kerala organic cold-pressed virgin coconut oil 500ml for cooking",
+    "product_description_clean": "kerala organic cold-pressed virgin coconut oil 500ml for cooking",
+    "hs_code_ruled": "1513.11",
+    "ruling_reasoning": "Crude / virgin coconut oil for edible use is fixed vegetable oil of coconut → 1513, not essential oil 3301.",
+    "ruling_date": "2020-05-26",
+    "search_text": "Kerala organic cold-pressed virgin coconut oil 500ml for cooking\nkerala organic cold-pressed virgin coconut oil 500ml for cooking\n1513.11\nCrude / virgin coconut oil for edible use is fixed vegetable oil of coconut → 1513, not essential oil 3301."
+  },
+  {
+    "ruling_id": "SYN/AAR/2020/00073",
+    "product_description": "Handwoven pure cotton kurta fabric piece goods, not stitched garment",
+    "product_description_clean": "handwoven pure cotton kurta fabric piece goods, not stitched garment",
+    "hs_code_ruled": "5208",
+    "ruling_reasoning": "Woven cotton fabric in piece → Chapter 52, not made-up garment Ch.62.",
+    "ruling_date": "2020-06-02",
+    "search_text": "Handwoven pure cotton kurta fabric piece goods, not stitched garment\nhandwoven pure cotton kurta fabric piece goods, not stitched garment\n5208\nWoven cotton fabric in piece → Chapter 52, not made-up garment Ch.62."
+  },
+  {
+    "ruling_id": "SYN/AAR/2020/00074",
+    "product_description": "Handloom Kanjivaram silk saree with zari border, unstitched",
+    "product_description_clean": "handloom kanjivaram silk saree with zari border, unstitched",
+    "hs_code_ruled": "5007",
+    "ruling_reasoning": "Silk woven fabric saree length unstitched classified as silk fabric/not garment.",
+    "ruling_date": "2020-06-09",
+    "search_text": "Handloom Kanjivaram silk saree with zari border, unstitched\nhandloom kanjivaram silk saree with zari border, unstitched\n5007\nSilk woven fabric saree length unstitched classified as silk fabric/not garment."
+  },
+  {
+    "ruling_id": "SYN/AAR/2020/00075",
+    "product_description": "Brass dokra figurine for table display, lost-wax cast",
+    "product_description_clean": "brass dokra figurine for table display, lost-wax cast",
+    "hs_code_ruled": "8306",
+    "ruling_reasoning": "Base metal small statuette / ornament for domestic use → base metal articles.",
+    "ruling_date": "2020-06-16",
+    "search_text": "Brass dokra figurine for table display, lost-wax cast\nbrass dokra figurine for table display, lost-wax cast\n8306\nBase metal small statuette / ornament for domestic use → base metal articles."
+  },
+  {
+    "ruling_id": "SYN/AAR/2020/00076",
+    "product_description": "Lac bangles set fashion jewellery non-precious metal",
+    "product_description_clean": "lac bangles set fashion jewellery non-precious metal",
+    "hs_code_ruled": "7117",
+    "ruling_reasoning": "Imitation jewellery of lac/resin, not precious metal Ch.71 fine jewellery.",
+    "ruling_date": "2020-06-23",
+    "search_text": "Lac bangles set fashion jewellery non-precious metal\nlac bangles set fashion jewellery non-precious metal\n7117\nImitation jewellery of lac/resin, not precious metal Ch.71 fine jewellery."
+  },
+  {
+    "ruling_id": "SYN/AAR/2020/00077",
+    "product_description": "Coir tufted doormat with rubber backing",
+    "product_description_clean": "coir tufted doormat with rubber backing",
+    "hs_code_ruled": "5703",
+    "ruling_reasoning": "Tufted textile floor covering of coconut coir → carpets chapter 57.",
+    "ruling_date": "2020-06-30",
+    "search_text": "Coir tufted doormat with rubber backing\ncoir tufted doormat with rubber backing\n5703\nTufted textile floor covering of coconut coir → carpets chapter 57."
+  },
+  {
+    "ruling_id": "SYN/AAR/2020/00078",
+    "product_description": "Blue pottery decorative tile handicraft",
+    "product_description_clean": "blue pottery decorative tile handicraft",
+    "hs_code_ruled": "6907",
+    "ruling_reasoning": "Ceramic finishing article for interior wall/floor ornamentation.",
+    "ruling_date": "2020-07-07",
+    "search_text": "Blue pottery decorative tile handicraft\nblue pottery decorative tile handicraft\n6907\nCeramic finishing article for interior wall/floor ornamentation."
+  },
+  {
+    "ruling_id": "SYN/AAR/2020/00079",
+    "product_description": "Sheesham wood carved jewellery box with lining",
+    "product_description_clean": "sheesham wood carved jewellery box with lining",
+    "hs_code_ruled": "4420",
+    "ruling_reasoning": "Wooden small casket / jewellery box is wood marquetry/inlaid boxes and similar.",
+    "ruling_date": "2020-07-14",
+    "search_text": "Sheesham wood carved jewellery box with lining\nsheesham wood carved jewellery box with lining\n4420\nWooden small casket / jewellery box is wood marquetry/inlaid boxes and similar."
+  },
+  {
+    "ruling_id": "SYN/AAR/2020/00080",
+    "product_description": "Ayurvedic face cream with herbal oils, cosmetic claims only",
+    "product_description_clean": "ayurvedic face cream with herbal oils, cosmetic claims only",
+    "hs_code_ruled": "3304",
+    "ruling_reasoning": "Beauty/skin care preparation presented as cosmetic → 3304 vs medicament 30.",
+    "ruling_date": "2020-07-21",
+    "search_text": "Ayurvedic face cream with herbal oils, cosmetic claims only\nayurvedic face cream with herbal oils, cosmetic claims only\n3304\nBeauty/skin care preparation presented as cosmetic → 3304 vs medicament 30."
+  },
+  {
+    "ruling_id": "SYN/AAR/2020/00081",
+    "product_description": "Darjeeling first flush green tea loose leaf, Camellia sinensis, retail pack",
+    "product_description_clean": "darjeeling first flush green tea loose leaf, camellia sinensis, retail pack",
+    "hs_code_ruled": "0902.10",
+    "ruling_reasoning": "Product is green tea (not fermented) of Camellia sinensis in small retail packing → 0902.",
+    "ruling_date": "2020-07-28",
+    "search_text": "Darjeeling first flush green tea loose leaf, Camellia sinensis, retail pack\ndarjeeling first flush green tea loose leaf, camellia sinensis, retail pack\n0902.10\nProduct is green tea (not fermented) of Camellia sinensis in small retail packing → 0902."
+  },
+  {
+    "ruling_id": "SYN/AAR/2020/00082",
+    "product_description": "Kerala organic cold-pressed virgin coconut oil 500ml for cooking",
+    "product_description_clean": "kerala organic cold-pressed virgin coconut oil 500ml for cooking",
+    "hs_code_ruled": "1513.11",
+    "ruling_reasoning": "Crude / virgin coconut oil for edible use is fixed vegetable oil of coconut → 1513, not essential oil 3301.",
+    "ruling_date": "2020-08-04",
+    "search_text": "Kerala organic cold-pressed virgin coconut oil 500ml for cooking\nkerala organic cold-pressed virgin coconut oil 500ml for cooking\n1513.11\nCrude / virgin coconut oil for edible use is fixed vegetable oil of coconut → 1513, not essential oil 3301."
+  },
+  {
+    "ruling_id": "SYN/AAR/2020/00083",
+    "product_description": "Handwoven pure cotton kurta fabric piece goods, not stitched garment",
+    "product_description_clean": "handwoven pure cotton kurta fabric piece goods, not stitched garment",
+    "hs_code_ruled": "5208",
+    "ruling_reasoning": "Woven cotton fabric in piece → Chapter 52, not made-up garment Ch.62.",
+    "ruling_date": "2020-08-11",
+    "search_text": "Handwoven pure cotton kurta fabric piece goods, not stitched garment\nhandwoven pure cotton kurta fabric piece goods, not stitched garment\n5208\nWoven cotton fabric in piece → Chapter 52, not made-up garment Ch.62."
+  },
+  {
+    "ruling_id": "SYN/AAR/2020/00084",
+    "product_description": "Handloom Kanjivaram silk saree with zari border, unstitched",
+    "product_description_clean": "handloom kanjivaram silk saree with zari border, unstitched",
+    "hs_code_ruled": "5007",
+    "ruling_reasoning": "Silk woven fabric saree length unstitched classified as silk fabric/not garment.",
+    "ruling_date": "2020-08-18",
+    "search_text": "Handloom Kanjivaram silk saree with zari border, unstitched\nhandloom kanjivaram silk saree with zari border, unstitched\n5007\nSilk woven fabric saree length unstitched classified as silk fabric/not garment."
+  },
+  {
+    "ruling_id": "SYN/AAR/2020/00085",
+    "product_description": "Brass dokra figurine for table display, lost-wax cast",
+    "product_description_clean": "brass dokra figurine for table display, lost-wax cast",
+    "hs_code_ruled": "8306",
+    "ruling_reasoning": "Base metal small statuette / ornament for domestic use → base metal articles.",
+    "ruling_date": "2020-08-25",
+    "search_text": "Brass dokra figurine for table display, lost-wax cast\nbrass dokra figurine for table display, lost-wax cast\n8306\nBase metal small statuette / ornament for domestic use → base metal articles."
+  },
+  {
+    "ruling_id": "SYN/AAR/2020/00086",
+    "product_description": "Lac bangles set fashion jewellery non-precious metal",
+    "product_description_clean": "lac bangles set fashion jewellery non-precious metal",
+    "hs_code_ruled": "7117",
+    "ruling_reasoning": "Imitation jewellery of lac/resin, not precious metal Ch.71 fine jewellery.",
+    "ruling_date": "2020-09-01",
+    "search_text": "Lac bangles set fashion jewellery non-precious metal\nlac bangles set fashion jewellery non-precious metal\n7117\nImitation jewellery of lac/resin, not precious metal Ch.71 fine jewellery."
+  },
+  {
+    "ruling_id": "SYN/AAR/2020/00087",
+    "product_description": "Coir tufted doormat with rubber backing",
+    "product_description_clean": "coir tufted doormat with rubber backing",
+    "hs_code_ruled": "5703",
+    "ruling_reasoning": "Tufted textile floor covering of coconut coir → carpets chapter 57.",
+    "ruling_date": "2020-09-08",
+    "search_text": "Coir tufted doormat with rubber backing\ncoir tufted doormat with rubber backing\n5703\nTufted textile floor covering of coconut coir → carpets chapter 57."
+  },
+  {
+    "ruling_id": "SYN/AAR/2020/00088",
+    "product_description": "Blue pottery decorative tile handicraft",
+    "product_description_clean": "blue pottery decorative tile handicraft",
+    "hs_code_ruled": "6907",
+    "ruling_reasoning": "Ceramic finishing article for interior wall/floor ornamentation.",
+    "ruling_date": "2020-09-15",
+    "search_text": "Blue pottery decorative tile handicraft\nblue pottery decorative tile handicraft\n6907\nCeramic finishing article for interior wall/floor ornamentation."
+  },
+  {
+    "ruling_id": "SYN/AAR/2020/00089",
+    "product_description": "Sheesham wood carved jewellery box with lining",
+    "product_description_clean": "sheesham wood carved jewellery box with lining",
+    "hs_code_ruled": "4420",
+    "ruling_reasoning": "Wooden small casket / jewellery box is wood marquetry/inlaid boxes and similar.",
+    "ruling_date": "2020-09-22",
+    "search_text": "Sheesham wood carved jewellery box with lining\nsheesham wood carved jewellery box with lining\n4420\nWooden small casket / jewellery box is wood marquetry/inlaid boxes and similar."
+  },
+  {
+    "ruling_id": "SYN/AAR/2020/00090",
+    "product_description": "Ayurvedic face cream with herbal oils, cosmetic claims only",
+    "product_description_clean": "ayurvedic face cream with herbal oils, cosmetic claims only",
+    "hs_code_ruled": "3304",
+    "ruling_reasoning": "Beauty/skin care preparation presented as cosmetic → 3304 vs medicament 30.",
+    "ruling_date": "2020-09-29",
+    "search_text": "Ayurvedic face cream with herbal oils, cosmetic claims only\nayurvedic face cream with herbal oils, cosmetic claims only\n3304\nBeauty/skin care preparation presented as cosmetic → 3304 vs medicament 30."
+  },
+  {
+    "ruling_id": "SYN/AAR/2020/00091",
+    "product_description": "Darjeeling first flush green tea loose leaf, Camellia sinensis, retail pack",
+    "product_description_clean": "darjeeling first flush green tea loose leaf, camellia sinensis, retail pack",
+    "hs_code_ruled": "0902.10",
+    "ruling_reasoning": "Product is green tea (not fermented) of Camellia sinensis in small retail packing → 0902.",
+    "ruling_date": "2020-10-06",
+    "search_text": "Darjeeling first flush green tea loose leaf, Camellia sinensis, retail pack\ndarjeeling first flush green tea loose leaf, camellia sinensis, retail pack\n0902.10\nProduct is green tea (not fermented) of Camellia sinensis in small retail packing → 0902."
+  },
+  {
+    "ruling_id": "SYN/AAR/2020/00092",
+    "product_description": "Kerala organic cold-pressed virgin coconut oil 500ml for cooking",
+    "product_description_clean": "kerala organic cold-pressed virgin coconut oil 500ml for cooking",
+    "hs_code_ruled": "1513.11",
+    "ruling_reasoning": "Crude / virgin coconut oil for edible use is fixed vegetable oil of coconut → 1513, not essential oil 3301.",
+    "ruling_date": "2020-10-13",
+    "search_text": "Kerala organic cold-pressed virgin coconut oil 500ml for cooking\nkerala organic cold-pressed virgin coconut oil 500ml for cooking\n1513.11\nCrude / virgin coconut oil for edible use is fixed vegetable oil of coconut → 1513, not essential oil 3301."
+  },
+  {
+    "ruling_id": "SYN/AAR/2020/00093",
+    "product_description": "Handwoven pure cotton kurta fabric piece goods, not stitched garment",
+    "product_description_clean": "handwoven pure cotton kurta fabric piece goods, not stitched garment",
+    "hs_code_ruled": "5208",
+    "ruling_reasoning": "Woven cotton fabric in piece → Chapter 52, not made-up garment Ch.62.",
+    "ruling_date": "2020-10-20",
+    "search_text": "Handwoven pure cotton kurta fabric piece goods, not stitched garment\nhandwoven pure cotton kurta fabric piece goods, not stitched garment\n5208\nWoven cotton fabric in piece → Chapter 52, not made-up garment Ch.62."
+  },
+  {
+    "ruling_id": "SYN/AAR/2020/00094",
+    "product_description": "Handloom Kanjivaram silk saree with zari border, unstitched",
+    "product_description_clean": "handloom kanjivaram silk saree with zari border, unstitched",
+    "hs_code_ruled": "5007",
+    "ruling_reasoning": "Silk woven fabric saree length unstitched classified as silk fabric/not garment.",
+    "ruling_date": "2020-10-27",
+    "search_text": "Handloom Kanjivaram silk saree with zari border, unstitched\nhandloom kanjivaram silk saree with zari border, unstitched\n5007\nSilk woven fabric saree length unstitched classified as silk fabric/not garment."
+  },
+  {
+    "ruling_id": "SYN/AAR/2020/00095",
+    "product_description": "Brass dokra figurine for table display, lost-wax cast",
+    "product_description_clean": "brass dokra figurine for table display, lost-wax cast",
+    "hs_code_ruled": "8306",
+    "ruling_reasoning": "Base metal small statuette / ornament for domestic use → base metal articles.",
+    "ruling_date": "2020-11-03",
+    "search_text": "Brass dokra figurine for table display, lost-wax cast\nbrass dokra figurine for table display, lost-wax cast\n8306\nBase metal small statuette / ornament for domestic use → base metal articles."
+  },
+  {
+    "ruling_id": "SYN/AAR/2020/00096",
+    "product_description": "Lac bangles set fashion jewellery non-precious metal",
+    "product_description_clean": "lac bangles set fashion jewellery non-precious metal",
+    "hs_code_ruled": "7117",
+    "ruling_reasoning": "Imitation jewellery of lac/resin, not precious metal Ch.71 fine jewellery.",
+    "ruling_date": "2020-11-10",
+    "search_text": "Lac bangles set fashion jewellery non-precious metal\nlac bangles set fashion jewellery non-precious metal\n7117\nImitation jewellery of lac/resin, not precious metal Ch.71 fine jewellery."
+  },
+  {
+    "ruling_id": "SYN/AAR/2020/00097",
+    "product_description": "Coir tufted doormat with rubber backing",
+    "product_description_clean": "coir tufted doormat with rubber backing",
+    "hs_code_ruled": "5703",
+    "ruling_reasoning": "Tufted textile floor covering of coconut coir → carpets chapter 57.",
+    "ruling_date": "2020-11-17",
+    "search_text": "Coir tufted doormat with rubber backing\ncoir tufted doormat with rubber backing\n5703\nTufted textile floor covering of coconut coir → carpets chapter 57."
+  },
+  {
+    "ruling_id": "SYN/AAR/2020/00098",
+    "product_description": "Blue pottery decorative tile handicraft",
+    "product_description_clean": "blue pottery decorative tile handicraft",
+    "hs_code_ruled": "6907",
+    "ruling_reasoning": "Ceramic finishing article for interior wall/floor ornamentation.",
+    "ruling_date": "2020-11-24",
+    "search_text": "Blue pottery decorative tile handicraft\nblue pottery decorative tile handicraft\n6907\nCeramic finishing article for interior wall/floor ornamentation."
+  },
+  {
+    "ruling_id": "SYN/AAR/2020/00099",
+    "product_description": "Sheesham wood carved jewellery box with lining",
+    "product_description_clean": "sheesham wood carved jewellery box with lining",
+    "hs_code_ruled": "4420",
+    "ruling_reasoning": "Wooden small casket / jewellery box is wood marquetry/inlaid boxes and similar.",
+    "ruling_date": "2020-12-01",
+    "search_text": "Sheesham wood carved jewellery box with lining\nsheesham wood carved jewellery box with lining\n4420\nWooden small casket / jewellery box is wood marquetry/inlaid boxes and similar."
+  },
+  {
+    "ruling_id": "SYN/AAR/2020/00100",
+    "product_description": "Ayurvedic face cream with herbal oils, cosmetic claims only",
+    "product_description_clean": "ayurvedic face cream with herbal oils, cosmetic claims only",
+    "hs_code_ruled": "3304",
+    "ruling_reasoning": "Beauty/skin care preparation presented as cosmetic → 3304 vs medicament 30.",
+    "ruling_date": "2020-12-08",
+    "search_text": "Ayurvedic face cream with herbal oils, cosmetic claims only\nayurvedic face cream with herbal oils, cosmetic claims only\n3304\nBeauty/skin care preparation presented as cosmetic → 3304 vs medicament 30."
+  },
+  {
+    "ruling_id": "SYN/AAR/2020/00101",
+    "product_description": "Darjeeling first flush green tea loose leaf, Camellia sinensis, retail pack",
+    "product_description_clean": "darjeeling first flush green tea loose leaf, camellia sinensis, retail pack",
+    "hs_code_ruled": "0902.10",
+    "ruling_reasoning": "Product is green tea (not fermented) of Camellia sinensis in small retail packing → 0902.",
+    "ruling_date": "2020-12-15",
+    "search_text": "Darjeeling first flush green tea loose leaf, Camellia sinensis, retail pack\ndarjeeling first flush green tea loose leaf, camellia sinensis, retail pack\n0902.10\nProduct is green tea (not fermented) of Camellia sinensis in small retail packing → 0902."
+  },
+  {
+    "ruling_id": "SYN/AAR/2020/00102",
+    "product_description": "Kerala organic cold-pressed virgin coconut oil 500ml for cooking",
+    "product_description_clean": "kerala organic cold-pressed virgin coconut oil 500ml for cooking",
+    "hs_code_ruled": "1513.11",
+    "ruling_reasoning": "Crude / virgin coconut oil for edible use is fixed vegetable oil of coconut → 1513, not essential oil 3301.",
+    "ruling_date": "2020-12-22",
+    "search_text": "Kerala organic cold-pressed virgin coconut oil 500ml for cooking\nkerala organic cold-pressed virgin coconut oil 500ml for cooking\n1513.11\nCrude / virgin coconut oil for edible use is fixed vegetable oil of coconut → 1513, not essential oil 3301."
+  },
+  {
+    "ruling_id": "SYN/AAR/2020/00103",
+    "product_description": "Handwoven pure cotton kurta fabric piece goods, not stitched garment",
+    "product_description_clean": "handwoven pure cotton kurta fabric piece goods, not stitched garment",
+    "hs_code_ruled": "5208",
+    "ruling_reasoning": "Woven cotton fabric in piece → Chapter 52, not made-up garment Ch.62.",
+    "ruling_date": "2020-12-29",
+    "search_text": "Handwoven pure cotton kurta fabric piece goods, not stitched garment\nhandwoven pure cotton kurta fabric piece goods, not stitched garment\n5208\nWoven cotton fabric in piece → Chapter 52, not made-up garment Ch.62."
+  },
+  {
+    "ruling_id": "SYN/AAR/2021/00104",
+    "product_description": "Handloom Kanjivaram silk saree with zari border, unstitched",
+    "product_description_clean": "handloom kanjivaram silk saree with zari border, unstitched",
+    "hs_code_ruled": "5007",
+    "ruling_reasoning": "Silk woven fabric saree length unstitched classified as silk fabric/not garment.",
+    "ruling_date": "2021-01-05",
+    "search_text": "Handloom Kanjivaram silk saree with zari border, unstitched\nhandloom kanjivaram silk saree with zari border, unstitched\n5007\nSilk woven fabric saree length unstitched classified as silk fabric/not garment."
+  },
+  {
+    "ruling_id": "SYN/AAR/2021/00105",
+    "product_description": "Brass dokra figurine for table display, lost-wax cast",
+    "product_description_clean": "brass dokra figurine for table display, lost-wax cast",
+    "hs_code_ruled": "8306",
+    "ruling_reasoning": "Base metal small statuette / ornament for domestic use → base metal articles.",
+    "ruling_date": "2021-01-12",
+    "search_text": "Brass dokra figurine for table display, lost-wax cast\nbrass dokra figurine for table display, lost-wax cast\n8306\nBase metal small statuette / ornament for domestic use → base metal articles."
+  },
+  {
+    "ruling_id": "SYN/AAR/2021/00106",
+    "product_description": "Lac bangles set fashion jewellery non-precious metal",
+    "product_description_clean": "lac bangles set fashion jewellery non-precious metal",
+    "hs_code_ruled": "7117",
+    "ruling_reasoning": "Imitation jewellery of lac/resin, not precious metal Ch.71 fine jewellery.",
+    "ruling_date": "2021-01-19",
+    "search_text": "Lac bangles set fashion jewellery non-precious metal\nlac bangles set fashion jewellery non-precious metal\n7117\nImitation jewellery of lac/resin, not precious metal Ch.71 fine jewellery."
+  },
+  {
+    "ruling_id": "SYN/AAR/2021/00107",
+    "product_description": "Coir tufted doormat with rubber backing",
+    "product_description_clean": "coir tufted doormat with rubber backing",
+    "hs_code_ruled": "5703",
+    "ruling_reasoning": "Tufted textile floor covering of coconut coir → carpets chapter 57.",
+    "ruling_date": "2021-01-26",
+    "search_text": "Coir tufted doormat with rubber backing\ncoir tufted doormat with rubber backing\n5703\nTufted textile floor covering of coconut coir → carpets chapter 57."
+  },
+  {
+    "ruling_id": "SYN/AAR/2021/00108",
+    "product_description": "Blue pottery decorative tile handicraft",
+    "product_description_clean": "blue pottery decorative tile handicraft",
+    "hs_code_ruled": "6907",
+    "ruling_reasoning": "Ceramic finishing article for interior wall/floor ornamentation.",
+    "ruling_date": "2021-02-02",
+    "search_text": "Blue pottery decorative tile handicraft\nblue pottery decorative tile handicraft\n6907\nCeramic finishing article for interior wall/floor ornamentation."
+  },
+  {
+    "ruling_id": "SYN/AAR/2021/00109",
+    "product_description": "Sheesham wood carved jewellery box with lining",
+    "product_description_clean": "sheesham wood carved jewellery box with lining",
+    "hs_code_ruled": "4420",
+    "ruling_reasoning": "Wooden small casket / jewellery box is wood marquetry/inlaid boxes and similar.",
+    "ruling_date": "2021-02-09",
+    "search_text": "Sheesham wood carved jewellery box with lining\nsheesham wood carved jewellery box with lining\n4420\nWooden small casket / jewellery box is wood marquetry/inlaid boxes and similar."
+  },
+  {
+    "ruling_id": "SYN/AAR/2021/00110",
+    "product_description": "Ayurvedic face cream with herbal oils, cosmetic claims only",
+    "product_description_clean": "ayurvedic face cream with herbal oils, cosmetic claims only",
+    "hs_code_ruled": "3304",
+    "ruling_reasoning": "Beauty/skin care preparation presented as cosmetic → 3304 vs medicament 30.",
+    "ruling_date": "2021-02-16",
+    "search_text": "Ayurvedic face cream with herbal oils, cosmetic claims only\nayurvedic face cream with herbal oils, cosmetic claims only\n3304\nBeauty/skin care preparation presented as cosmetic → 3304 vs medicament 30."
+  },
+  {
+    "ruling_id": "SYN/AAR/2021/00111",
+    "product_description": "Darjeeling first flush green tea loose leaf, Camellia sinensis, retail pack",
+    "product_description_clean": "darjeeling first flush green tea loose leaf, camellia sinensis, retail pack",
+    "hs_code_ruled": "0902.10",
+    "ruling_reasoning": "Product is green tea (not fermented) of Camellia sinensis in small retail packing → 0902.",
+    "ruling_date": "2021-02-23",
+    "search_text": "Darjeeling first flush green tea loose leaf, Camellia sinensis, retail pack\ndarjeeling first flush green tea loose leaf, camellia sinensis, retail pack\n0902.10\nProduct is green tea (not fermented) of Camellia sinensis in small retail packing → 0902."
+  },
+  {
+    "ruling_id": "SYN/AAR/2021/00112",
+    "product_description": "Kerala organic cold-pressed virgin coconut oil 500ml for cooking",
+    "product_description_clean": "kerala organic cold-pressed virgin coconut oil 500ml for cooking",
+    "hs_code_ruled": "1513.11",
+    "ruling_reasoning": "Crude / virgin coconut oil for edible use is fixed vegetable oil of coconut → 1513, not essential oil 3301.",
+    "ruling_date": "2021-03-02",
+    "search_text": "Kerala organic cold-pressed virgin coconut oil 500ml for cooking\nkerala organic cold-pressed virgin coconut oil 500ml for cooking\n1513.11\nCrude / virgin coconut oil for edible use is fixed vegetable oil of coconut → 1513, not essential oil 3301."
+  },
+  {
+    "ruling_id": "SYN/AAR/2021/00113",
+    "product_description": "Handwoven pure cotton kurta fabric piece goods, not stitched garment",
+    "product_description_clean": "handwoven pure cotton kurta fabric piece goods, not stitched garment",
+    "hs_code_ruled": "5208",
+    "ruling_reasoning": "Woven cotton fabric in piece → Chapter 52, not made-up garment Ch.62.",
+    "ruling_date": "2021-03-09",
+    "search_text": "Handwoven pure cotton kurta fabric piece goods, not stitched garment\nhandwoven pure cotton kurta fabric piece goods, not stitched garment\n5208\nWoven cotton fabric in piece → Chapter 52, not made-up garment Ch.62."
+  },
+  {
+    "ruling_id": "SYN/AAR/2021/00114",
+    "product_description": "Handloom Kanjivaram silk saree with zari border, unstitched",
+    "product_description_clean": "handloom kanjivaram silk saree with zari border, unstitched",
+    "hs_code_ruled": "5007",
+    "ruling_reasoning": "Silk woven fabric saree length unstitched classified as silk fabric/not garment.",
+    "ruling_date": "2021-03-16",
+    "search_text": "Handloom Kanjivaram silk saree with zari border, unstitched\nhandloom kanjivaram silk saree with zari border, unstitched\n5007\nSilk woven fabric saree length unstitched classified as silk fabric/not garment."
+  },
+  {
+    "ruling_id": "SYN/AAR/2021/00115",
+    "product_description": "Brass dokra figurine for table display, lost-wax cast",
+    "product_description_clean": "brass dokra figurine for table display, lost-wax cast",
+    "hs_code_ruled": "8306",
+    "ruling_reasoning": "Base metal small statuette / ornament for domestic use → base metal articles.",
+    "ruling_date": "2021-03-23",
+    "search_text": "Brass dokra figurine for table display, lost-wax cast\nbrass dokra figurine for table display, lost-wax cast\n8306\nBase metal small statuette / ornament for domestic use → base metal articles."
+  },
+  {
+    "ruling_id": "SYN/AAR/2021/00116",
+    "product_description": "Lac bangles set fashion jewellery non-precious metal",
+    "product_description_clean": "lac bangles set fashion jewellery non-precious metal",
+    "hs_code_ruled": "7117",
+    "ruling_reasoning": "Imitation jewellery of lac/resin, not precious metal Ch.71 fine jewellery.",
+    "ruling_date": "2021-03-30",
+    "search_text": "Lac bangles set fashion jewellery non-precious metal\nlac bangles set fashion jewellery non-precious metal\n7117\nImitation jewellery of lac/resin, not precious metal Ch.71 fine jewellery."
+  },
+  {
+    "ruling_id": "SYN/AAR/2021/00117",
+    "product_description": "Coir tufted doormat with rubber backing",
+    "product_description_clean": "coir tufted doormat with rubber backing",
+    "hs_code_ruled": "5703",
+    "ruling_reasoning": "Tufted textile floor covering of coconut coir → carpets chapter 57.",
+    "ruling_date": "2021-04-06",
+    "search_text": "Coir tufted doormat with rubber backing\ncoir tufted doormat with rubber backing\n5703\nTufted textile floor covering of coconut coir → carpets chapter 57."
+  },
+  {
+    "ruling_id": "SYN/AAR/2021/00118",
+    "product_description": "Blue pottery decorative tile handicraft",
+    "product_description_clean": "blue pottery decorative tile handicraft",
+    "hs_code_ruled": "6907",
+    "ruling_reasoning": "Ceramic finishing article for interior wall/floor ornamentation.",
+    "ruling_date": "2021-04-13",
+    "search_text": "Blue pottery decorative tile handicraft\nblue pottery decorative tile handicraft\n6907\nCeramic finishing article for interior wall/floor ornamentation."
+  },
+  {
+    "ruling_id": "SYN/AAR/2021/00119",
+    "product_description": "Sheesham wood carved jewellery box with lining",
+    "product_description_clean": "sheesham wood carved jewellery box with lining",
+    "hs_code_ruled": "4420",
+    "ruling_reasoning": "Wooden small casket / jewellery box is wood marquetry/inlaid boxes and similar.",
+    "ruling_date": "2021-04-20",
+    "search_text": "Sheesham wood carved jewellery box with lining\nsheesham wood carved jewellery box with lining\n4420\nWooden small casket / jewellery box is wood marquetry/inlaid boxes and similar."
+  },
+  {
+    "ruling_id": "SYN/AAR/2021/00120",
+    "product_description": "Ayurvedic face cream with herbal oils, cosmetic claims only",
+    "product_description_clean": "ayurvedic face cream with herbal oils, cosmetic claims only",
+    "hs_code_ruled": "3304",
+    "ruling_reasoning": "Beauty/skin care preparation presented as cosmetic → 3304 vs medicament 30.",
+    "ruling_date": "2021-04-27",
+    "search_text": "Ayurvedic face cream with herbal oils, cosmetic claims only\nayurvedic face cream with herbal oils, cosmetic claims only\n3304\nBeauty/skin care preparation presented as cosmetic → 3304 vs medicament 30."
+  },
+  {
+    "ruling_id": "SYN/AAR/2021/00121",
+    "product_description": "Darjeeling first flush green tea loose leaf, Camellia sinensis, retail pack",
+    "product_description_clean": "darjeeling first flush green tea loose leaf, camellia sinensis, retail pack",
+    "hs_code_ruled": "0902.10",
+    "ruling_reasoning": "Product is green tea (not fermented) of Camellia sinensis in small retail packing → 0902.",
+    "ruling_date": "2021-05-04",
+    "search_text": "Darjeeling first flush green tea loose leaf, Camellia sinensis, retail pack\ndarjeeling first flush green tea loose leaf, camellia sinensis, retail pack\n0902.10\nProduct is green tea (not fermented) of Camellia sinensis in small retail packing → 0902."
+  },
+  {
+    "ruling_id": "SYN/AAR/2021/00122",
+    "product_description": "Kerala organic cold-pressed virgin coconut oil 500ml for cooking",
+    "product_description_clean": "kerala organic cold-pressed virgin coconut oil 500ml for cooking",
+    "hs_code_ruled": "1513.11",
+    "ruling_reasoning": "Crude / virgin coconut oil for edible use is fixed vegetable oil of coconut → 1513, not essential oil 3301.",
+    "ruling_date": "2021-05-11",
+    "search_text": "Kerala organic cold-pressed virgin coconut oil 500ml for cooking\nkerala organic cold-pressed virgin coconut oil 500ml for cooking\n1513.11\nCrude / virgin coconut oil for edible use is fixed vegetable oil of coconut → 1513, not essential oil 3301."
+  },
+  {
+    "ruling_id": "SYN/AAR/2021/00123",
+    "product_description": "Handwoven pure cotton kurta fabric piece goods, not stitched garment",
+    "product_description_clean": "handwoven pure cotton kurta fabric piece goods, not stitched garment",
+    "hs_code_ruled": "5208",
+    "ruling_reasoning": "Woven cotton fabric in piece → Chapter 52, not made-up garment Ch.62.",
+    "ruling_date": "2021-05-18",
+    "search_text": "Handwoven pure cotton kurta fabric piece goods, not stitched garment\nhandwoven pure cotton kurta fabric piece goods, not stitched garment\n5208\nWoven cotton fabric in piece → Chapter 52, not made-up garment Ch.62."
+  },
+  {
+    "ruling_id": "SYN/AAR/2021/00124",
+    "product_description": "Handloom Kanjivaram silk saree with zari border, unstitched",
+    "product_description_clean": "handloom kanjivaram silk saree with zari border, unstitched",
+    "hs_code_ruled": "5007",
+    "ruling_reasoning": "Silk woven fabric saree length unstitched classified as silk fabric/not garment.",
+    "ruling_date": "2021-05-25",
+    "search_text": "Handloom Kanjivaram silk saree with zari border, unstitched\nhandloom kanjivaram silk saree with zari border, unstitched\n5007\nSilk woven fabric saree length unstitched classified as silk fabric/not garment."
+  },
+  {
+    "ruling_id": "SYN/AAR/2021/00125",
+    "product_description": "Brass dokra figurine for table display, lost-wax cast",
+    "product_description_clean": "brass dokra figurine for table display, lost-wax cast",
+    "hs_code_ruled": "8306",
+    "ruling_reasoning": "Base metal small statuette / ornament for domestic use → base metal articles.",
+    "ruling_date": "2021-06-01",
+    "search_text": "Brass dokra figurine for table display, lost-wax cast\nbrass dokra figurine for table display, lost-wax cast\n8306\nBase metal small statuette / ornament for domestic use → base metal articles."
+  },
+  {
+    "ruling_id": "SYN/AAR/2021/00126",
+    "product_description": "Lac bangles set fashion jewellery non-precious metal",
+    "product_description_clean": "lac bangles set fashion jewellery non-precious metal",
+    "hs_code_ruled": "7117",
+    "ruling_reasoning": "Imitation jewellery of lac/resin, not precious metal Ch.71 fine jewellery.",
+    "ruling_date": "2021-06-08",
+    "search_text": "Lac bangles set fashion jewellery non-precious metal\nlac bangles set fashion jewellery non-precious metal\n7117\nImitation jewellery of lac/resin, not precious metal Ch.71 fine jewellery."
+  },
+  {
+    "ruling_id": "SYN/AAR/2021/00127",
+    "product_description": "Coir tufted doormat with rubber backing",
+    "product_description_clean": "coir tufted doormat with rubber backing",
+    "hs_code_ruled": "5703",
+    "ruling_reasoning": "Tufted textile floor covering of coconut coir → carpets chapter 57.",
+    "ruling_date": "2021-06-15",
+    "search_text": "Coir tufted doormat with rubber backing\ncoir tufted doormat with rubber backing\n5703\nTufted textile floor covering of coconut coir → carpets chapter 57."
+  },
+  {
+    "ruling_id": "SYN/AAR/2021/00128",
+    "product_description": "Blue pottery decorative tile handicraft",
+    "product_description_clean": "blue pottery decorative tile handicraft",
+    "hs_code_ruled": "6907",
+    "ruling_reasoning": "Ceramic finishing article for interior wall/floor ornamentation.",
+    "ruling_date": "2021-06-22",
+    "search_text": "Blue pottery decorative tile handicraft\nblue pottery decorative tile handicraft\n6907\nCeramic finishing article for interior wall/floor ornamentation."
+  },
+  {
+    "ruling_id": "SYN/AAR/2021/00129",
+    "product_description": "Sheesham wood carved jewellery box with lining",
+    "product_description_clean": "sheesham wood carved jewellery box with lining",
+    "hs_code_ruled": "4420",
+    "ruling_reasoning": "Wooden small casket / jewellery box is wood marquetry/inlaid boxes and similar.",
+    "ruling_date": "2021-06-29",
+    "search_text": "Sheesham wood carved jewellery box with lining\nsheesham wood carved jewellery box with lining\n4420\nWooden small casket / jewellery box is wood marquetry/inlaid boxes and similar."
+  },
+  {
+    "ruling_id": "SYN/AAR/2021/00130",
+    "product_description": "Ayurvedic face cream with herbal oils, cosmetic claims only",
+    "product_description_clean": "ayurvedic face cream with herbal oils, cosmetic claims only",
+    "hs_code_ruled": "3304",
+    "ruling_reasoning": "Beauty/skin care preparation presented as cosmetic → 3304 vs medicament 30.",
+    "ruling_date": "2021-07-06",
+    "search_text": "Ayurvedic face cream with herbal oils, cosmetic claims only\nayurvedic face cream with herbal oils, cosmetic claims only\n3304\nBeauty/skin care preparation presented as cosmetic → 3304 vs medicament 30."
+  },
+  {
+    "ruling_id": "SYN/AAR/2021/00131",
+    "product_description": "Darjeeling first flush green tea loose leaf, Camellia sinensis, retail pack",
+    "product_description_clean": "darjeeling first flush green tea loose leaf, camellia sinensis, retail pack",
+    "hs_code_ruled": "0902.10",
+    "ruling_reasoning": "Product is green tea (not fermented) of Camellia sinensis in small retail packing → 0902.",
+    "ruling_date": "2021-07-13",
+    "search_text": "Darjeeling first flush green tea loose leaf, Camellia sinensis, retail pack\ndarjeeling first flush green tea loose leaf, camellia sinensis, retail pack\n0902.10\nProduct is green tea (not fermented) of Camellia sinensis in small retail packing → 0902."
+  },
+  {
+    "ruling_id": "SYN/AAR/2021/00132",
+    "product_description": "Kerala organic cold-pressed virgin coconut oil 500ml for cooking",
+    "product_description_clean": "kerala organic cold-pressed virgin coconut oil 500ml for cooking",
+    "hs_code_ruled": "1513.11",
+    "ruling_reasoning": "Crude / virgin coconut oil for edible use is fixed vegetable oil of coconut → 1513, not essential oil 3301.",
+    "ruling_date": "2021-07-20",
+    "search_text": "Kerala organic cold-pressed virgin coconut oil 500ml for cooking\nkerala organic cold-pressed virgin coconut oil 500ml for cooking\n1513.11\nCrude / virgin coconut oil for edible use is fixed vegetable oil of coconut → 1513, not essential oil 3301."
+  },
+  {
+    "ruling_id": "SYN/AAR/2021/00133",
+    "product_description": "Handwoven pure cotton kurta fabric piece goods, not stitched garment",
+    "product_description_clean": "handwoven pure cotton kurta fabric piece goods, not stitched garment",
+    "hs_code_ruled": "5208",
+    "ruling_reasoning": "Woven cotton fabric in piece → Chapter 52, not made-up garment Ch.62.",
+    "ruling_date": "2021-07-27",
+    "search_text": "Handwoven pure cotton kurta fabric piece goods, not stitched garment\nhandwoven pure cotton kurta fabric piece goods, not stitched garment\n5208\nWoven cotton fabric in piece → Chapter 52, not made-up garment Ch.62."
+  },
+  {
+    "ruling_id": "SYN/AAR/2021/00134",
+    "product_description": "Handloom Kanjivaram silk saree with zari border, unstitched",
+    "product_description_clean": "handloom kanjivaram silk saree with zari border, unstitched",
+    "hs_code_ruled": "5007",
+    "ruling_reasoning": "Silk woven fabric saree length unstitched classified as silk fabric/not garment.",
+    "ruling_date": "2021-08-03",
+    "search_text": "Handloom Kanjivaram silk saree with zari border, unstitched\nhandloom kanjivaram silk saree with zari border, unstitched\n5007\nSilk woven fabric saree length unstitched classified as silk fabric/not garment."
+  },
+  {
+    "ruling_id": "SYN/AAR/2021/00135",
+    "product_description": "Brass dokra figurine for table display, lost-wax cast",
+    "product_description_clean": "brass dokra figurine for table display, lost-wax cast",
+    "hs_code_ruled": "8306",
+    "ruling_reasoning": "Base metal small statuette / ornament for domestic use → base metal articles.",
+    "ruling_date": "2021-08-10",
+    "search_text": "Brass dokra figurine for table display, lost-wax cast\nbrass dokra figurine for table display, lost-wax cast\n8306\nBase metal small statuette / ornament for domestic use → base metal articles."
+  },
+  {
+    "ruling_id": "SYN/AAR/2021/00136",
+    "product_description": "Lac bangles set fashion jewellery non-precious metal",
+    "product_description_clean": "lac bangles set fashion jewellery non-precious metal",
+    "hs_code_ruled": "7117",
+    "ruling_reasoning": "Imitation jewellery of lac/resin, not precious metal Ch.71 fine jewellery.",
+    "ruling_date": "2021-08-17",
+    "search_text": "Lac bangles set fashion jewellery non-precious metal\nlac bangles set fashion jewellery non-precious metal\n7117\nImitation jewellery of lac/resin, not precious metal Ch.71 fine jewellery."
+  },
+  {
+    "ruling_id": "SYN/AAR/2021/00137",
+    "product_description": "Coir tufted doormat with rubber backing",
+    "product_description_clean": "coir tufted doormat with rubber backing",
+    "hs_code_ruled": "5703",
+    "ruling_reasoning": "Tufted textile floor covering of coconut coir → carpets chapter 57.",
+    "ruling_date": "2021-08-24",
+    "search_text": "Coir tufted doormat with rubber backing\ncoir tufted doormat with rubber backing\n5703\nTufted textile floor covering of coconut coir → carpets chapter 57."
+  },
+  {
+    "ruling_id": "SYN/AAR/2021/00138",
+    "product_description": "Blue pottery decorative tile handicraft",
+    "product_description_clean": "blue pottery decorative tile handicraft",
+    "hs_code_ruled": "6907",
+    "ruling_reasoning": "Ceramic finishing article for interior wall/floor ornamentation.",
+    "ruling_date": "2021-08-31",
+    "search_text": "Blue pottery decorative tile handicraft\nblue pottery decorative tile handicraft\n6907\nCeramic finishing article for interior wall/floor ornamentation."
+  },
+  {
+    "ruling_id": "SYN/AAR/2021/00139",
+    "product_description": "Sheesham wood carved jewellery box with lining",
+    "product_description_clean": "sheesham wood carved jewellery box with lining",
+    "hs_code_ruled": "4420",
+    "ruling_reasoning": "Wooden small casket / jewellery box is wood marquetry/inlaid boxes and similar.",
+    "ruling_date": "2021-09-07",
+    "search_text": "Sheesham wood carved jewellery box with lining\nsheesham wood carved jewellery box with lining\n4420\nWooden small casket / jewellery box is wood marquetry/inlaid boxes and similar."
+  },
+  {
+    "ruling_id": "SYN/AAR/2021/00140",
+    "product_description": "Ayurvedic face cream with herbal oils, cosmetic claims only",
+    "product_description_clean": "ayurvedic face cream with herbal oils, cosmetic claims only",
+    "hs_code_ruled": "3304",
+    "ruling_reasoning": "Beauty/skin care preparation presented as cosmetic → 3304 vs medicament 30.",
+    "ruling_date": "2021-09-14",
+    "search_text": "Ayurvedic face cream with herbal oils, cosmetic claims only\nayurvedic face cream with herbal oils, cosmetic claims only\n3304\nBeauty/skin care preparation presented as cosmetic → 3304 vs medicament 30."
+  },
+  {
+    "ruling_id": "SYN/AAR/2021/00141",
+    "product_description": "Darjeeling first flush green tea loose leaf, Camellia sinensis, retail pack",
+    "product_description_clean": "darjeeling first flush green tea loose leaf, camellia sinensis, retail pack",
+    "hs_code_ruled": "0902.10",
+    "ruling_reasoning": "Product is green tea (not fermented) of Camellia sinensis in small retail packing → 0902.",
+    "ruling_date": "2021-09-21",
+    "search_text": "Darjeeling first flush green tea loose leaf, Camellia sinensis, retail pack\ndarjeeling first flush green tea loose leaf, camellia sinensis, retail pack\n0902.10\nProduct is green tea (not fermented) of Camellia sinensis in small retail packing → 0902."
+  },
+  {
+    "ruling_id": "SYN/AAR/2021/00142",
+    "product_description": "Kerala organic cold-pressed virgin coconut oil 500ml for cooking",
+    "product_description_clean": "kerala organic cold-pressed virgin coconut oil 500ml for cooking",
+    "hs_code_ruled": "1513.11",
+    "ruling_reasoning": "Crude / virgin coconut oil for edible use is fixed vegetable oil of coconut → 1513, not essential oil 3301.",
+    "ruling_date": "2021-09-28",
+    "search_text": "Kerala organic cold-pressed virgin coconut oil 500ml for cooking\nkerala organic cold-pressed virgin coconut oil 500ml for cooking\n1513.11\nCrude / virgin coconut oil for edible use is fixed vegetable oil of coconut → 1513, not essential oil 3301."
+  },
+  {
+    "ruling_id": "SYN/AAR/2021/00143",
+    "product_description": "Handwoven pure cotton kurta fabric piece goods, not stitched garment",
+    "product_description_clean": "handwoven pure cotton kurta fabric piece goods, not stitched garment",
+    "hs_code_ruled": "5208",
+    "ruling_reasoning": "Woven cotton fabric in piece → Chapter 52, not made-up garment Ch.62.",
+    "ruling_date": "2021-10-05",
+    "search_text": "Handwoven pure cotton kurta fabric piece goods, not stitched garment\nhandwoven pure cotton kurta fabric piece goods, not stitched garment\n5208\nWoven cotton fabric in piece → Chapter 52, not made-up garment Ch.62."
+  },
+  {
+    "ruling_id": "SYN/AAR/2021/00144",
+    "product_description": "Handloom Kanjivaram silk saree with zari border, unstitched",
+    "product_description_clean": "handloom kanjivaram silk saree with zari border, unstitched",
+    "hs_code_ruled": "5007",
+    "ruling_reasoning": "Silk woven fabric saree length unstitched classified as silk fabric/not garment.",
+    "ruling_date": "2021-10-12",
+    "search_text": "Handloom Kanjivaram silk saree with zari border, unstitched\nhandloom kanjivaram silk saree with zari border, unstitched\n5007\nSilk woven fabric saree length unstitched classified as silk fabric/not garment."
+  },
+  {
+    "ruling_id": "SYN/AAR/2021/00145",
+    "product_description": "Brass dokra figurine for table display, lost-wax cast",
+    "product_description_clean": "brass dokra figurine for table display, lost-wax cast",
+    "hs_code_ruled": "8306",
+    "ruling_reasoning": "Base metal small statuette / ornament for domestic use → base metal articles.",
+    "ruling_date": "2021-10-19",
+    "search_text": "Brass dokra figurine for table display, lost-wax cast\nbrass dokra figurine for table display, lost-wax cast\n8306\nBase metal small statuette / ornament for domestic use → base metal articles."
+  },
+  {
+    "ruling_id": "SYN/AAR/2021/00146",
+    "product_description": "Lac bangles set fashion jewellery non-precious metal",
+    "product_description_clean": "lac bangles set fashion jewellery non-precious metal",
+    "hs_code_ruled": "7117",
+    "ruling_reasoning": "Imitation jewellery of lac/resin, not precious metal Ch.71 fine jewellery.",
+    "ruling_date": "2021-10-26",
+    "search_text": "Lac bangles set fashion jewellery non-precious metal\nlac bangles set fashion jewellery non-precious metal\n7117\nImitation jewellery of lac/resin, not precious metal Ch.71 fine jewellery."
+  },
+  {
+    "ruling_id": "SYN/AAR/2021/00147",
+    "product_description": "Coir tufted doormat with rubber backing",
+    "product_description_clean": "coir tufted doormat with rubber backing",
+    "hs_code_ruled": "5703",
+    "ruling_reasoning": "Tufted textile floor covering of coconut coir → carpets chapter 57.",
+    "ruling_date": "2021-11-02",
+    "search_text": "Coir tufted doormat with rubber backing\ncoir tufted doormat with rubber backing\n5703\nTufted textile floor covering of coconut coir → carpets chapter 57."
+  },
+  {
+    "ruling_id": "SYN/AAR/2021/00148",
+    "product_description": "Blue pottery decorative tile handicraft",
+    "product_description_clean": "blue pottery decorative tile handicraft",
+    "hs_code_ruled": "6907",
+    "ruling_reasoning": "Ceramic finishing article for interior wall/floor ornamentation.",
+    "ruling_date": "2021-11-09",
+    "search_text": "Blue pottery decorative tile handicraft\nblue pottery decorative tile handicraft\n6907\nCeramic finishing article for interior wall/floor ornamentation."
+  },
+  {
+    "ruling_id": "SYN/AAR/2021/00149",
+    "product_description": "Sheesham wood carved jewellery box with lining",
+    "product_description_clean": "sheesham wood carved jewellery box with lining",
+    "hs_code_ruled": "4420",
+    "ruling_reasoning": "Wooden small casket / jewellery box is wood marquetry/inlaid boxes and similar.",
+    "ruling_date": "2021-11-16",
+    "search_text": "Sheesham wood carved jewellery box with lining\nsheesham wood carved jewellery box with lining\n4420\nWooden small casket / jewellery box is wood marquetry/inlaid boxes and similar."
+  },
+  {
+    "ruling_id": "SYN/AAR/2021/00150",
+    "product_description": "Ayurvedic face cream with herbal oils, cosmetic claims only",
+    "product_description_clean": "ayurvedic face cream with herbal oils, cosmetic claims only",
+    "hs_code_ruled": "3304",
+    "ruling_reasoning": "Beauty/skin care preparation presented as cosmetic → 3304 vs medicament 30.",
+    "ruling_date": "2021-11-23",
+    "search_text": "Ayurvedic face cream with herbal oils, cosmetic claims only\nayurvedic face cream with herbal oils, cosmetic claims only\n3304\nBeauty/skin care preparation presented as cosmetic → 3304 vs medicament 30."
+  },
+  {
+    "ruling_id": "SYN/AAR/2021/00151",
+    "product_description": "Darjeeling first flush green tea loose leaf, Camellia sinensis, retail pack",
+    "product_description_clean": "darjeeling first flush green tea loose leaf, camellia sinensis, retail pack",
+    "hs_code_ruled": "0902.10",
+    "ruling_reasoning": "Product is green tea (not fermented) of Camellia sinensis in small retail packing → 0902.",
+    "ruling_date": "2021-11-30",
+    "search_text": "Darjeeling first flush green tea loose leaf, Camellia sinensis, retail pack\ndarjeeling first flush green tea loose leaf, camellia sinensis, retail pack\n0902.10\nProduct is green tea (not fermented) of Camellia sinensis in small retail packing → 0902."
+  },
+  {
+    "ruling_id": "SYN/AAR/2021/00152",
+    "product_description": "Kerala organic cold-pressed virgin coconut oil 500ml for cooking",
+    "product_description_clean": "kerala organic cold-pressed virgin coconut oil 500ml for cooking",
+    "hs_code_ruled": "1513.11",
+    "ruling_reasoning": "Crude / virgin coconut oil for edible use is fixed vegetable oil of coconut → 1513, not essential oil 3301.",
+    "ruling_date": "2021-12-07",
+    "search_text": "Kerala organic cold-pressed virgin coconut oil 500ml for cooking\nkerala organic cold-pressed virgin coconut oil 500ml for cooking\n1513.11\nCrude / virgin coconut oil for edible use is fixed vegetable oil of coconut → 1513, not essential oil 3301."
+  },
+  {
+    "ruling_id": "SYN/AAR/2021/00153",
+    "product_description": "Handwoven pure cotton kurta fabric piece goods, not stitched garment",
+    "product_description_clean": "handwoven pure cotton kurta fabric piece goods, not stitched garment",
+    "hs_code_ruled": "5208",
+    "ruling_reasoning": "Woven cotton fabric in piece → Chapter 52, not made-up garment Ch.62.",
+    "ruling_date": "2021-12-14",
+    "search_text": "Handwoven pure cotton kurta fabric piece goods, not stitched garment\nhandwoven pure cotton kurta fabric piece goods, not stitched garment\n5208\nWoven cotton fabric in piece → Chapter 52, not made-up garment Ch.62."
+  },
+  {
+    "ruling_id": "SYN/AAR/2021/00154",
+    "product_description": "Handloom Kanjivaram silk saree with zari border, unstitched",
+    "product_description_clean": "handloom kanjivaram silk saree with zari border, unstitched",
+    "hs_code_ruled": "5007",
+    "ruling_reasoning": "Silk woven fabric saree length unstitched classified as silk fabric/not garment.",
+    "ruling_date": "2021-12-21",
+    "search_text": "Handloom Kanjivaram silk saree with zari border, unstitched\nhandloom kanjivaram silk saree with zari border, unstitched\n5007\nSilk woven fabric saree length unstitched classified as silk fabric/not garment."
+  },
+  {
+    "ruling_id": "SYN/AAR/2021/00155",
+    "product_description": "Brass dokra figurine for table display, lost-wax cast",
+    "product_description_clean": "brass dokra figurine for table display, lost-wax cast",
+    "hs_code_ruled": "8306",
+    "ruling_reasoning": "Base metal small statuette / ornament for domestic use → base metal articles.",
+    "ruling_date": "2021-12-28",
+    "search_text": "Brass dokra figurine for table display, lost-wax cast\nbrass dokra figurine for table display, lost-wax cast\n8306\nBase metal small statuette / ornament for domestic use → base metal articles."
+  },
+  {
+    "ruling_id": "SYN/AAR/2022/00156",
+    "product_description": "Lac bangles set fashion jewellery non-precious metal",
+    "product_description_clean": "lac bangles set fashion jewellery non-precious metal",
+    "hs_code_ruled": "7117",
+    "ruling_reasoning": "Imitation jewellery of lac/resin, not precious metal Ch.71 fine jewellery.",
+    "ruling_date": "2022-01-04",
+    "search_text": "Lac bangles set fashion jewellery non-precious metal\nlac bangles set fashion jewellery non-precious metal\n7117\nImitation jewellery of lac/resin, not precious metal Ch.71 fine jewellery."
+  },
+  {
+    "ruling_id": "SYN/AAR/2022/00157",
+    "product_description": "Coir tufted doormat with rubber backing",
+    "product_description_clean": "coir tufted doormat with rubber backing",
+    "hs_code_ruled": "5703",
+    "ruling_reasoning": "Tufted textile floor covering of coconut coir → carpets chapter 57.",
+    "ruling_date": "2022-01-11",
+    "search_text": "Coir tufted doormat with rubber backing\ncoir tufted doormat with rubber backing\n5703\nTufted textile floor covering of coconut coir → carpets chapter 57."
+  },
+  {
+    "ruling_id": "SYN/AAR/2022/00158",
+    "product_description": "Blue pottery decorative tile handicraft",
+    "product_description_clean": "blue pottery decorative tile handicraft",
+    "hs_code_ruled": "6907",
+    "ruling_reasoning": "Ceramic finishing article for interior wall/floor ornamentation.",
+    "ruling_date": "2022-01-18",
+    "search_text": "Blue pottery decorative tile handicraft\nblue pottery decorative tile handicraft\n6907\nCeramic finishing article for interior wall/floor ornamentation."
+  },
+  {
+    "ruling_id": "SYN/AAR/2022/00159",
+    "product_description": "Sheesham wood carved jewellery box with lining",
+    "product_description_clean": "sheesham wood carved jewellery box with lining",
+    "hs_code_ruled": "4420",
+    "ruling_reasoning": "Wooden small casket / jewellery box is wood marquetry/inlaid boxes and similar.",
+    "ruling_date": "2022-01-25",
+    "search_text": "Sheesham wood carved jewellery box with lining\nsheesham wood carved jewellery box with lining\n4420\nWooden small casket / jewellery box is wood marquetry/inlaid boxes and similar."
+  },
+  {
+    "ruling_id": "SYN/AAR/2022/00160",
+    "product_description": "Ayurvedic face cream with herbal oils, cosmetic claims only",
+    "product_description_clean": "ayurvedic face cream with herbal oils, cosmetic claims only",
+    "hs_code_ruled": "3304",
+    "ruling_reasoning": "Beauty/skin care preparation presented as cosmetic → 3304 vs medicament 30.",
+    "ruling_date": "2022-02-01",
+    "search_text": "Ayurvedic face cream with herbal oils, cosmetic claims only\nayurvedic face cream with herbal oils, cosmetic claims only\n3304\nBeauty/skin care preparation presented as cosmetic → 3304 vs medicament 30."
+  },
+  {
+    "ruling_id": "SYN/AAR/2022/00161",
+    "product_description": "Darjeeling first flush green tea loose leaf, Camellia sinensis, retail pack",
+    "product_description_clean": "darjeeling first flush green tea loose leaf, camellia sinensis, retail pack",
+    "hs_code_ruled": "0902.10",
+    "ruling_reasoning": "Product is green tea (not fermented) of Camellia sinensis in small retail packing → 0902.",
+    "ruling_date": "2022-02-08",
+    "search_text": "Darjeeling first flush green tea loose leaf, Camellia sinensis, retail pack\ndarjeeling first flush green tea loose leaf, camellia sinensis, retail pack\n0902.10\nProduct is green tea (not fermented) of Camellia sinensis in small retail packing → 0902."
+  },
+  {
+    "ruling_id": "SYN/AAR/2022/00162",
+    "product_description": "Kerala organic cold-pressed virgin coconut oil 500ml for cooking",
+    "product_description_clean": "kerala organic cold-pressed virgin coconut oil 500ml for cooking",
+    "hs_code_ruled": "1513.11",
+    "ruling_reasoning": "Crude / virgin coconut oil for edible use is fixed vegetable oil of coconut → 1513, not essential oil 3301.",
+    "ruling_date": "2022-02-15",
+    "search_text": "Kerala organic cold-pressed virgin coconut oil 500ml for cooking\nkerala organic cold-pressed virgin coconut oil 500ml for cooking\n1513.11\nCrude / virgin coconut oil for edible use is fixed vegetable oil of coconut → 1513, not essential oil 3301."
+  },
+  {
+    "ruling_id": "SYN/AAR/2022/00163",
+    "product_description": "Handwoven pure cotton kurta fabric piece goods, not stitched garment",
+    "product_description_clean": "handwoven pure cotton kurta fabric piece goods, not stitched garment",
+    "hs_code_ruled": "5208",
+    "ruling_reasoning": "Woven cotton fabric in piece → Chapter 52, not made-up garment Ch.62.",
+    "ruling_date": "2022-02-22",
+    "search_text": "Handwoven pure cotton kurta fabric piece goods, not stitched garment\nhandwoven pure cotton kurta fabric piece goods, not stitched garment\n5208\nWoven cotton fabric in piece → Chapter 52, not made-up garment Ch.62."
+  },
+  {
+    "ruling_id": "SYN/AAR/2022/00164",
+    "product_description": "Handloom Kanjivaram silk saree with zari border, unstitched",
+    "product_description_clean": "handloom kanjivaram silk saree with zari border, unstitched",
+    "hs_code_ruled": "5007",
+    "ruling_reasoning": "Silk woven fabric saree length unstitched classified as silk fabric/not garment.",
+    "ruling_date": "2022-03-01",
+    "search_text": "Handloom Kanjivaram silk saree with zari border, unstitched\nhandloom kanjivaram silk saree with zari border, unstitched\n5007\nSilk woven fabric saree length unstitched classified as silk fabric/not garment."
+  },
+  {
+    "ruling_id": "SYN/AAR/2022/00165",
+    "product_description": "Brass dokra figurine for table display, lost-wax cast",
+    "product_description_clean": "brass dokra figurine for table display, lost-wax cast",
+    "hs_code_ruled": "8306",
+    "ruling_reasoning": "Base metal small statuette / ornament for domestic use → base metal articles.",
+    "ruling_date": "2022-03-08",
+    "search_text": "Brass dokra figurine for table display, lost-wax cast\nbrass dokra figurine for table display, lost-wax cast\n8306\nBase metal small statuette / ornament for domestic use → base metal articles."
+  },
+  {
+    "ruling_id": "SYN/AAR/2022/00166",
+    "product_description": "Lac bangles set fashion jewellery non-precious metal",
+    "product_description_clean": "lac bangles set fashion jewellery non-precious metal",
+    "hs_code_ruled": "7117",
+    "ruling_reasoning": "Imitation jewellery of lac/resin, not precious metal Ch.71 fine jewellery.",
+    "ruling_date": "2022-03-15",
+    "search_text": "Lac bangles set fashion jewellery non-precious metal\nlac bangles set fashion jewellery non-precious metal\n7117\nImitation jewellery of lac/resin, not precious metal Ch.71 fine jewellery."
+  },
+  {
+    "ruling_id": "SYN/AAR/2022/00167",
+    "product_description": "Coir tufted doormat with rubber backing",
+    "product_description_clean": "coir tufted doormat with rubber backing",
+    "hs_code_ruled": "5703",
+    "ruling_reasoning": "Tufted textile floor covering of coconut coir → carpets chapter 57.",
+    "ruling_date": "2022-03-22",
+    "search_text": "Coir tufted doormat with rubber backing\ncoir tufted doormat with rubber backing\n5703\nTufted textile floor covering of coconut coir → carpets chapter 57."
+  },
+  {
+    "ruling_id": "SYN/AAR/2022/00168",
+    "product_description": "Blue pottery decorative tile handicraft",
+    "product_description_clean": "blue pottery decorative tile handicraft",
+    "hs_code_ruled": "6907",
+    "ruling_reasoning": "Ceramic finishing article for interior wall/floor ornamentation.",
+    "ruling_date": "2022-03-29",
+    "search_text": "Blue pottery decorative tile handicraft\nblue pottery decorative tile handicraft\n6907\nCeramic finishing article for interior wall/floor ornamentation."
+  },
+  {
+    "ruling_id": "SYN/AAR/2022/00169",
+    "product_description": "Sheesham wood carved jewellery box with lining",
+    "product_description_clean": "sheesham wood carved jewellery box with lining",
+    "hs_code_ruled": "4420",
+    "ruling_reasoning": "Wooden small casket / jewellery box is wood marquetry/inlaid boxes and similar.",
+    "ruling_date": "2022-04-05",
+    "search_text": "Sheesham wood carved jewellery box with lining\nsheesham wood carved jewellery box with lining\n4420\nWooden small casket / jewellery box is wood marquetry/inlaid boxes and similar."
+  },
+  {
+    "ruling_id": "SYN/AAR/2022/00170",
+    "product_description": "Ayurvedic face cream with herbal oils, cosmetic claims only",
+    "product_description_clean": "ayurvedic face cream with herbal oils, cosmetic claims only",
+    "hs_code_ruled": "3304",
+    "ruling_reasoning": "Beauty/skin care preparation presented as cosmetic → 3304 vs medicament 30.",
+    "ruling_date": "2022-04-12",
+    "search_text": "Ayurvedic face cream with herbal oils, cosmetic claims only\nayurvedic face cream with herbal oils, cosmetic claims only\n3304\nBeauty/skin care preparation presented as cosmetic → 3304 vs medicament 30."
+  },
+  {
+    "ruling_id": "SYN/AAR/2022/00171",
+    "product_description": "Darjeeling first flush green tea loose leaf, Camellia sinensis, retail pack",
+    "product_description_clean": "darjeeling first flush green tea loose leaf, camellia sinensis, retail pack",
+    "hs_code_ruled": "0902.10",
+    "ruling_reasoning": "Product is green tea (not fermented) of Camellia sinensis in small retail packing → 0902.",
+    "ruling_date": "2022-04-19",
+    "search_text": "Darjeeling first flush green tea loose leaf, Camellia sinensis, retail pack\ndarjeeling first flush green tea loose leaf, camellia sinensis, retail pack\n0902.10\nProduct is green tea (not fermented) of Camellia sinensis in small retail packing → 0902."
+  },
+  {
+    "ruling_id": "SYN/AAR/2022/00172",
+    "product_description": "Kerala organic cold-pressed virgin coconut oil 500ml for cooking",
+    "product_description_clean": "kerala organic cold-pressed virgin coconut oil 500ml for cooking",
+    "hs_code_ruled": "1513.11",
+    "ruling_reasoning": "Crude / virgin coconut oil for edible use is fixed vegetable oil of coconut → 1513, not essential oil 3301.",
+    "ruling_date": "2022-04-26",
+    "search_text": "Kerala organic cold-pressed virgin coconut oil 500ml for cooking\nkerala organic cold-pressed virgin coconut oil 500ml for cooking\n1513.11\nCrude / virgin coconut oil for edible use is fixed vegetable oil of coconut → 1513, not essential oil 3301."
+  },
+  {
+    "ruling_id": "SYN/AAR/2022/00173",
+    "product_description": "Handwoven pure cotton kurta fabric piece goods, not stitched garment",
+    "product_description_clean": "handwoven pure cotton kurta fabric piece goods, not stitched garment",
+    "hs_code_ruled": "5208",
+    "ruling_reasoning": "Woven cotton fabric in piece → Chapter 52, not made-up garment Ch.62.",
+    "ruling_date": "2022-05-03",
+    "search_text": "Handwoven pure cotton kurta fabric piece goods, not stitched garment\nhandwoven pure cotton kurta fabric piece goods, not stitched garment\n5208\nWoven cotton fabric in piece → Chapter 52, not made-up garment Ch.62."
+  },
+  {
+    "ruling_id": "SYN/AAR/2022/00174",
+    "product_description": "Handloom Kanjivaram silk saree with zari border, unstitched",
+    "product_description_clean": "handloom kanjivaram silk saree with zari border, unstitched",
+    "hs_code_ruled": "5007",
+    "ruling_reasoning": "Silk woven fabric saree length unstitched classified as silk fabric/not garment.",
+    "ruling_date": "2022-05-10",
+    "search_text": "Handloom Kanjivaram silk saree with zari border, unstitched\nhandloom kanjivaram silk saree with zari border, unstitched\n5007\nSilk woven fabric saree length unstitched classified as silk fabric/not garment."
+  },
+  {
+    "ruling_id": "SYN/AAR/2022/00175",
+    "product_description": "Brass dokra figurine for table display, lost-wax cast",
+    "product_description_clean": "brass dokra figurine for table display, lost-wax cast",
+    "hs_code_ruled": "8306",
+    "ruling_reasoning": "Base metal small statuette / ornament for domestic use → base metal articles.",
+    "ruling_date": "2022-05-17",
+    "search_text": "Brass dokra figurine for table display, lost-wax cast\nbrass dokra figurine for table display, lost-wax cast\n8306\nBase metal small statuette / ornament for domestic use → base metal articles."
+  },
+  {
+    "ruling_id": "SYN/AAR/2022/00176",
+    "product_description": "Lac bangles set fashion jewellery non-precious metal",
+    "product_description_clean": "lac bangles set fashion jewellery non-precious metal",
+    "hs_code_ruled": "7117",
+    "ruling_reasoning": "Imitation jewellery of lac/resin, not precious metal Ch.71 fine jewellery.",
+    "ruling_date": "2022-05-24",
+    "search_text": "Lac bangles set fashion jewellery non-precious metal\nlac bangles set fashion jewellery non-precious metal\n7117\nImitation jewellery of lac/resin, not precious metal Ch.71 fine jewellery."
+  },
+  {
+    "ruling_id": "SYN/AAR/2022/00177",
+    "product_description": "Coir tufted doormat with rubber backing",
+    "product_description_clean": "coir tufted doormat with rubber backing",
+    "hs_code_ruled": "5703",
+    "ruling_reasoning": "Tufted textile floor covering of coconut coir → carpets chapter 57.",
+    "ruling_date": "2022-05-31",
+    "search_text": "Coir tufted doormat with rubber backing\ncoir tufted doormat with rubber backing\n5703\nTufted textile floor covering of coconut coir → carpets chapter 57."
+  },
+  {
+    "ruling_id": "SYN/AAR/2022/00178",
+    "product_description": "Blue pottery decorative tile handicraft",
+    "product_description_clean": "blue pottery decorative tile handicraft",
+    "hs_code_ruled": "6907",
+    "ruling_reasoning": "Ceramic finishing article for interior wall/floor ornamentation.",
+    "ruling_date": "2022-06-07",
+    "search_text": "Blue pottery decorative tile handicraft\nblue pottery decorative tile handicraft\n6907\nCeramic finishing article for interior wall/floor ornamentation."
+  },
+  {
+    "ruling_id": "SYN/AAR/2022/00179",
+    "product_description": "Sheesham wood carved jewellery box with lining",
+    "product_description_clean": "sheesham wood carved jewellery box with lining",
+    "hs_code_ruled": "4420",
+    "ruling_reasoning": "Wooden small casket / jewellery box is wood marquetry/inlaid boxes and similar.",
+    "ruling_date": "2022-06-14",
+    "search_text": "Sheesham wood carved jewellery box with lining\nsheesham wood carved jewellery box with lining\n4420\nWooden small casket / jewellery box is wood marquetry/inlaid boxes and similar."
+  },
+  {
+    "ruling_id": "SYN/AAR/2022/00180",
+    "product_description": "Ayurvedic face cream with herbal oils, cosmetic claims only",
+    "product_description_clean": "ayurvedic face cream with herbal oils, cosmetic claims only",
+    "hs_code_ruled": "3304",
+    "ruling_reasoning": "Beauty/skin care preparation presented as cosmetic → 3304 vs medicament 30.",
+    "ruling_date": "2022-06-21",
+    "search_text": "Ayurvedic face cream with herbal oils, cosmetic claims only\nayurvedic face cream with herbal oils, cosmetic claims only\n3304\nBeauty/skin care preparation presented as cosmetic → 3304 vs medicament 30."
+  },
+  {
+    "ruling_id": "SYN/AAR/2022/00181",
+    "product_description": "Darjeeling first flush green tea loose leaf, Camellia sinensis, retail pack",
+    "product_description_clean": "darjeeling first flush green tea loose leaf, camellia sinensis, retail pack",
+    "hs_code_ruled": "0902.10",
+    "ruling_reasoning": "Product is green tea (not fermented) of Camellia sinensis in small retail packing → 0902.",
+    "ruling_date": "2022-06-28",
+    "search_text": "Darjeeling first flush green tea loose leaf, Camellia sinensis, retail pack\ndarjeeling first flush green tea loose leaf, camellia sinensis, retail pack\n0902.10\nProduct is green tea (not fermented) of Camellia sinensis in small retail packing → 0902."
+  },
+  {
+    "ruling_id": "SYN/AAR/2022/00182",
+    "product_description": "Kerala organic cold-pressed virgin coconut oil 500ml for cooking",
+    "product_description_clean": "kerala organic cold-pressed virgin coconut oil 500ml for cooking",
+    "hs_code_ruled": "1513.11",
+    "ruling_reasoning": "Crude / virgin coconut oil for edible use is fixed vegetable oil of coconut → 1513, not essential oil 3301.",
+    "ruling_date": "2022-07-05",
+    "search_text": "Kerala organic cold-pressed virgin coconut oil 500ml for cooking\nkerala organic cold-pressed virgin coconut oil 500ml for cooking\n1513.11\nCrude / virgin coconut oil for edible use is fixed vegetable oil of coconut → 1513, not essential oil 3301."
+  },
+  {
+    "ruling_id": "SYN/AAR/2022/00183",
+    "product_description": "Handwoven pure cotton kurta fabric piece goods, not stitched garment",
+    "product_description_clean": "handwoven pure cotton kurta fabric piece goods, not stitched garment",
+    "hs_code_ruled": "5208",
+    "ruling_reasoning": "Woven cotton fabric in piece → Chapter 52, not made-up garment Ch.62.",
+    "ruling_date": "2022-07-12",
+    "search_text": "Handwoven pure cotton kurta fabric piece goods, not stitched garment\nhandwoven pure cotton kurta fabric piece goods, not stitched garment\n5208\nWoven cotton fabric in piece → Chapter 52, not made-up garment Ch.62."
+  },
+  {
+    "ruling_id": "SYN/AAR/2022/00184",
+    "product_description": "Handloom Kanjivaram silk saree with zari border, unstitched",
+    "product_description_clean": "handloom kanjivaram silk saree with zari border, unstitched",
+    "hs_code_ruled": "5007",
+    "ruling_reasoning": "Silk woven fabric saree length unstitched classified as silk fabric/not garment.",
+    "ruling_date": "2022-07-19",
+    "search_text": "Handloom Kanjivaram silk saree with zari border, unstitched\nhandloom kanjivaram silk saree with zari border, unstitched\n5007\nSilk woven fabric saree length unstitched classified as silk fabric/not garment."
+  },
+  {
+    "ruling_id": "SYN/AAR/2022/00185",
+    "product_description": "Brass dokra figurine for table display, lost-wax cast",
+    "product_description_clean": "brass dokra figurine for table display, lost-wax cast",
+    "hs_code_ruled": "8306",
+    "ruling_reasoning": "Base metal small statuette / ornament for domestic use → base metal articles.",
+    "ruling_date": "2022-07-26",
+    "search_text": "Brass dokra figurine for table display, lost-wax cast\nbrass dokra figurine for table display, lost-wax cast\n8306\nBase metal small statuette / ornament for domestic use → base metal articles."
+  },
+  {
+    "ruling_id": "SYN/AAR/2022/00186",
+    "product_description": "Lac bangles set fashion jewellery non-precious metal",
+    "product_description_clean": "lac bangles set fashion jewellery non-precious metal",
+    "hs_code_ruled": "7117",
+    "ruling_reasoning": "Imitation jewellery of lac/resin, not precious metal Ch.71 fine jewellery.",
+    "ruling_date": "2022-08-02",
+    "search_text": "Lac bangles set fashion jewellery non-precious metal\nlac bangles set fashion jewellery non-precious metal\n7117\nImitation jewellery of lac/resin, not precious metal Ch.71 fine jewellery."
+  },
+  {
+    "ruling_id": "SYN/AAR/2022/00187",
+    "product_description": "Coir tufted doormat with rubber backing",
+    "product_description_clean": "coir tufted doormat with rubber backing",
+    "hs_code_ruled": "5703",
+    "ruling_reasoning": "Tufted textile floor covering of coconut coir → carpets chapter 57.",
+    "ruling_date": "2022-08-09",
+    "search_text": "Coir tufted doormat with rubber backing\ncoir tufted doormat with rubber backing\n5703\nTufted textile floor covering of coconut coir → carpets chapter 57."
+  },
+  {
+    "ruling_id": "SYN/AAR/2022/00188",
+    "product_description": "Blue pottery decorative tile handicraft",
+    "product_description_clean": "blue pottery decorative tile handicraft",
+    "hs_code_ruled": "6907",
+    "ruling_reasoning": "Ceramic finishing article for interior wall/floor ornamentation.",
+    "ruling_date": "2022-08-16",
+    "search_text": "Blue pottery decorative tile handicraft\nblue pottery decorative tile handicraft\n6907\nCeramic finishing article for interior wall/floor ornamentation."
+  },
+  {
+    "ruling_id": "SYN/AAR/2022/00189",
+    "product_description": "Sheesham wood carved jewellery box with lining",
+    "product_description_clean": "sheesham wood carved jewellery box with lining",
+    "hs_code_ruled": "4420",
+    "ruling_reasoning": "Wooden small casket / jewellery box is wood marquetry/inlaid boxes and similar.",
+    "ruling_date": "2022-08-23",
+    "search_text": "Sheesham wood carved jewellery box with lining\nsheesham wood carved jewellery box with lining\n4420\nWooden small casket / jewellery box is wood marquetry/inlaid boxes and similar."
+  },
+  {
+    "ruling_id": "SYN/AAR/2022/00190",
+    "product_description": "Ayurvedic face cream with herbal oils, cosmetic claims only",
+    "product_description_clean": "ayurvedic face cream with herbal oils, cosmetic claims only",
+    "hs_code_ruled": "3304",
+    "ruling_reasoning": "Beauty/skin care preparation presented as cosmetic → 3304 vs medicament 30.",
+    "ruling_date": "2022-08-30",
+    "search_text": "Ayurvedic face cream with herbal oils, cosmetic claims only\nayurvedic face cream with herbal oils, cosmetic claims only\n3304\nBeauty/skin care preparation presented as cosmetic → 3304 vs medicament 30."
+  },
+  {
+    "ruling_id": "SYN/AAR/2022/00191",
+    "product_description": "Darjeeling first flush green tea loose leaf, Camellia sinensis, retail pack",
+    "product_description_clean": "darjeeling first flush green tea loose leaf, camellia sinensis, retail pack",
+    "hs_code_ruled": "0902.10",
+    "ruling_reasoning": "Product is green tea (not fermented) of Camellia sinensis in small retail packing → 0902.",
+    "ruling_date": "2022-09-06",
+    "search_text": "Darjeeling first flush green tea loose leaf, Camellia sinensis, retail pack\ndarjeeling first flush green tea loose leaf, camellia sinensis, retail pack\n0902.10\nProduct is green tea (not fermented) of Camellia sinensis in small retail packing → 0902."
+  },
+  {
+    "ruling_id": "SYN/AAR/2022/00192",
+    "product_description": "Kerala organic cold-pressed virgin coconut oil 500ml for cooking",
+    "product_description_clean": "kerala organic cold-pressed virgin coconut oil 500ml for cooking",
+    "hs_code_ruled": "1513.11",
+    "ruling_reasoning": "Crude / virgin coconut oil for edible use is fixed vegetable oil of coconut → 1513, not essential oil 3301.",
+    "ruling_date": "2022-09-13",
+    "search_text": "Kerala organic cold-pressed virgin coconut oil 500ml for cooking\nkerala organic cold-pressed virgin coconut oil 500ml for cooking\n1513.11\nCrude / virgin coconut oil for edible use is fixed vegetable oil of coconut → 1513, not essential oil 3301."
+  },
+  {
+    "ruling_id": "SYN/AAR/2022/00193",
+    "product_description": "Handwoven pure cotton kurta fabric piece goods, not stitched garment",
+    "product_description_clean": "handwoven pure cotton kurta fabric piece goods, not stitched garment",
+    "hs_code_ruled": "5208",
+    "ruling_reasoning": "Woven cotton fabric in piece → Chapter 52, not made-up garment Ch.62.",
+    "ruling_date": "2022-09-20",
+    "search_text": "Handwoven pure cotton kurta fabric piece goods, not stitched garment\nhandwoven pure cotton kurta fabric piece goods, not stitched garment\n5208\nWoven cotton fabric in piece → Chapter 52, not made-up garment Ch.62."
+  },
+  {
+    "ruling_id": "SYN/AAR/2022/00194",
+    "product_description": "Handloom Kanjivaram silk saree with zari border, unstitched",
+    "product_description_clean": "handloom kanjivaram silk saree with zari border, unstitched",
+    "hs_code_ruled": "5007",
+    "ruling_reasoning": "Silk woven fabric saree length unstitched classified as silk fabric/not garment.",
+    "ruling_date": "2022-09-27",
+    "search_text": "Handloom Kanjivaram silk saree with zari border, unstitched\nhandloom kanjivaram silk saree with zari border, unstitched\n5007\nSilk woven fabric saree length unstitched classified as silk fabric/not garment."
+  },
+  {
+    "ruling_id": "SYN/AAR/2022/00195",
+    "product_description": "Brass dokra figurine for table display, lost-wax cast",
+    "product_description_clean": "brass dokra figurine for table display, lost-wax cast",
+    "hs_code_ruled": "8306",
+    "ruling_reasoning": "Base metal small statuette / ornament for domestic use → base metal articles.",
+    "ruling_date": "2022-10-04",
+    "search_text": "Brass dokra figurine for table display, lost-wax cast\nbrass dokra figurine for table display, lost-wax cast\n8306\nBase metal small statuette / ornament for domestic use → base metal articles."
+  },
+  {
+    "ruling_id": "SYN/AAR/2022/00196",
+    "product_description": "Lac bangles set fashion jewellery non-precious metal",
+    "product_description_clean": "lac bangles set fashion jewellery non-precious metal",
+    "hs_code_ruled": "7117",
+    "ruling_reasoning": "Imitation jewellery of lac/resin, not precious metal Ch.71 fine jewellery.",
+    "ruling_date": "2022-10-11",
+    "search_text": "Lac bangles set fashion jewellery non-precious metal\nlac bangles set fashion jewellery non-precious metal\n7117\nImitation jewellery of lac/resin, not precious metal Ch.71 fine jewellery."
+  },
+  {
+    "ruling_id": "SYN/AAR/2022/00197",
+    "product_description": "Coir tufted doormat with rubber backing",
+    "product_description_clean": "coir tufted doormat with rubber backing",
+    "hs_code_ruled": "5703",
+    "ruling_reasoning": "Tufted textile floor covering of coconut coir → carpets chapter 57.",
+    "ruling_date": "2022-10-18",
+    "search_text": "Coir tufted doormat with rubber backing\ncoir tufted doormat with rubber backing\n5703\nTufted textile floor covering of coconut coir → carpets chapter 57."
+  },
+  {
+    "ruling_id": "SYN/AAR/2022/00198",
+    "product_description": "Blue pottery decorative tile handicraft",
+    "product_description_clean": "blue pottery decorative tile handicraft",
+    "hs_code_ruled": "6907",
+    "ruling_reasoning": "Ceramic finishing article for interior wall/floor ornamentation.",
+    "ruling_date": "2022-10-25",
+    "search_text": "Blue pottery decorative tile handicraft\nblue pottery decorative tile handicraft\n6907\nCeramic finishing article for interior wall/floor ornamentation."
+  },
+  {
+    "ruling_id": "SYN/AAR/2022/00199",
+    "product_description": "Sheesham wood carved jewellery box with lining",
+    "product_description_clean": "sheesham wood carved jewellery box with lining",
+    "hs_code_ruled": "4420",
+    "ruling_reasoning": "Wooden small casket / jewellery box is wood marquetry/inlaid boxes and similar.",
+    "ruling_date": "2022-11-01",
+    "search_text": "Sheesham wood carved jewellery box with lining\nsheesham wood carved jewellery box with lining\n4420\nWooden small casket / jewellery box is wood marquetry/inlaid boxes and similar."
+  },
+  {
+    "ruling_id": "SYN/AAR/2022/00200",
+    "product_description": "Ayurvedic face cream with herbal oils, cosmetic claims only",
+    "product_description_clean": "ayurvedic face cream with herbal oils, cosmetic claims only",
+    "hs_code_ruled": "3304",
+    "ruling_reasoning": "Beauty/skin care preparation presented as cosmetic → 3304 vs medicament 30.",
+    "ruling_date": "2022-11-08",
+    "search_text": "Ayurvedic face cream with herbal oils, cosmetic claims only\nayurvedic face cream with herbal oils, cosmetic claims only\n3304\nBeauty/skin care preparation presented as cosmetic → 3304 vs medicament 30."
+  },
+  {
+    "ruling_id": "SYN/AAR/2022/00201",
+    "product_description": "Darjeeling first flush green tea loose leaf, Camellia sinensis, retail pack",
+    "product_description_clean": "darjeeling first flush green tea loose leaf, camellia sinensis, retail pack",
+    "hs_code_ruled": "0902.10",
+    "ruling_reasoning": "Product is green tea (not fermented) of Camellia sinensis in small retail packing → 0902.",
+    "ruling_date": "2022-11-15",
+    "search_text": "Darjeeling first flush green tea loose leaf, Camellia sinensis, retail pack\ndarjeeling first flush green tea loose leaf, camellia sinensis, retail pack\n0902.10\nProduct is green tea (not fermented) of Camellia sinensis in small retail packing → 0902."
+  },
+  {
+    "ruling_id": "SYN/AAR/2022/00202",
+    "product_description": "Kerala organic cold-pressed virgin coconut oil 500ml for cooking",
+    "product_description_clean": "kerala organic cold-pressed virgin coconut oil 500ml for cooking",
+    "hs_code_ruled": "1513.11",
+    "ruling_reasoning": "Crude / virgin coconut oil for edible use is fixed vegetable oil of coconut → 1513, not essential oil 3301.",
+    "ruling_date": "2022-11-22",
+    "search_text": "Kerala organic cold-pressed virgin coconut oil 500ml for cooking\nkerala organic cold-pressed virgin coconut oil 500ml for cooking\n1513.11\nCrude / virgin coconut oil for edible use is fixed vegetable oil of coconut → 1513, not essential oil 3301."
+  },
+  {
+    "ruling_id": "SYN/AAR/2022/00203",
+    "product_description": "Handwoven pure cotton kurta fabric piece goods, not stitched garment",
+    "product_description_clean": "handwoven pure cotton kurta fabric piece goods, not stitched garment",
+    "hs_code_ruled": "5208",
+    "ruling_reasoning": "Woven cotton fabric in piece → Chapter 52, not made-up garment Ch.62.",
+    "ruling_date": "2022-11-29",
+    "search_text": "Handwoven pure cotton kurta fabric piece goods, not stitched garment\nhandwoven pure cotton kurta fabric piece goods, not stitched garment\n5208\nWoven cotton fabric in piece → Chapter 52, not made-up garment Ch.62."
+  },
+  {
+    "ruling_id": "SYN/AAR/2022/00204",
+    "product_description": "Handloom Kanjivaram silk saree with zari border, unstitched",
+    "product_description_clean": "handloom kanjivaram silk saree with zari border, unstitched",
+    "hs_code_ruled": "5007",
+    "ruling_reasoning": "Silk woven fabric saree length unstitched classified as silk fabric/not garment.",
+    "ruling_date": "2022-12-06",
+    "search_text": "Handloom Kanjivaram silk saree with zari border, unstitched\nhandloom kanjivaram silk saree with zari border, unstitched\n5007\nSilk woven fabric saree length unstitched classified as silk fabric/not garment."
+  },
+  {
+    "ruling_id": "SYN/AAR/2022/00205",
+    "product_description": "Brass dokra figurine for table display, lost-wax cast",
+    "product_description_clean": "brass dokra figurine for table display, lost-wax cast",
+    "hs_code_ruled": "8306",
+    "ruling_reasoning": "Base metal small statuette / ornament for domestic use → base metal articles.",
+    "ruling_date": "2022-12-13",
+    "search_text": "Brass dokra figurine for table display, lost-wax cast\nbrass dokra figurine for table display, lost-wax cast\n8306\nBase metal small statuette / ornament for domestic use → base metal articles."
+  },
+  {
+    "ruling_id": "SYN/AAR/2022/00206",
+    "product_description": "Lac bangles set fashion jewellery non-precious metal",
+    "product_description_clean": "lac bangles set fashion jewellery non-precious metal",
+    "hs_code_ruled": "7117",
+    "ruling_reasoning": "Imitation jewellery of lac/resin, not precious metal Ch.71 fine jewellery.",
+    "ruling_date": "2022-12-20",
+    "search_text": "Lac bangles set fashion jewellery non-precious metal\nlac bangles set fashion jewellery non-precious metal\n7117\nImitation jewellery of lac/resin, not precious metal Ch.71 fine jewellery."
+  },
+  {
+    "ruling_id": "SYN/AAR/2022/00207",
+    "product_description": "Coir tufted doormat with rubber backing",
+    "product_description_clean": "coir tufted doormat with rubber backing",
+    "hs_code_ruled": "5703",
+    "ruling_reasoning": "Tufted textile floor covering of coconut coir → carpets chapter 57.",
+    "ruling_date": "2022-12-27",
+    "search_text": "Coir tufted doormat with rubber backing\ncoir tufted doormat with rubber backing\n5703\nTufted textile floor covering of coconut coir → carpets chapter 57."
+  },
+  {
+    "ruling_id": "SYN/AAR/2023/00208",
+    "product_description": "Blue pottery decorative tile handicraft",
+    "product_description_clean": "blue pottery decorative tile handicraft",
+    "hs_code_ruled": "6907",
+    "ruling_reasoning": "Ceramic finishing article for interior wall/floor ornamentation.",
+    "ruling_date": "2023-01-03",
+    "search_text": "Blue pottery decorative tile handicraft\nblue pottery decorative tile handicraft\n6907\nCeramic finishing article for interior wall/floor ornamentation."
+  },
+  {
+    "ruling_id": "SYN/AAR/2023/00209",
+    "product_description": "Sheesham wood carved jewellery box with lining",
+    "product_description_clean": "sheesham wood carved jewellery box with lining",
+    "hs_code_ruled": "4420",
+    "ruling_reasoning": "Wooden small casket / jewellery box is wood marquetry/inlaid boxes and similar.",
+    "ruling_date": "2023-01-10",
+    "search_text": "Sheesham wood carved jewellery box with lining\nsheesham wood carved jewellery box with lining\n4420\nWooden small casket / jewellery box is wood marquetry/inlaid boxes and similar."
+  },
+  {
+    "ruling_id": "SYN/AAR/2023/00210",
+    "product_description": "Ayurvedic face cream with herbal oils, cosmetic claims only",
+    "product_description_clean": "ayurvedic face cream with herbal oils, cosmetic claims only",
+    "hs_code_ruled": "3304",
+    "ruling_reasoning": "Beauty/skin care preparation presented as cosmetic → 3304 vs medicament 30.",
+    "ruling_date": "2023-01-17",
+    "search_text": "Ayurvedic face cream with herbal oils, cosmetic claims only\nayurvedic face cream with herbal oils, cosmetic claims only\n3304\nBeauty/skin care preparation presented as cosmetic → 3304 vs medicament 30."
+  },
+  {
+    "ruling_id": "SYN/AAR/2023/00211",
+    "product_description": "Darjeeling first flush green tea loose leaf, Camellia sinensis, retail pack",
+    "product_description_clean": "darjeeling first flush green tea loose leaf, camellia sinensis, retail pack",
+    "hs_code_ruled": "0902.10",
+    "ruling_reasoning": "Product is green tea (not fermented) of Camellia sinensis in small retail packing → 0902.",
+    "ruling_date": "2023-01-24",
+    "search_text": "Darjeeling first flush green tea loose leaf, Camellia sinensis, retail pack\ndarjeeling first flush green tea loose leaf, camellia sinensis, retail pack\n0902.10\nProduct is green tea (not fermented) of Camellia sinensis in small retail packing → 0902."
+  },
+  {
+    "ruling_id": "SYN/AAR/2023/00212",
+    "product_description": "Kerala organic cold-pressed virgin coconut oil 500ml for cooking",
+    "product_description_clean": "kerala organic cold-pressed virgin coconut oil 500ml for cooking",
+    "hs_code_ruled": "1513.11",
+    "ruling_reasoning": "Crude / virgin coconut oil for edible use is fixed vegetable oil of coconut → 1513, not essential oil 3301.",
+    "ruling_date": "2023-01-31",
+    "search_text": "Kerala organic cold-pressed virgin coconut oil 500ml for cooking\nkerala organic cold-pressed virgin coconut oil 500ml for cooking\n1513.11\nCrude / virgin coconut oil for edible use is fixed vegetable oil of coconut → 1513, not essential oil 3301."
+  },
+  {
+    "ruling_id": "SYN/AAR/2023/00213",
+    "product_description": "Handwoven pure cotton kurta fabric piece goods, not stitched garment",
+    "product_description_clean": "handwoven pure cotton kurta fabric piece goods, not stitched garment",
+    "hs_code_ruled": "5208",
+    "ruling_reasoning": "Woven cotton fabric in piece → Chapter 52, not made-up garment Ch.62.",
+    "ruling_date": "2023-02-07",
+    "search_text": "Handwoven pure cotton kurta fabric piece goods, not stitched garment\nhandwoven pure cotton kurta fabric piece goods, not stitched garment\n5208\nWoven cotton fabric in piece → Chapter 52, not made-up garment Ch.62."
+  },
+  {
+    "ruling_id": "SYN/AAR/2023/00214",
+    "product_description": "Handloom Kanjivaram silk saree with zari border, unstitched",
+    "product_description_clean": "handloom kanjivaram silk saree with zari border, unstitched",
+    "hs_code_ruled": "5007",
+    "ruling_reasoning": "Silk woven fabric saree length unstitched classified as silk fabric/not garment.",
+    "ruling_date": "2023-02-14",
+    "search_text": "Handloom Kanjivaram silk saree with zari border, unstitched\nhandloom kanjivaram silk saree with zari border, unstitched\n5007\nSilk woven fabric saree length unstitched classified as silk fabric/not garment."
+  },
+  {
+    "ruling_id": "SYN/AAR/2023/00215",
+    "product_description": "Brass dokra figurine for table display, lost-wax cast",
+    "product_description_clean": "brass dokra figurine for table display, lost-wax cast",
+    "hs_code_ruled": "8306",
+    "ruling_reasoning": "Base metal small statuette / ornament for domestic use → base metal articles.",
+    "ruling_date": "2023-02-21",
+    "search_text": "Brass dokra figurine for table display, lost-wax cast\nbrass dokra figurine for table display, lost-wax cast\n8306\nBase metal small statuette / ornament for domestic use → base metal articles."
+  },
+  {
+    "ruling_id": "SYN/AAR/2023/00216",
+    "product_description": "Lac bangles set fashion jewellery non-precious metal",
+    "product_description_clean": "lac bangles set fashion jewellery non-precious metal",
+    "hs_code_ruled": "7117",
+    "ruling_reasoning": "Imitation jewellery of lac/resin, not precious metal Ch.71 fine jewellery.",
+    "ruling_date": "2023-02-28",
+    "search_text": "Lac bangles set fashion jewellery non-precious metal\nlac bangles set fashion jewellery non-precious metal\n7117\nImitation jewellery of lac/resin, not precious metal Ch.71 fine jewellery."
+  },
+  {
+    "ruling_id": "SYN/AAR/2023/00217",
+    "product_description": "Coir tufted doormat with rubber backing",
+    "product_description_clean": "coir tufted doormat with rubber backing",
+    "hs_code_ruled": "5703",
+    "ruling_reasoning": "Tufted textile floor covering of coconut coir → carpets chapter 57.",
+    "ruling_date": "2023-03-07",
+    "search_text": "Coir tufted doormat with rubber backing\ncoir tufted doormat with rubber backing\n5703\nTufted textile floor covering of coconut coir → carpets chapter 57."
+  },
+  {
+    "ruling_id": "SYN/AAR/2023/00218",
+    "product_description": "Blue pottery decorative tile handicraft",
+    "product_description_clean": "blue pottery decorative tile handicraft",
+    "hs_code_ruled": "6907",
+    "ruling_reasoning": "Ceramic finishing article for interior wall/floor ornamentation.",
+    "ruling_date": "2023-03-14",
+    "search_text": "Blue pottery decorative tile handicraft\nblue pottery decorative tile handicraft\n6907\nCeramic finishing article for interior wall/floor ornamentation."
+  },
+  {
+    "ruling_id": "SYN/AAR/2023/00219",
+    "product_description": "Sheesham wood carved jewellery box with lining",
+    "product_description_clean": "sheesham wood carved jewellery box with lining",
+    "hs_code_ruled": "4420",
+    "ruling_reasoning": "Wooden small casket / jewellery box is wood marquetry/inlaid boxes and similar.",
+    "ruling_date": "2023-03-21",
+    "search_text": "Sheesham wood carved jewellery box with lining\nsheesham wood carved jewellery box with lining\n4420\nWooden small casket / jewellery box is wood marquetry/inlaid boxes and similar."
+  },
+  {
+    "ruling_id": "SYN/AAR/2023/00220",
+    "product_description": "Ayurvedic face cream with herbal oils, cosmetic claims only",
+    "product_description_clean": "ayurvedic face cream with herbal oils, cosmetic claims only",
+    "hs_code_ruled": "3304",
+    "ruling_reasoning": "Beauty/skin care preparation presented as cosmetic → 3304 vs medicament 30.",
+    "ruling_date": "2023-03-28",
+    "search_text": "Ayurvedic face cream with herbal oils, cosmetic claims only\nayurvedic face cream with herbal oils, cosmetic claims only\n3304\nBeauty/skin care preparation presented as cosmetic → 3304 vs medicament 30."
+  },
+  {
+    "ruling_id": "SYN/AAR/2023/00221",
+    "product_description": "nalgonda gegulu — traditional fried chickpea flour snack from Nalgonda district, Telangana; jantikalu/chakralu variants; savory extruded snack from besan (chickpea flour), rice flour, spices",
+    "product_description_clean": "nalgonda gegulu gegulu telangana snack besan chickpea flour fried snack prepared food bakers wares 1905 food preparation chickpea rice flour jantikalu chakralu",
+    "hs_code_ruled": "1905.90",
+    "ruling_reasoning": "Prepared food from cereal/flour, baked or fried. Chapter 19 covers preparations of flour/starch (bakers' wares — other). Not raw ingredient (Ch.11), not preserved vegetable (Ch.20). GRI: classify by preparation and primary ingredient.",
+    "ruling_date": "2023-04-04",
+    "alternative_names": [
+      "gegulu",
+      "nalgonda gegulu",
+      "telangana snack",
+      "chickpea snack",
+      "besan snack",
+      "rice flour snack"
+    ],
+    "search_text": "nalgonda gegulu — traditional fried chickpea flour snack from Nalgonda district, Telangana; jantikalu/chakralu variants; savory extruded snack from besan (chickpea flour), rice flour, spices\nnalgonda gegulu gegulu telangana snack besan chickpea flour fried snack prepared food bakers wares 1905 food preparation chickpea\n1905.90\nPrepared food from cereal/flour, baked or fried. Chapter 19 covers preparations of flour/starch (bakers' wares — other). Not raw ingredient (Ch.11), not preserved vegetable (Ch.20). GRI: classify by preparation and primary ingredient."
+  },
+  {
+    "ruling_id": "SYN/AAR/2023/00222",
+    "product_description": "neem datun — neem twig used as natural toothbrush; raw or minimally processed branch of Azadirachta indica for traditional Indian oral hygiene. IMPORTANT: This ruling applies ONLY to raw unprocessed neem twigs used as toothbrushes (datun). It does NOT apply to manufactured products made from neem wood such as combs, utensils, or furniture.",
+    "product_description_clean": "neem datun twig natural toothbrush datun raw twig azadirachta indica oral hygiene not neem wood comb",
+    "hs_code_ruled": "1211.90",
+    "ruling_reasoning": "Raw plant material with medicinal/pharmaceutical use. Heading 1211 covers plants and parts used primarily in pharmacy, perfumery, insecticide, etc. Not a manufactured dental product (3306 requires processing/formulation).",
+    "ruling_date": "2023-04-11",
+    "disambiguation": "not_applicable_to: neem wood comb, neem wood products, manufactured neem goods",
+    "search_text": "neem datun — neem twig used as natural toothbrush; raw or minimally processed branch of Azadirachta indica for traditional Indian oral hygiene\nneem datun twig natural toothbrush azadirachta indica oral hygiene\nIMPORTANT: This ruling applies ONLY to raw unprocessed neem twigs used as toothbrushes (datun). It does NOT apply to manufactured products made from neem wood such as combs, utensils, or furniture.\nnot_applicable_to: neem wood comb, neem wood products, manufactured neem goods\n1211.90\nRaw plant material with medicinal/pharmaceutical use. Heading 1211 covers plants and parts used primarily in pharmacy, perfumery, insecticide, etc. Not a manufactured dental product (3306 requires processing/formulation)."
+  },
+  {
+    "ruling_id": "SYN/AAR/2023/00223",
+    "product_description": "chandan mala — sandalwood garland or rosary; sandalwood beads/pieces strung for Hindu religious ceremony; Santalum album worked wood",
+    "product_description_clean": "chandan mala sandalwood garland rosary beads hindu religious santalum album",
+    "hs_code_ruled": "4420.90",
+    "ruling_reasoning": "Worked wood article: sandalwood shaped into decorative/religious ornament. Heading 4420 includes statuettes and other ornaments of wood. Not jewellery 7113/7117 (requires metal/gemstone focus); primary value is crafted wooden article, not aromatic good alone.",
+    "ruling_date": "2023-04-18",
+    "search_text": "chandan mala — sandalwood garland or rosary; sandalwood beads/pieces strung for Hindu religious ceremony; Santalum album worked wood\nchandan mala sandalwood garland rosary beads hindu religious santalum album\n4420.90\nWorked wood article: sandalwood shaped into decorative/religious ornament. Heading 4420 includes statuettes and other ornaments of wood. Not jewellery 7113/7117 (requires metal/gemstone focus); primary value is crafted wooden article, not aromatic good alone."
+  }
+]

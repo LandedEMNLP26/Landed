@@ -1,0 +1,48 @@
+{
+  "chapter": "15",
+  "chapter_title": "Animal or vegetable fats and oils and their cleavage products; prepared edible fats; animal or vegetable waxes",
+  "headings": [
+    {
+      "hs_code": "1513",
+      "description": "Coconut (copra), palm kernel or babassu oil, whether or not refined, but not chemically modified",
+      "subheadings":     [
+        {
+          "hs_code": "1513.11",
+          "description": "Crude oil",
+          "explanatory_notes": "Virgin / cold-pressed coconut oil for cooking or industrial fractionation",
+          "common_indian_products": [
+            "Kerala cold-pressed virgin coconut oil in glass bottles",
+            "Malabar copra crude coconut oil bulk"
+          ],
+          "classification_notes": "Edible fixed vegetable coconut oil is 1513, not essential oil 3301."
+        },
+        {
+          "hs_code": "1513.19",
+          "description": "Other",
+          "explanatory_notes": "Refined, bleached, deodorised (RBD) coconut oil; organic certified variants",
+          "common_indian_products": [
+            "RBD coconut oil for FMCG",
+            "Kerala organic certified refined coconut oil"
+          ],
+          "classification_notes": "Skincare marketing alone does not move refined edible coconut oil out of 1513 unless clearly cosmetic preparation 3304/3305."
+        }
+      ]
+    },
+    {
+      "hs_code": "1515",
+      "description": "Other fixed vegetable fats and oils (including jojoba oil) and their fractions, whether or not refined, but not chemically modified",
+      "subheadings": [
+        {
+          "hs_code": "1515.90",
+          "description": "Other",
+          "explanatory_notes": "Includes niche tree oils when not elsewhere specified in Ch.15",
+          "common_indian_products": [
+            "Cold-pressed almond oil for food",
+            "Moringa seed oil for culinary use"
+          ],
+          "classification_notes": "Cosmetic serums with actives may leave Ch.15 — check essential character."
+        }
+      ]
+    }
+  ]
+}

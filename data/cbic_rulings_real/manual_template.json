@@ -1,0 +1,12 @@
+{
+  "instructions": "One object per ruling; copy fields from published order PDF.",
+  "ruling_id": "e.g. RAJ/AAR/2025-26/22",
+  "product_description": "applicant text as in ruling",
+  "hs_code_ruled": "6206",
+  "hs_code_full": "6206.10.00",
+  "ruling_reasoning": "excerpt from order",
+  "ruling_date": "2025-02-27",
+  "applicant_type": "exporter",
+  "product_category": "textiles_garments",
+  "source_url": "https://gstcouncil.gov.in/..."
+}

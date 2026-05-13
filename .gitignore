@@ -1,0 +1,15 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+.env
+data/chroma_db/
+.ipynb_checkpoints/
+.pytest_cache/
+.coverage
+htmlcov/
+*.log

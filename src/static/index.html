@@ -1,0 +1,1476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Landed — HS codes for Indian exports</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;800&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #fafaf9;
+      --surface: #ffffff;
+      --border: #e7e7e5;
+      --accent: #2d6a4f;
+      --accent-light: #52b788;
+      --accent-pale: #d8f3dc;
+      --text: #1a1a1a;
+      --muted: #6b7280;
+      --success: #2d6a4f;
+      --warning: #d4a017;
+      --error: #dc2626;
+      --footer-bg: #1b4332;
+      --font-display: "Fraunces", Georgia, serif;
+      --font-hero: "Syne", system-ui, sans-serif;
+      --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--font-body);
+      font-size: 1rem;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 1.25rem;
+      position: relative;
+      z-index: 1;
+    }
+
+    .top-nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 50;
+      padding: 1rem 1.25rem;
+      background: rgba(250, 250, 249, 0.86);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+      display: flex;
+      justify-content: center;
+    }
+    .top-nav-inner {
+      max-width: 1120px;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .brand-lockup {
+      text-decoration: none;
+      color: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+    .brand-lockup:hover .brand-mark { opacity: 0.85; }
+    .brand-lockup:hover .brand-octopus-nav { opacity: 0.88; }
+    .brand-octopus-nav {
+      flex-shrink: 0;
+      display: block;
+      width: 58px;
+      height: 58px;
+    }
+    .brand-mark {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: clamp(1.4rem, 2.6vw, 1.65rem);
+      color: var(--accent);
+      letter-spacing: -0.02em;
+      line-height: 1;
+    }
+    .nav-cta {
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--accent);
+      background: transparent;
+      text-decoration: none;
+      padding: 0.4rem 0.85rem;
+      border-radius: 999px;
+      border: 1px solid rgba(45, 106, 79, 0.35);
+    }
+    .nav-cta:hover { background: rgba(45, 106, 79, 0.06); }
+
+    /* Hero — calm, empty-field minimal */
+    .hero {
+      min-height: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 6.25rem 1.25rem 4.5rem;
+      position: relative;
+      background: var(--bg);
+    }
+
+    .badge-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-size: 0.6875rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      background: transparent;
+      border: none;
+      padding: 0;
+      margin-bottom: 1.25rem;
+      animation: fadeUp 0.75s ease both;
+    }
+
+    .hero h1 {
+      font-family: var(--font-hero);
+      font-weight: 600;
+      font-size: clamp(2.125rem, 4.5vw, 3.25rem);
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+      margin: 0 0 1.25rem;
+      max-width: 14ch;
+      color: var(--text);
+      animation: fadeUp 0.75s 0.06s ease both;
+    }
+
+    .hero-lead {
+      font-size: 1.0625rem;
+      color: var(--muted);
+      max-width: 28rem;
+      margin: 0 auto 2.75rem;
+      font-weight: 400;
+      line-height: 1.55;
+      animation: fadeUp 0.75s 0.12s ease both;
+    }
+
+    .stat-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem 2rem;
+      max-width: 640px;
+      margin: 0 auto 2.75rem;
+      width: 100%;
+      padding: 2rem 0;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      animation: fadeUp 0.75s 0.18s ease both;
+    }
+    @media (max-width: 640px) {
+      .stat-grid { grid-template-columns: 1fr; gap: 1.25rem; text-align: center; }
+    }
+    .stat-card {
+      background: transparent;
+      border: none;
+      border-radius: 0;
+      padding: 0;
+      text-align: center;
+    }
+    .stat-val {
+      font-family: var(--font-display);
+      font-size: 1.65rem;
+      font-weight: 600;
+      color: var(--text);
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+    }
+    .stat-label {
+      font-size: 0.8125rem;
+      color: var(--muted);
+      margin-top: 0.4rem;
+      line-height: 1.4;
+      font-weight: 400;
+      max-width: 12rem;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    @media (max-width: 640px) {
+      .stat-label { max-width: 18rem; }
+    }
+
+    .hero-proof {
+      max-width: 26rem;
+      margin: 0 auto 2rem;
+      font-size: 0.9rem;
+      color: var(--muted);
+      line-height: 1.5;
+      font-style: italic;
+      animation: fadeUp 0.75s 0.2s ease both;
+    }
+    .hero-proof cite {
+      display: block;
+      margin-top: 0.65rem;
+      font-size: 0.75rem;
+      font-style: normal;
+      color: var(--muted);
+      opacity: 0.85;
+    }
+
+    .hero-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      font-family: var(--font-body);
+      font-size: 0.9375rem;
+      font-weight: 600;
+      color: #fff;
+      background: var(--accent);
+      border: none;
+      padding: 0.9rem 1.6rem;
+      border-radius: 999px;
+      cursor: pointer;
+      text-decoration: none;
+      animation: fadeUp 0.75s 0.22s ease both;
+    }
+    .hero-cta:hover { background: #245a42; }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(18px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    section { padding: 4.5rem 0; position: relative; }
+    section h2 {
+      font-family: var(--font-hero);
+      font-size: clamp(1.35rem, 2.5vw, 1.75rem);
+      font-weight: 600;
+      text-align: center;
+      margin: 0 0 0.65rem;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+    .section-lead {
+      text-align: center;
+      color: var(--muted);
+      max-width: 26rem;
+      margin: 0 auto 2.5rem;
+      font-size: 0.9375rem;
+      line-height: 1.5;
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal.is-visible { opacity: 1; transform: translateY(0); }
+
+    .band-muted { background: var(--bg); }
+    .band-white { background: var(--surface); }
+
+    .band-tech {
+      background: #1b4332;
+      color: #fff;
+    }
+    .band-tech h2 {
+      color: #fff;
+    }
+    .band-tech .section-lead.tech-sub {
+      color: rgba(255, 255, 255, 0.75);
+      max-width: 42rem;
+    }
+    .tech-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem 2.5rem;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    @media (max-width: 900px) {
+      .tech-grid { grid-template-columns: 1fr; }
+    }
+    .tech-col {
+      text-align: left;
+    }
+    .tech-col .tech-icon {
+      font-size: 1.35rem;
+      margin-bottom: 0.5rem;
+    }
+    .tech-col h3 {
+      font-size: 0.9375rem;
+      font-weight: 600;
+      margin: 0 0 0.45rem;
+      color: #fff;
+    }
+    .tech-col p {
+      margin: 0;
+      font-size: 0.875rem;
+      line-height: 1.55;
+      color: rgba(255, 255, 255, 0.72);
+    }
+
+    .card-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.25rem;
+    }
+    @media (max-width: 900px) {
+      .card-row { grid-template-columns: 1fr; }
+    }
+    .problem-card {
+      background: transparent;
+      border: none;
+      border-top: 1px solid var(--border);
+      border-radius: 0;
+      padding: 1.5rem 0 0;
+      height: 100%;
+      box-shadow: none;
+    }
+    .problem-card .icon { font-size: 1.25rem; margin-bottom: 0.4rem; opacity: 0.85; }
+    .problem-card h3 {
+      font-size: 0.9375rem;
+      font-weight: 600;
+      margin: 0 0 0.45rem;
+      color: var(--text);
+    }
+    .problem-card p {
+      margin: 0;
+      font-size: 0.875rem;
+      color: var(--muted);
+      line-height: 1.55;
+    }
+
+    /* Steps */
+    .steps {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 1rem;
+      max-width: 920px;
+      margin: 0 auto;
+      position: relative;
+    }
+    .steps::before {
+      content: "";
+      position: absolute;
+      top: 22px;
+      left: 14%;
+      right: 14%;
+      border-top: 1px dashed rgba(0, 0, 0, 0.08);
+      z-index: 0;
+    }
+    .step {
+      flex: 1;
+      text-align: center;
+      position: relative;
+      z-index: 1;
+    }
+    .step-num {
+      width: 44px;
+      height: 44px;
+      margin: 0 auto 0.85rem;
+      border-radius: 50%;
+      background: var(--text);
+      color: #fff;
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: none;
+    }
+    .step h3 { font-size: 0.875rem; font-weight: 600; margin: 0 0 0.35rem; line-height: 1.35; }
+    .step p { font-size: 0.8125rem; color: var(--muted); margin: 0; line-height: 1.45; }
+    @media (max-width: 700px) {
+      .steps { flex-direction: column; }
+      .steps::before { display: none; }
+    }
+
+    /* Tool */
+    #tool.tool-section { padding-bottom: 3rem; }
+    .tool-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.75rem 1.5rem;
+      max-width: 640px;
+      margin: 0 auto;
+      box-shadow: none;
+      transition: border-color 0.2s;
+    }
+    .tool-card:focus-within {
+      border-color: rgba(45, 106, 79, 0.35);
+      box-shadow: 0 0 0 1px rgba(45, 106, 79, 0.12);
+    }
+
+    .tabs {
+      display: flex;
+      gap: 0;
+      margin-bottom: 1.5rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .tab {
+      flex: 1;
+      font-family: inherit;
+      font-size: 0.875rem;
+      font-weight: 600;
+      padding: 0.75rem 0.5rem;
+      border: none;
+      border-bottom: 3px solid transparent;
+      margin-bottom: -1px;
+      background: transparent;
+      color: var(--muted);
+      cursor: pointer;
+      border-radius: 0;
+    }
+    .tab:hover { color: var(--text); }
+    .tab.active {
+      color: var(--accent);
+      border-bottom-color: var(--accent);
+    }
+
+    .panel { display: none; }
+    .panel.active { display: block; }
+
+    label.fld {
+      display: block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      margin-bottom: 0.5rem;
+    }
+    textarea, input[type="url"], input[type="number"], select {
+      width: 100%;
+      font-family: inherit;
+      font-size: 1rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      color: var(--text);
+      padding: 0.85rem 1rem;
+    }
+    textarea { min-height: 130px; resize: vertical; }
+    textarea:focus, input:focus, select:focus {
+      outline: none;
+      border-color: var(--accent-light);
+      box-shadow: 0 0 0 3px var(--accent-pale);
+    }
+    .hint { font-size: 0.8125rem; color: var(--muted); margin-top: 0.5rem; }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      margin-top: 1.25rem;
+    }
+    @media (max-width: 560px) {
+      .grid-2 { grid-template-columns: 1fr; }
+    }
+
+    .btn-primary {
+      width: 100%;
+      margin-top: 1.5rem;
+      font-family: inherit;
+      font-size: 1rem;
+      font-weight: 700;
+      color: #fff;
+      background: var(--accent);
+      border: none;
+      border-radius: 10px;
+      padding: 1rem 1.25rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.6rem;
+      box-shadow: 0 2px 8px rgba(45, 106, 79, 0.18);
+    }
+    .btn-primary:hover { background: #245a42; }
+    .btn-primary:disabled { opacity: 0.55; cursor: not-allowed; }
+    .btn-primary .spin { display: none !important; }
+
+    .classify-hint {
+      font-size: 0.9rem;
+      color: var(--accent);
+      font-weight: 500;
+      margin-top: 1rem;
+      min-height: 1.5em;
+    }
+
+    .result-wrap {
+      margin-top: 2rem;
+      padding: 1.5rem 1.35rem;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent-light);
+      border-radius: 12px;
+      background: var(--surface);
+      opacity: 0;
+      transform: translateY(10px);
+      transition: opacity 0.45s ease, transform 0.48s ease;
+      position: relative;
+    }
+    .result-wrap.visible { opacity: 1; transform: translateY(0); }
+    .result-wrap.is-loading {
+      min-height: 280px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .classify-loader {
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 2rem 1rem;
+      opacity: 0;
+      transition: opacity 0.38s ease;
+    }
+    .result-wrap.is-loading .classify-loader {
+      display: flex;
+      opacity: 1;
+      animation: loaderFadeIn 0.45s ease forwards;
+    }
+    @keyframes loaderFadeIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .classify-loader.fade-out {
+      opacity: 0 !important;
+      pointer-events: none;
+      transition: opacity 0.4s ease;
+    }
+
+    .loader-octopus-wrap {
+      width: 120px;
+      height: 120px;
+      margin-bottom: 1.1rem;
+    }
+    .loader-octopus-svg {
+      width: 120px;
+      height: 120px;
+      display: block;
+      overflow: visible;
+    }
+    .loader-octopus-svg #octo {
+      transform-origin: 60px 48px;
+      animation: octoFloat 2s ease-in-out infinite;
+    }
+    @keyframes octoFloat {
+      0%, 100% { transform: translateY(0) rotate(-2deg); }
+      50% { transform: translateY(-8px) rotate(2deg); }
+    }
+
+    .classify-loader-text {
+      font-family: var(--font-body);
+      font-size: 1rem;
+      font-weight: 500;
+      color: #6b21a8;
+      margin: 0;
+      letter-spacing: 0.01em;
+    }
+    .classify-dots { font-weight: 600; color: #7c3aed; }
+
+    .result-content {
+      width: 100%;
+      opacity: 1;
+      transition: opacity 0.45s ease 0.05s;
+    }
+    .result-wrap.show-results .result-content {
+      opacity: 1;
+      visibility: visible;
+      height: auto;
+      overflow: visible;
+      animation: resultFadeIn 0.5s ease forwards;
+    }
+    @keyframes resultFadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .result-wrap.is-loading .result-content {
+      opacity: 0;
+      visibility: hidden;
+      height: 0;
+      overflow: hidden;
+      margin: 0;
+      padding: 0;
+      border: none;
+      pointer-events: none;
+      animation: none;
+      transition: opacity 0.25s ease, visibility 0s linear 0.25s;
+    }
+
+    .hs-big {
+      font-family: var(--font-display);
+      font-size: clamp(2.25rem, 7vw, 3.25rem);
+      font-weight: 700;
+      color: var(--accent);
+      margin: 0;
+      line-height: 1;
+    }
+    .hs-full {
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--text);
+      margin: 0.35rem 0 1rem;
+      letter-spacing: 0.03em;
+    }
+    .hs-desc {
+      font-size: 1.02rem;
+      color: var(--muted);
+      margin: 0 0 1.1rem;
+      max-width: 40rem;
+    }
+
+    .conf-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      padding: 0.45rem 0.8rem;
+      border-radius: 999px;
+      margin-bottom: 1.1rem;
+    }
+    .conf-pill.high { background: var(--accent-pale); color: var(--success); }
+    .conf-pill.medium { background: rgba(245, 158, 11, 0.2); color: #b45309; }
+    .conf-pill.low { background: rgba(234, 88, 12, 0.15); color: #c2410c; }
+    .conf-pill.uncertain { background: rgba(220, 38, 38, 0.12); color: #b91c1c; }
+
+    .duty-box {
+      background: var(--accent-pale);
+      border: 1px solid rgba(45, 106, 79, 0.15);
+      border-radius: 12px;
+      padding: 1.2rem 1.25rem;
+      margin-bottom: 1.1rem;
+    }
+    .duty-box h4 {
+      margin: 0 0 0.85rem;
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+    .duty-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+      font-size: 0.88rem;
+      margin-bottom: 0.45rem;
+      color: var(--muted);
+    }
+    .duty-row strong { color: var(--text); }
+    .duty-foot {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-top: 0.85rem;
+    }
+
+    .duty-compare {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.75rem;
+      margin-bottom: 1rem;
+    }
+    .duty-compare.single {
+      grid-template-columns: 1fr;
+    }
+    @media (max-width: 560px) {
+      .duty-compare:not(.single) { grid-template-columns: 1fr; }
+    }
+    .duty-rate-card {
+      border-radius: 10px;
+      padding: 1rem 1.1rem;
+      text-align: left;
+    }
+    .duty-rate-card h5 {
+      margin: 0 0 0.65rem;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+    }
+    .duty-rate-card .rate-line {
+      font-size: 0.9rem;
+      color: var(--text);
+      margin-bottom: 0.35rem;
+    }
+    .duty-rate-card .rate-line strong { font-weight: 700; }
+    .duty-rate-card-mfn {
+      background: #f1f5f4;
+      border: 1px solid var(--border);
+    }
+    .duty-rate-card-fta {
+      background: var(--accent-pale);
+      border: 2px solid var(--accent);
+    }
+    .duty-rate-card-fta h5 { color: var(--accent); }
+    .duty-rate-card-fta .fta-save {
+      margin-top: 0.65rem;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--success);
+    }
+
+    .feedback-box {
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+    }
+    .feedback-box p { margin: 0 0 0.6rem; font-size: 0.875rem; color: var(--muted); font-weight: 500; }
+    .fb-btns { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
+    .btn-yes {
+      font-family: inherit;
+      font-weight: 600;
+      font-size: 0.8125rem;
+      padding: 0.45rem 0.85rem;
+      border-radius: 8px;
+      border: 1px solid var(--accent);
+      background: var(--accent);
+      color: #fff;
+      cursor: pointer;
+    }
+    .btn-yes:hover { background: #245a42; }
+    .btn-no {
+      font-family: inherit;
+      font-weight: 500;
+      font-size: 0.8125rem;
+      padding: 0.45rem 0.85rem;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      cursor: pointer;
+    }
+    .btn-no:hover { border-color: var(--muted); color: var(--text); }
+    .correct-box {
+      margin-top: 0.65rem;
+      display: none;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    .correct-box.visible { display: flex; }
+    .correct-box input {
+      flex: 1;
+      min-width: 160px;
+      padding: 0.5rem 0.75rem;
+      font-size: 0.875rem;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+    .btn-send {
+      font-family: inherit;
+      font-weight: 600;
+      font-size: 0.8125rem;
+      padding: 0.45rem 0.9rem;
+      border-radius: 8px;
+      background: #f1f5f1;
+      border: 1px solid var(--border);
+      color: var(--text);
+      cursor: pointer;
+    }
+
+    .err-toast {
+      display: none;
+      margin-top: 1rem;
+      padding: 0.85rem 1rem;
+      border-radius: 10px;
+      background: rgba(220, 38, 38, 0.08);
+      color: var(--error);
+      font-size: 0.9rem;
+      border: 1px solid rgba(220, 38, 38, 0.22);
+    }
+    .err-toast.visible { display: block; }
+
+    .hidden { display: none !important; }
+
+    footer {
+      padding: 3rem 1.25rem 2.25rem;
+      text-align: center;
+      background: var(--footer-bg);
+      color: rgba(255, 255, 255, 0.88);
+    }
+    footer .f-title {
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: 0.8125rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin: 0 0 1rem;
+      color: rgba(255, 255, 255, 0.55);
+    }
+    footer .f-beta {
+      font-size: 0.8125rem;
+      color: rgba(255, 255, 255, 0.65);
+      max-width: 20rem;
+      margin: 0 auto 1rem;
+    }
+    footer .f-links a {
+      color: var(--accent-light);
+      text-decoration: none;
+      font-size: 0.875rem;
+      font-weight: 600;
+      margin: 0 0.75rem;
+    }
+    footer .f-links a:hover { text-decoration: underline; color: #fff; }
+    footer .f-copy {
+      margin-top: 1.5rem;
+      font-size: 0.75rem;
+      color: rgba(255, 255, 255, 0.45);
+    }
+  </style>
+</head>
+<body>
+  <nav class="top-nav">
+    <div class="top-nav-inner">
+      <a class="brand-lockup" href="/" aria-label="Landed home">
+        <svg class="brand-octopus-nav" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <g class="brand-octo-graphic">
+            <path d="M 24 74 C 10 92 6 108 12 116" stroke="#6d28d9" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M 34 78 C 22 98 18 112 22 117" stroke="#6d28d9" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M 44 80 C 36 102 34 114 40 118" stroke="#6d28d9" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M 54 82 C 50 104 50 115 56 118" stroke="#6d28d9" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M 66 82 C 70 104 72 115 66 118" stroke="#6d28d9" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M 76 80 C 86 102 88 114 82 118" stroke="#6d28d9" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M 86 78 C 98 98 102 112 98 117" stroke="#6d28d9" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M 96 74 C 110 92 114 108 108 116" stroke="#6d28d9" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="60" cy="44" r="32" fill="#7c3aed"/>
+            <ellipse cx="44" cy="30" rx="14" ry="9" fill="#ffffff" opacity="0.22"/>
+            <ellipse cx="38" cy="50" rx="7" ry="4.5" fill="#fda4af" opacity="0.5"/>
+            <ellipse cx="82" cy="50" rx="7" ry="4.5" fill="#fda4af" opacity="0.5"/>
+            <circle cx="46" cy="42" r="11" fill="#ffffff"/>
+            <circle cx="74" cy="42" r="11" fill="#ffffff"/>
+            <circle cx="48" cy="44" r="6" fill="#3b0764"/>
+            <circle cx="76" cy="44" r="6" fill="#3b0764"/>
+            <circle cx="49" cy="41" r="2.3" fill="#ffffff" opacity="0.95"/>
+            <circle cx="77" cy="41" r="2.3" fill="#ffffff" opacity="0.95"/>
+            <path d="M 52 58 Q 60 66 68 58" stroke="#3b0764" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+          </g>
+        </svg>
+        <span class="brand-mark">Landed</span>
+      </a>
+      <a class="nav-cta" href="#tool">Try</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container">
+      <span class="badge-pill">Indian exports</span>
+      <h1>Right HS code.<br />No surprises.</h1>
+      <p class="hero-lead">
+        Surprise duty at delivery kills trust. Get the correct ITC-HS line from your listing — before your buyer pays for the mistake.
+      </p>
+      <div class="stat-grid">
+        <div class="stat-card">
+          <div class="stat-val"><span class="counter" data-target="40" data-suffix="%">0%</span></div>
+          <div class="stat-label">orders at risk when duty shocks buyers</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-val">2–3 wk</div>
+          <div class="stat-label">typical delay on a bad classification</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-val">Instant</div>
+          <div class="stat-label">classification from your copy or URL</div>
+        </div>
+      </div>
+      <p class="hero-proof">“We were losing customers at customs before we knew what an HS code was.”<cite>— D2C founder, India</cite></p>
+      <a class="hero-cta" href="#tool">Classify free →</a>
+    </div>
+  </header>
+
+  <section id="problem" class="band-muted">
+    <div class="container">
+      <h2 class="reveal">When the code is wrong</h2>
+      <p class="section-lead reveal">Three ways a single line hurts you.</p>
+      <div class="card-row">
+        <article class="problem-card reveal">
+          <div class="icon">📦</div>
+          <h3>Returns &amp; dead stock</h3>
+          <p>Unexpected duty → refused delivery → you eat shipping and lose the customer.</p>
+        </article>
+        <article class="problem-card reveal">
+          <div class="icon">⭐</div>
+          <h3>Store reputation</h3>
+          <p>Buyers blame you for “hidden fees,” not customs. Ratings drop fast.</p>
+        </article>
+        <article class="problem-card reveal">
+          <div class="icon">🔄</div>
+          <h3>Weeks in limbo</h3>
+          <p>Holdups, chargebacks, refunds — all while inventory is stuck.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="tech" class="band-tech">
+    <div class="container">
+      <h2 class="reveal">Built for how you actually sell</h2>
+      <p class="section-lead tech-sub reveal">Agentic RAG over 11,476 lines — tuned for Indian product language, not only Western catalogs.</p>
+      <div class="tech-grid reveal">
+        <div class="tech-col">
+          <div class="tech-icon">⚡</div>
+          <h3>Multi-agent pipeline</h3>
+          <p>Retrieve, reason, and ship a code plus confidence — not a keyword guess.</p>
+        </div>
+        <div class="tech-col">
+          <div class="tech-icon">🎯</div>
+          <h3>Indian categories</h3>
+          <p>Textiles, crafts, Ayurveda — the messy titles global tools routinely mishandle.</p>
+        </div>
+        <div class="tech-col">
+          <div class="tech-icon">🔄</div>
+          <h3>Improves with use</h3>
+          <p>Corrections feed a dataset competitors can’t copy without Indian sellers.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="solution" class="band-white">
+    <div class="container">
+      <h2 class="reveal">Three steps</h2>
+      <p class="section-lead reveal">Paste copy or a product URL. We return the heading and duty signal.</p>
+      <div class="steps reveal">
+        <div class="step">
+          <div class="step-num">1</div>
+          <h3>Copy or URL</h3>
+          <p>Natural language or Shopify / Etsy link.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <h3>HS + confidence</h3>
+          <p>ITC-HS match across the full schedule.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <h3>Quote duty</h3>
+          <p>Show buyers landed cost upfront — fewer abandoned parcels.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tool" class="tool-section band-muted">
+    <div class="container">
+      <h2 class="reveal">Try it</h2>
+      <p class="section-lead reveal">Free · no signup</p>
+
+      <div class="tool-card reveal" id="toolCard" tabindex="-1">
+        <div class="tabs" role="tablist">
+          <button type="button" class="tab active" data-tab="text" role="tab" aria-selected="true">Describe product</button>
+          <button type="button" class="tab" data-tab="url" role="tab" aria-selected="false">Paste URL</button>
+        </div>
+
+        <form id="form">
+          <div class="panel active" id="panel-text">
+            <label class="fld" for="productText">Product details</label>
+            <textarea id="productText" placeholder="Describe your product in plain language"></textarea>
+          </div>
+          <div class="panel" id="panel-url">
+            <label class="fld" for="productUrl">Product page URL</label>
+            <input type="url" id="productUrl" placeholder="https://…" autocomplete="url" />
+          </div>
+
+          <div class="grid-2">
+            <div>
+              <label class="fld" for="destination">Shipping to</label>
+              <select id="destination">
+                <option value="US">United States</option>
+                <option value="AE">United Arab Emirates</option>
+                <option value="GB">United Kingdom</option>
+                <option value="AU">Australia</option>
+                <option value="ZA">South Africa</option>
+              </select>
+            </div>
+            <div>
+              <label class="fld" for="priceInr">Your price (₹) <span style="text-transform:none;font-weight:500;opacity:0.85">optional</span></label>
+              <input type="number" id="priceInr" min="1" step="any" placeholder="e.g. 2499" />
+            </div>
+          </div>
+
+          <button type="submit" class="btn-primary" id="submitBtn">
+            <span class="spin" aria-hidden="true"></span>
+            <span id="btnText">Find HS Code →</span>
+          </button>
+          <div class="classify-hint" id="classifyHint" aria-live="polite"></div>
+          <div class="err-toast" id="errorToast" role="alert"></div>
+        </form>
+
+        <div class="result-wrap" id="resultWrap">
+          <div class="classify-loader" id="classifyLoader" aria-live="polite" aria-busy="false" hidden>
+            <div class="loader-octopus-wrap">
+              <svg class="loader-octopus-svg" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <g id="octo">
+                  <path d="M 24 74 C 10 92 6 108 12 116" stroke="#6d28d9" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M 34 78 C 22 98 18 112 22 117" stroke="#6d28d9" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M 44 80 C 36 102 34 114 40 118" stroke="#6d28d9" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M 54 82 C 50 104 50 115 56 118" stroke="#6d28d9" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M 66 82 C 70 104 72 115 66 118" stroke="#6d28d9" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M 76 80 C 86 102 88 114 82 118" stroke="#6d28d9" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M 86 78 C 98 98 102 112 98 117" stroke="#6d28d9" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M 96 74 C 110 92 114 108 108 116" stroke="#6d28d9" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+                  <circle cx="60" cy="44" r="32" fill="#7c3aed"/>
+                  <ellipse cx="44" cy="30" rx="14" ry="9" fill="#ffffff" opacity="0.22"/>
+                  <ellipse cx="38" cy="50" rx="7" ry="4.5" fill="#fda4af" opacity="0.5"/>
+                  <ellipse cx="82" cy="50" rx="7" ry="4.5" fill="#fda4af" opacity="0.5"/>
+                  <circle cx="46" cy="42" r="11" fill="#ffffff"/>
+                  <circle cx="74" cy="42" r="11" fill="#ffffff"/>
+                  <circle cx="48" cy="44" r="6" fill="#3b0764"/>
+                  <circle cx="76" cy="44" r="6" fill="#3b0764"/>
+                  <circle cx="49" cy="41" r="2.3" fill="#ffffff" opacity="0.95"/>
+                  <circle cx="77" cy="41" r="2.3" fill="#ffffff" opacity="0.95"/>
+                  <path d="M 52 58 Q 60 66 68 58" stroke="#3b0764" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+                </g>
+              </svg>
+            </div>
+            <p class="classify-loader-text">Classifying your product<span class="classify-dots" id="classifyDots">...</span></p>
+          </div>
+          <div class="result-content" id="resultContent">
+            <p class="hs-big" id="outHs4">—</p>
+            <p class="hs-full" id="outHsFull">—</p>
+            <p class="hs-desc" id="outDesc">—</p>
+            <div class="conf-pill uncertain" id="confPill">—</div>
+
+            <div class="duty-box hidden" id="dutyBox">
+              <h4 id="dutyHead">Estimated landed cost to your buyer</h4>
+              <div class="duty-compare single" id="dutyCompare" hidden>
+                <div class="duty-rate-card duty-rate-card-mfn" id="dutyCardMfn">
+                  <h5>Standard duty (MFN)</h5>
+                  <div class="rate-line">Rate: <strong id="dutyMfnRate">—</strong></div>
+                  <div class="rate-line">Amount: <strong id="dutyMfnAmt">—</strong></div>
+                </div>
+                <div class="duty-rate-card duty-rate-card-fta hidden" id="dutyCardFta">
+                  <h5 id="dutyFtaTitle">🟢 FTA applies</h5>
+                  <div class="rate-line">Rate: <strong id="dutyFtaRate">—</strong></div>
+                  <div class="rate-line">Amount: <strong id="dutyFtaAmt">—</strong></div>
+                  <p class="fta-save" id="dutyFtaSave"></p>
+                </div>
+              </div>
+              <div class="duty-row"><span>Import duty</span><strong id="rowDuty">—</strong></div>
+              <div class="duty-row"><span>Shipping <em style="font-style:normal;opacity:0.65">(est.)</em></span><strong id="rowShip">—</strong></div>
+              <div class="duty-row"><span>Total buyer pays <em style="font-style:normal;opacity:0.65">(₹, indicative)</em></span><strong id="rowTotal">—</strong></div>
+              <p class="duty-foot">Show this at checkout to eliminate surprises</p>
+            </div>
+
+            <div class="feedback-box">
+              <p>Correct? <span class="fb-btns" style="display:inline-flex;margin-left:0.25rem;vertical-align:middle">
+                <button type="button" class="btn-yes" id="fbYes">✓ Yes</button>
+                <button type="button" class="btn-no" id="fbNo">✗ No</button>
+              </span></p>
+              <div class="correct-box" id="correctBox">
+                <input type="text" id="correctInput" placeholder="Correct HS code" />
+                <button type="button" class="btn-send" id="correctSend">Submit</button>
+              </div>
+              <p class="hint" id="correctMsg" style="display:none;margin-top:0.5rem"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p class="f-title">Landed</p>
+    <p class="f-beta">HS classification for Indian D2C · beta</p>
+    <div class="f-links">
+      <a href="https://github.com" target="_blank" rel="noopener">GitHub</a>
+      <a href="/docs" target="_blank" rel="noopener">API</a>
+      <a href="mailto:hello@landed.example">Contact</a>
+    </div>
+    <p class="f-copy">© 2026 Landed</p>
+  </footer>
+
+  <script>
+    (function () {
+      var API_COST = "/api/v1/landed-cost";
+      var API_URL = "/api/v1/classify-url";
+      var API_CORRECT = "/api/v1/correct";
+      var PLACEHOLDER_PRICE = 100;
+
+      function formatHsDigits(code) {
+        var d = String(code || "").replace(/\D/g, "");
+        return d;
+      }
+      function formatHsFull(code) {
+        var d = formatHsDigits(code);
+        if (d.length < 4) return code || "—";
+        var s = d.slice(0, 4) + "." + d.slice(4, 6);
+        if (d.length > 6) s += "." + d.slice(6, Math.min(10, d.length));
+        return s;
+      }
+      function formatHs4(code) {
+        var d = formatHsDigits(code);
+        return d.slice(0, 4) || "—";
+      }
+      function formatInr(n) {
+        if (n == null || isNaN(n)) return "—";
+        return "₹" + Math.round(n).toLocaleString("en-IN");
+      }
+      function destToInr(amountDest, fx) {
+        if (fx == null || fx <= 0) return null;
+        return amountDest / fx;
+      }
+      function estShippingInr(priceInr) {
+        var p = Number(priceInr) || 0;
+        return Math.max(249, Math.round(p * 0.10));
+      }
+
+      function animateCounters() {
+        document.querySelectorAll(".counter").forEach(function (el) {
+          var target = parseInt(el.getAttribute("data-target"), 10);
+          var prefix = el.getAttribute("data-prefix") || "";
+          var suffix = el.getAttribute("data-suffix") || "";
+          var dur = 1400;
+          var t0 = null;
+          function frame(ts) {
+            if (!t0) t0 = ts;
+            var p = Math.min(1, (ts - t0) / dur);
+            var eased = 1 - Math.pow(1 - p, 3);
+            var cur = Math.round(target * eased);
+            el.textContent = prefix + cur.toLocaleString("en-IN") + suffix;
+            if (p < 1) requestAnimationFrame(frame);
+          }
+          requestAnimationFrame(frame);
+        });
+      }
+      animateCounters();
+
+      var reveals = document.querySelectorAll(".reveal");
+      var io = new IntersectionObserver(
+        function (entries) {
+          entries.forEach(function (e) {
+            if (e.isIntersecting) e.target.classList.add("is-visible");
+          });
+        },
+        { rootMargin: "0px 0px -8% 0px", threshold: 0.08 }
+      );
+      reveals.forEach(function (el) { io.observe(el); });
+
+      var activeTab = "text";
+      document.querySelectorAll(".tab").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          activeTab = btn.getAttribute("data-tab");
+          document.querySelectorAll(".tab").forEach(function (b) {
+            b.classList.toggle("active", b === btn);
+            b.setAttribute("aria-selected", b === btn ? "true" : "false");
+          });
+          document.getElementById("panel-text").classList.toggle("active", activeTab === "text");
+          document.getElementById("panel-url").classList.toggle("active", activeTab === "url");
+        });
+      });
+
+      var form = document.getElementById("form");
+      var submitBtn = document.getElementById("submitBtn");
+      var btnText = document.getElementById("btnText");
+      var classifyHint = document.getElementById("classifyHint");
+      var errorToast = document.getElementById("errorToast");
+      var resultWrap = document.getElementById("resultWrap");
+      var classifyLoader = document.getElementById("classifyLoader");
+      var classifyDotsEl = document.getElementById("classifyDots");
+      var dotsTimer = null;
+      var lastSession = null;
+
+      function startClassifyDots() {
+        var seq = ["...", "..", "."];
+        var i = 0;
+        if (dotsTimer) clearInterval(dotsTimer);
+        classifyDotsEl.textContent = seq[0];
+        dotsTimer = setInterval(function () {
+          i = (i + 1) % seq.length;
+          classifyDotsEl.textContent = seq[i];
+        }, 500);
+      }
+      function stopClassifyDots() {
+        if (dotsTimer) {
+          clearInterval(dotsTimer);
+          dotsTimer = null;
+        }
+      }
+      function showClassifyLoader() {
+        classifyLoader.hidden = false;
+        classifyLoader.classList.remove("fade-out");
+        classifyLoader.setAttribute("aria-busy", "true");
+        resultWrap.classList.add("is-loading");
+        startClassifyDots();
+      }
+      function hideClassifyLoader(callback) {
+        stopClassifyDots();
+        classifyLoader.classList.add("fade-out");
+        window.setTimeout(function () {
+          classifyLoader.hidden = true;
+          classifyLoader.classList.remove("fade-out");
+          classifyLoader.setAttribute("aria-busy", "false");
+          resultWrap.classList.remove("is-loading");
+          if (callback) callback();
+        }, 400);
+      }
+
+      function showErr(msg) {
+        errorToast.textContent = msg;
+        errorToast.classList.add("visible");
+      }
+      function clearErr() {
+        errorToast.classList.remove("visible");
+      }
+
+      function setLoading(on) {
+        submitBtn.disabled = on;
+        submitBtn.classList.toggle("loading", on);
+        btnText.textContent = on ? "Classifying…" : "Find HS Code →";
+      }
+
+      function confBand(c) {
+        if (isNaN(c)) c = 0;
+        if (c >= 0.85) return "high";
+        if (c >= 0.65) return "medium";
+        if (c >= 0.45) return "low";
+        return "uncertain";
+      }
+      function confLabel(c) {
+        if (isNaN(c)) c = 0;
+        if (c >= 0.85) return "High confidence — Safe to ship";
+        if (c >= 0.65) return "Medium confidence — Consider verifying";
+        if (c >= 0.45) return "Low confidence — Verify with your CHA";
+        return "Uncertain — Please verify before shipping";
+      }
+
+      function resetFeedback() {
+        document.getElementById("correctBox").classList.remove("visible");
+        document.getElementById("correctInput").value = "";
+        document.getElementById("correctMsg").style.display = "none";
+      }
+
+      form.addEventListener("submit", async function (e) {
+        e.preventDefault();
+        clearErr();
+        classifyHint.textContent = "";
+        resetFeedback();
+        resultWrap.classList.remove("show-results");
+
+        var dest = document.getElementById("destination").value;
+        var rawPrice = document.getElementById("priceInr").value.trim();
+        var hasPrice = rawPrice !== "" && !isNaN(parseFloat(rawPrice));
+        var priceInr = hasPrice ? parseFloat(rawPrice) : PLACEHOLDER_PRICE;
+        if (hasPrice && priceInr <= 0) {
+          showErr("Enter a valid price in ₹.");
+          return;
+        }
+
+        try {
+          if (activeTab === "url") {
+            var url = document.getElementById("productUrl").value.trim();
+            if (!url) {
+              showErr("Paste a product URL, or switch to describe product.");
+              return;
+            }
+            setLoading(true);
+            showClassifyLoader();
+            resultWrap.classList.add("visible");
+            resultWrap.scrollIntoView({ behavior: "smooth", block: "nearest" });
+            classifyHint.textContent = "Reading your page…";
+            var res = await fetch(API_URL, {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({
+                url: url,
+                destination_country: dest,
+                price_inr: hasPrice ? priceInr : null,
+              }),
+            });
+            var data = await res.json().catch(function () { return {}; });
+            if (!res.ok) {
+              var det = data.detail;
+              var msg = typeof det === "string" ? det : (Array.isArray(det) && det[0] && det[0].msg) || "Couldn't read that URL. Try describing your product instead.";
+              throw new Error(msg);
+            }
+            if (data.url_fetch_fallback) {
+              classifyHint.textContent = "Page blocked — classifying from URL keywords instead";
+            } else if (data.extracted_title) {
+              classifyHint.textContent = "Classifying: " + data.extracted_title;
+            }
+            if (!renderResult(data, dest, hasPrice, priceInr)) {
+              hideClassifyLoader(function () {
+                resultWrap.classList.remove("visible");
+              });
+            } else {
+              hideClassifyLoader(function () {
+                resultWrap.classList.add("show-results");
+                resultWrap.scrollIntoView({ behavior: "smooth", block: "nearest" });
+              });
+            }
+          } else {
+            var text = document.getElementById("productText").value.trim();
+            if (!text) {
+              showErr("Describe what you're selling.");
+              return;
+            }
+            setLoading(true);
+            showClassifyLoader();
+            resultWrap.classList.add("visible");
+            resultWrap.scrollIntoView({ behavior: "smooth", block: "nearest" });
+            var body = {
+              product_title: text,
+              product_description: text.length > 220 ? text : null,
+              destination_country: dest,
+              price_inr: priceInr,
+            };
+            var res2 = await fetch(API_COST, {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify(body),
+            });
+            var data2 = await res2.json().catch(function () { return {}; });
+            if (!res2.ok) {
+              throw new Error("Our servers are busy. Try again in a moment.");
+            }
+            classifyHint.textContent = "";
+            if (!renderResult(data2, dest, hasPrice, hasPrice ? priceInr : null)) {
+              hideClassifyLoader(function () {
+                resultWrap.classList.remove("visible");
+              });
+            } else {
+              hideClassifyLoader(function () {
+                resultWrap.classList.add("show-results");
+                resultWrap.scrollIntoView({ behavior: "smooth", block: "nearest" });
+              });
+            }
+          }
+        } catch (err) {
+          showErr(err.message || "Our servers are busy. Try again in a moment.");
+          if (resultWrap.classList.contains("is-loading")) {
+            hideClassifyLoader(function () {
+              resultWrap.classList.remove("visible");
+            });
+          }
+        } finally {
+          setLoading(false);
+        }
+      });
+
+      function renderResult(data, dest, hasPrice, priceForDuty) {
+        var hs = data.hs_code || "";
+        var digits = formatHsDigits(hs);
+        if (!digits || digits.indexOf("9999") === 0) {
+          showErr("Couldn't classify this product. Try adding more detail.");
+          return false;
+        }
+
+        lastSession = data.session_id || null;
+        document.getElementById("outHs4").textContent = formatHs4(hs);
+        document.getElementById("outHsFull").textContent = formatHsFull(hs);
+        document.getElementById("outDesc").textContent = data.hs_description || "—";
+
+        var c = parseFloat(data.classification_confidence);
+        if (isNaN(c)) c = 0;
+        var pill = document.getElementById("confPill");
+        var band = confBand(c);
+        pill.className = "conf-pill " + band;
+        var apiLabel = data.confidence_label != null && String(data.confidence_label).trim();
+        pill.textContent = apiLabel || confLabel(c);
+
+        var dutyBox = document.getElementById("dutyBox");
+        var dutyCompare = document.getElementById("dutyCompare");
+        var dutyCardFta = document.getElementById("dutyCardFta");
+        var b = data.breakdown || {};
+        var fx = parseFloat(b.exchange_rate) || 0;
+        if (hasPrice && priceForDuty) {
+          dutyBox.classList.remove("hidden");
+          dutyCompare.hidden = false;
+          var fta = data.fta_savings || {};
+          var ftaOk = fta.fta_applicable === true;
+          var mfnPct = parseFloat(b.mfn_duty_rate_pct) || 0;
+          var stdInr = fta.standard_duty_inr;
+          if ((stdInr == null || isNaN(stdInr)) && fta.duty_without_fta != null && fx > 0) {
+            stdInr = destToInr(parseFloat(fta.duty_without_fta), fx);
+          }
+          document.getElementById("dutyMfnRate").textContent =
+            (b.de_minimis_applied ? 0 : mfnPct).toFixed(1) + "%";
+          document.getElementById("dutyMfnAmt").textContent =
+            stdInr != null && !isNaN(stdInr) ? formatInr(stdInr) : "—";
+          if (ftaOk && fta.fta_name) {
+            dutyCompare.classList.remove("single");
+            dutyCardFta.classList.remove("hidden");
+            document.getElementById("dutyFtaTitle").textContent = "🟢 " + fta.fta_name + " applies";
+            var ftaPct = fta.fta_rate != null ? parseFloat(fta.fta_rate) : parseFloat(fta.preferential_rate);
+            if (isNaN(ftaPct)) ftaPct = 0;
+            document.getElementById("dutyFtaRate").textContent = ftaPct.toFixed(1) + "%";
+            var prefInr = fta.preferential_duty_inr;
+            if ((prefInr == null || isNaN(prefInr)) && fta.duty_with_fta != null && fx > 0) {
+              prefInr = destToInr(parseFloat(fta.duty_with_fta), fx);
+            }
+            document.getElementById("dutyFtaAmt").textContent =
+              prefInr != null && !isNaN(prefInr) ? formatInr(prefInr) : "—";
+            var savDest = parseFloat(fta.savings_per_order);
+            var saveLine = "";
+            if (!isNaN(savDest) && fx > 0) {
+              saveLine = "You save " + formatInr(savDest / fx) + " per shipment";
+            }
+            document.getElementById("dutyFtaSave").textContent = saveLine;
+          } else {
+            dutyCompare.classList.add("single");
+            dutyCardFta.classList.add("hidden");
+            document.getElementById("dutyFtaSave").textContent = "";
+          }
+          var destNames = { US: "US", AE: "UAE", GB: "UK", AU: "Australia", ZA: "South Africa" };
+          document.getElementById("dutyHead").textContent =
+            "Estimated landed cost to your " + (destNames[dest] || dest) + " buyer";
+          var dutyPct = b.de_minimis_applied
+            ? "0% (de minimis)"
+            : (parseFloat(b.effective_duty_rate_pct) || 0).toFixed(1) + "%";
+          var dutyTaxInr = destToInr((parseFloat(b.duty_amount) || 0) + (parseFloat(b.vat_amount) || 0), fx);
+          document.getElementById("rowDuty").textContent = dutyPct + " → " + formatInr(dutyTaxInr);
+          var ship = estShippingInr(priceForDuty);
+          document.getElementById("rowShip").textContent = formatInr(ship);
+          var baseInr = priceForDuty;
+          var totalInr = baseInr + (dutyTaxInr || 0) + ship;
+          document.getElementById("rowTotal").textContent = formatInr(totalInr);
+        } else {
+          dutyBox.classList.add("hidden");
+          dutyCompare.hidden = true;
+        }
+
+        return true;
+      }
+
+      document.getElementById("fbYes").addEventListener("click", function () {
+        document.getElementById("correctBox").classList.remove("visible");
+      });
+      document.getElementById("fbNo").addEventListener("click", function () {
+        document.getElementById("correctBox").classList.add("visible");
+      });
+      document.getElementById("correctSend").addEventListener("click", async function () {
+        var msgEl = document.getElementById("correctMsg");
+        msgEl.style.display = "none";
+        var code = document.getElementById("correctInput").value.trim();
+        if (!code) return;
+        if (!lastSession) {
+          msgEl.textContent = "No session to attach — run the tool again.";
+          msgEl.style.display = "block";
+          return;
+        }
+        try {
+          var r = await fetch(API_CORRECT, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ session_id: lastSession, corrected_hs_code: code.replace(/\s/g, "") }),
+          });
+          if (!r.ok) throw new Error();
+          msgEl.textContent = "Thank you — correction saved.";
+          msgEl.style.display = "block";
+        } catch (x) {
+          msgEl.textContent = "Could not save correction.";
+          msgEl.style.display = "block";
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

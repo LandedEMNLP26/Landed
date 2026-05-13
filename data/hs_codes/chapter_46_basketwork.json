@@ -1,0 +1,31 @@
+{
+  "chapter": "46",
+  "chapter_title": "Manufactures of straw, esparto, basketware",
+  "headings": [
+    {
+      "hs_code": "4602",
+      "description": "Basketwork",
+      "subheadings": [
+        {
+          "hs_code": "4602.11",
+          "description": "Of bamboo",
+          "explanatory_notes": "Baskets mats",
+          "common_indian_products": [
+            "Assam bamboo fruit basket",
+            "Eco picnic hamper"
+          ],
+          "classification_notes": "Plant materials woven vs furniture."
+        },
+        {
+          "hs_code": "4602.12",
+          "description": "Of rattan",
+          "explanatory_notes": "Rattan trays",
+          "common_indian_products": [
+            "Kerala rattan laundry basket"
+          ],
+          "classification_notes": ""
+        }
+      ]
+    }
+  ]
+}

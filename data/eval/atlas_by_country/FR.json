@@ -1,0 +1,261 @@
+{
+  "description": "ATLAS CBP CROSS rulings filtered to france-origin goods",
+  "source": "flexifyai/cross_rulings_hts_dataset_for_tariffs (Apache 2.0)",
+  "filter": "regex country patterns → FR",
+  "total": 23,
+  "items": [
+    {
+      "id": "atlas_train_16218",
+      "title": "What is the HTS US Code for aluminum nuts, screws, plastic furniture fittings, chair parts, table parts, a cement umbrella base, and an umbrella base ring from France?",
+      "tier": "atlas_france_origin",
+      "category": "jewelry",
+      "expected_hs4": "7323",
+      "expected_hs_full": "7323.92.0020",
+      "country": "US",
+      "source": "ATLAS/train/row_16218",
+      "notes": "ATLAS CBP CROSS ruling, france-origin (FR)"
+    },
+    {
+      "id": "atlas_train_02111",
+      "title": "What is the HTS US Code for five coated fabrics from France?",
+      "tier": "atlas_france_origin",
+      "category": "textile",
+      "expected_hs4": "3921",
+      "expected_hs_full": "3921.90.1500",
+      "country": "US",
+      "source": "ATLAS/train/row_2111",
+      "notes": "ATLAS CBP CROSS ruling, france-origin (FR)"
+    },
+    {
+      "id": "atlas_train_14971",
+      "title": "What is the HTS US Code for automatic welding units and welding heads from France?",
+      "tier": "atlas_france_origin",
+      "category": "general",
+      "expected_hs4": "8523",
+      "expected_hs_full": "8523.52.0010",
+      "country": "US",
+      "source": "ATLAS/train/row_14971",
+      "notes": "ATLAS CBP CROSS ruling, france-origin (FR)"
+    },
+    {
+      "id": "atlas_train_03859",
+      "title": "What is the HTS US Code for fixed blade and folding hunting knives from France?",
+      "tier": "atlas_france_origin",
+      "category": "general",
+      "expected_hs4": "8211",
+      "expected_hs_full": "8211.92.4050",
+      "country": "US",
+      "source": "ATLAS/train/row_3859",
+      "notes": "ATLAS CBP CROSS ruling, france-origin (FR)"
+    },
+    {
+      "id": "atlas_train_08568",
+      "title": "What is the HTS US Code for nitrocellulose in primary form from France and Germany?",
+      "tier": "atlas_france_origin",
+      "category": "general",
+      "expected_hs4": "3912",
+      "expected_hs_full": "3912.20.0000",
+      "country": "US",
+      "source": "ATLAS/train/row_8568",
+      "notes": "ATLAS CBP CROSS ruling, france-origin (FR)"
+    },
+    {
+      "id": "atlas_train_02029",
+      "title": "What is the HTS US Code for S(+)-3-Bromo-2-methyl-1-propanol, CAS #98244-48-5, imported in bulk form from France?",
+      "tier": "atlas_france_origin",
+      "category": "general",
+      "expected_hs4": "2905",
+      "expected_hs_full": "2905.59.1000",
+      "country": "US",
+      "source": "ATLAS/train/row_2029",
+      "notes": "ATLAS CBP CROSS ruling, france-origin (FR)"
+    },
+    {
+      "id": "atlas_train_06834",
+      "title": "What is the HTS US Code for LoRaWAN network gateways from France and China?",
+      "tier": "atlas_france_origin",
+      "category": "general",
+      "expected_hs4": "8517",
+      "expected_hs_full": "8517.62.0090",
+      "country": "US",
+      "source": "ATLAS/train/row_6834",
+      "notes": "ATLAS CBP CROSS ruling, france-origin (FR)"
+    },
+    {
+      "id": "atlas_train_06307",
+      "title": "What is the HTS US Code for printed polyethylene film from France?",
+      "tier": "atlas_france_origin",
+      "category": "general",
+      "expected_hs4": "3924",
+      "expected_hs_full": "3924.10.2000",
+      "country": "US",
+      "source": "ATLAS/train/row_6307",
+      "notes": "ATLAS CBP CROSS ruling, france-origin (FR)"
+    },
+    {
+      "id": "atlas_train_11157",
+      "title": "What is the HTS US Code for five PVC coated textile fabrics from France?",
+      "tier": "atlas_france_origin",
+      "category": "textile",
+      "expected_hs4": "3921",
+      "expected_hs_full": "3921.90.1950",
+      "country": "US",
+      "source": "ATLAS/train/row_11157",
+      "notes": "ATLAS CBP CROSS ruling, france-origin (FR)"
+    },
+    {
+      "id": "atlas_train_05246",
+      "title": "What is the HTS US Code for Nitrocellulose grade C Type I, in primary form, from France?",
+      "tier": "atlas_france_origin",
+      "category": "general",
+      "expected_hs4": "3912",
+      "expected_hs_full": "3912.20.0000",
+      "country": "US",
+      "source": "ATLAS/train/row_5246",
+      "notes": "ATLAS CBP CROSS ruling, france-origin (FR)"
+    },
+    {
+      "id": "atlas_train_09913",
+      "title": "What is the HTS US Code for wooden furniture, mirrors, and chalkboards from France?",
+      "tier": "atlas_france_origin",
+      "category": "wood_craft",
+      "expected_hs4": "9403",
+      "expected_hs_full": "9403.60.8040",
+      "country": "US",
+      "source": "ATLAS/train/row_9913",
+      "notes": "ATLAS CBP CROSS ruling, france-origin (FR)"
+    },
+    {
+      "id": "atlas_train_00576",
+      "title": "What is the HTS US Code for Heparin HyperD 20(m, Heparin HyperD M, Blue Ceramic HyperD, Lysine Ceramic HyperD, and Methyl Ceramic HyperD chromatographic media, in bulk form, from France?",
+      "tier": "atlas_france_origin",
+      "category": "ceramic",
+      "expected_hs4": "3906",
+      "expected_hs_full": "3906.90.50",
+      "country": "US",
+      "source": "ATLAS/train/row_576",
+      "notes": "ATLAS CBP CROSS ruling, france-origin (FR)"
+    },
+    {
+      "id": "atlas_train_01162",
+      "title": "What is the HTS US Code for Adjuvant Mixture (A 12127S) from France?",
+      "tier": "atlas_france_origin",
+      "category": "general",
+      "expected_hs4": "3402",
+      "expected_hs_full": "3402.90.5050",
+      "country": "US",
+      "source": "ATLAS/train/row_1162",
+      "notes": "ATLAS CBP CROSS ruling, france-origin (FR)"
+    },
+    {
+      "id": "atlas_train_08033",
+      "title": "What is the HTS US Code for printed polyethylene film from France?",
+      "tier": "atlas_france_origin",
+      "category": "general",
+      "expected_hs4": "3926",
+      "expected_hs_full": "3926.90.3000",
+      "country": "US",
+      "source": "ATLAS/train/row_8033",
+      "notes": "ATLAS CBP CROSS ruling, france-origin (FR)"
+    },
+    {
+      "id": "atlas_train_02091",
+      "title": "What is the HTS US Code for prepared mustard in glass and ceramic containers from France and Germany?",
+      "tier": "atlas_france_origin",
+      "category": "ceramic",
+      "expected_hs4": "7010",
+      "expected_hs_full": "7010.90.5015",
+      "country": "US",
+      "source": "ATLAS/train/row_2091",
+      "notes": "ATLAS CBP CROSS ruling, france-origin (FR)"
+    },
+    {
+      "id": "atlas_train_00125",
+      "title": "What is the HTS US Code for R-Mecamylamine salt and S-Mecamylamine salt from Italy and Phthaladine acetic acid from France?",
+      "tier": "atlas_france_origin",
+      "category": "general",
+      "expected_hs4": "2932",
+      "expected_hs_full": "2932.29.3000",
+      "country": "US",
+      "source": "ATLAS/train/row_125",
+      "notes": "ATLAS CBP CROSS ruling, france-origin (FR)"
+    },
+    {
+      "id": "atlas_train_07870",
+      "title": "What is the HTS US Code for automatic welding units and welding heads from France?",
+      "tier": "atlas_france_origin",
+      "category": "general",
+      "expected_hs4": "8515",
+      "expected_hs_full": "8515.31.0000",
+      "country": "US",
+      "source": "ATLAS/train/row_7870",
+      "notes": "ATLAS CBP CROSS ruling, france-origin (FR)"
+    },
+    {
+      "id": "atlas_train_03796",
+      "title": "What is the HTS US Code for L-Lysine Hydrochloride, feed grade, CAS 627-27-2 from France?",
+      "tier": "atlas_france_origin",
+      "category": "general",
+      "expected_hs4": "2922",
+      "expected_hs_full": "2922.41.0090",
+      "country": "US",
+      "source": "ATLAS/train/row_3796",
+      "notes": "ATLAS CBP CROSS ruling, france-origin (FR)"
+    },
+    {
+      "id": "atlas_train_14481",
+      "title": "What is the HTS US Code for various DEAE-, CM- and SP-Trisacryl; DEAE-, CM- and SP-Spherodex; and Ultrogel-A and -AcA filtration gels from France?",
+      "tier": "atlas_france_origin",
+      "category": "general",
+      "expected_hs4": "3914",
+      "expected_hs_full": "3914.00.6000",
+      "country": "US",
+      "source": "ATLAS/train/row_14481",
+      "notes": "ATLAS CBP CROSS ruling, france-origin (FR)"
+    },
+    {
+      "id": "atlas_train_05090",
+      "title": "What is the HTS US Code for five coated fabrics from France?",
+      "tier": "atlas_france_origin",
+      "category": "textile",
+      "expected_hs4": "3921",
+      "expected_hs_full": "3921.90.1500",
+      "country": "US",
+      "source": "ATLAS/train/row_5090",
+      "notes": "ATLAS CBP CROSS ruling, france-origin (FR)"
+    },
+    {
+      "id": "atlas_train_04006",
+      "title": "What is the HTS US Code for an X-ray machine and a Metal Detector from France?",
+      "tier": "atlas_france_origin",
+      "category": "general",
+      "expected_hs4": "9022",
+      "expected_hs_full": "9022.19.0000",
+      "country": "US",
+      "source": "ATLAS/train/row_4006",
+      "notes": "ATLAS CBP CROSS ruling, france-origin (FR)"
+    },
+    {
+      "id": "atlas_train_13102",
+      "title": "What is the HTS US Code for a used electron microprobe from France?",
+      "tier": "atlas_france_origin",
+      "category": "general",
+      "expected_hs4": "9022",
+      "expected_hs_full": "9022.19.0000",
+      "country": "US",
+      "source": "ATLAS/train/row_13102",
+      "notes": "ATLAS CBP CROSS ruling, france-origin (FR)"
+    },
+    {
+      "id": "atlas_train_13938",
+      "title": "What is the HTS US Code for various polyurethane, isocyanate, and polyester resins from France?",
+      "tier": "atlas_france_origin",
+      "category": "general",
+      "expected_hs4": "3917",
+      "expected_hs_full": "3917.31.0000",
+      "country": "US",
+      "source": "ATLAS/train/row_13938",
+      "notes": "ATLAS CBP CROSS ruling, france-origin (FR)"
+    }
+  ]
+}

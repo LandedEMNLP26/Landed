@@ -1,0 +1,37 @@
+{
+  "chapter": "63",
+  "chapter_title": "Other made up textile articles",
+  "headings": [
+    {
+      "hs_code": "6304",
+      "description": "Articles for bed/table/toilet",
+      "subheadings": [
+        {
+          "hs_code": "6304.19",
+          "description": "Bed linen printed",
+          "explanatory_notes": "Cotton bedcovers",
+          "common_indian_products": [
+            "Jaipuri razai quilt",
+            "Hand block bedspread"
+          ],
+          "classification_notes": ""
+        }
+      ]
+    },
+    {
+      "hs_code": "6306",
+      "description": "Tarpaulins, sails, camping goods",
+      "subheadings": [
+        {
+          "hs_code": "6306.12",
+          "description": "Tarpaulins",
+          "explanatory_notes": "Cotton canvas tarp",
+          "common_indian_products": [
+            "Heavy duty monsoon tarp"
+          ],
+          "classification_notes": ""
+        }
+      ]
+    }
+  ]
+}

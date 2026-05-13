@@ -1,0 +1,62 @@
+{
+  "chapter": "62",
+  "chapter_title": "Articles of apparel, not knitted",
+  "headings": [
+    {
+      "hs_code": "6205",
+      "description": "Men's shirts, not knitted",
+      "subheadings": [
+        {
+          "hs_code": "6205.20",
+          "description": "Of cotton",
+          "explanatory_notes": "Woven shirts",
+          "common_indian_products": [
+            "Jaipur block print cotton kurta men's",
+            "Chikankari cotton kurta"
+          ],
+          "classification_notes": "Finished garment — not unstitched saree fabric."
+        }
+      ]
+    },
+    {
+      "hs_code": "6206",
+      "description": "Women's blouses/shirts",
+      "subheadings": [
+        {
+          "hs_code": "6206.10",
+          "description": "Of silk or silk waste",
+          "explanatory_notes": "Silk blouses",
+          "common_indian_products": [
+            "Banarasi silk blouse piece finished"
+          ],
+          "classification_notes": "Blouse sold as garment vs blouse piece unstitched (may be fabric)."
+        }
+      ]
+    },
+    {
+      "hs_code": "6214",
+      "description": "Shawls, scarves, mantillas",
+      "subheadings": [
+        {
+          "hs_code": "6214.10",
+          "description": "Of silk or silk waste",
+          "explanatory_notes": "Silk shawls",
+          "common_indian_products": [
+            "Kashmir silk embroidery shawl",
+            "Pashmina shawl with hand embroidery"
+          ],
+          "classification_notes": "Fine animal hair/wool shawls map by material."
+        },
+        {
+          "hs_code": "6214.30",
+          "description": "Of wool or fine animal hair",
+          "explanatory_notes": "Pashmina/wool",
+          "common_indian_products": [
+            "100% cashmere Pashmina shawl"
+          ],
+          "classification_notes": "Luxury wool shawl — common Indian export."
+        }
+      ]
+    }
+  ]
+}

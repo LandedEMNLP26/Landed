@@ -1,0 +1,7 @@
+{
+  "AE": {"rate": 5.0, "name": "VAT", "on_duty": true},
+  "US": {"rate": 0.0, "name": "Sales Tax", "on_duty": false, "notes": "No federal import VAT"},
+  "GB": {"rate": 20.0, "name": "VAT", "on_duty": true},
+  "AU": {"rate": 10.0, "name": "GST", "on_duty": true},
+  "SA": {"rate": 15.0, "name": "VAT", "on_duty": true}
+}

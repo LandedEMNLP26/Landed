@@ -1,0 +1,63 @@
+{
+  "chapter": "71",
+  "chapter_title": "Natural/cultured pearls, precious stones, precious metals",
+  "headings": [
+    {
+      "hs_code": "7113",
+      "description": "Articles of jewelry of precious metal",
+      "subheadings": [
+        {
+          "hs_code": "7113.11",
+          "description": "Of silver",
+          "explanatory_notes": "Silver jewelry",
+          "common_indian_products": [
+            "Silver kundan earrings",
+            "Silver meenakari necklace",
+            "Sterling toe rings"
+          ],
+          "classification_notes": "Real silver — not base metal imitation 7117."
+        },
+        {
+          "hs_code": "7113.19",
+          "description": "Of other precious metal",
+          "explanatory_notes": "Gold platinum",
+          "common_indian_products": [
+            "22k gold temple necklace"
+          ],
+          "classification_notes": ""
+        }
+      ]
+    },
+    {
+      "hs_code": "7116",
+      "description": "Articles of natural/cultured pearls, precious stones",
+      "subheadings": [
+        {
+          "hs_code": "7116.20",
+          "description": "Of precious/semi-precious stones",
+          "explanatory_notes": "Loose stones in setting as article",
+          "common_indian_products": [
+            "Polki diamond ring mount"
+          ],
+          "classification_notes": ""
+        }
+      ]
+    },
+    {
+      "hs_code": "7117",
+      "description": "Imitation jewelry",
+      "subheadings": [
+        {
+          "hs_code": "7117.19",
+          "description": "Other",
+          "explanatory_notes": "Base metal fashion",
+          "common_indian_products": [
+            "Brass kundan look earrings",
+            "Oxidized silver-finish alloy jhumkas"
+          ],
+          "classification_notes": "Base metal/brass with craft — 7117 not 7113."
+        }
+      ]
+    }
+  ]
+}
